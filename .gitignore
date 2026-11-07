@@ -6,3 +6,6 @@ coverage/
 test-results/
 screenshots/
 playwright-report/
+
+# QA regression outputs (shared as files, not versioned)
+reports/

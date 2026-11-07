@@ -1,0 +1,50 @@
+{
+  "verdict": "NOT READY FOR QA SIGN-OFF – 1 Critical + 2 High open",
+  "verdict_basis": "Core functionality is stable after the Node.js upgrade: all 22 pages, navigation, contact form, Strapi admin (login/create/edit/publish/unpublish/media) and CMS→website integration work on 6 browsers/devices with no runtime errors and no performance regression. Sign-off is blocked by a CMS permission flaw (anonymous content update), missing media files on UAT, and UAT content not matching PROD.",
+  "pm_items": [
+    {"label": "1. Website smoke – pages, navigation, forms (blogs/projects: N/A)", "pattern": "*1*", "result": "22/22 pages load on all browsers/devices; nav + footer OK; form validation OK on UAT & PROD; UAT submission OK. Fails: broken media on /leadership & /careers (MCG-QA-002), form length/phone consistency (MCG-QA-007/008)."},
+    {"label": "2. Strapi Admin – login, create, edit, publish, media upload", "pattern": "*2*", "result": "All passed: login/invalid login, draft save, publish, edit+republish, unpublish, image & PDF upload, logout/token revocation. Test data cleaned up (0 leftovers)."},
+    {"label": "3. Frontend ↔ Strapi API integration", "pattern": "*3*", "result": "31 content types verified rendering on website (UAT & PROD); CMS publish visible on site in ~2 s. Fails: 22 missing media files on UAT (MCG-QA-002); careers email not wired to CMS (MCG-QA-006)."},
+    {"label": "4. Authentication, role-permission, unauthorized API access", "pattern": "*4*", "result": "Protected admin/users/upload endpoints reject anonymous & forged JWTs; login rate-limit works. Fails: Public role can UPDATE offerings (MCG-QA-001, Critical); open self-registration (MCG-QA-005); header hardening (MCG-QA-009)."},
+    {"label": "5. Runtime errors, broken functionality, performance", "pattern": "*5*", "result": "No JS runtime errors on Chromium/WebKit/mobile; 1 intermittent React hydration warning (#418) on Firefox only. LCP 0.26–0.72 s on all pages, CLS ≤ 0.091, no regression vs PROD."},
+    {"label": "6. Cross-browser & responsive (Chrome, Firefox, Safari/WebKit, iPad, Pixel 7, iPhone 14)", "pattern": "*6*", "result": "All pages render with header/footer, no horizontal scroll, mobile menu works. Only failures are the UAT missing-media defect (all devices)."},
+    {"label": "Node.js runtime & dependency vulnerability status", "pattern": "Node/Deps", "result": "Observed: UAT CMS Node v22.23.4, Strapi 5.37.1; website Next.js 16.1.7 (UAT & PROD). Frontend Node version and npm audit output to be confirmed by Dev – see Observations."}
+  ],
+  "environment": [
+    ["Website UAT", "https://uat.marwadichandaranagroup.com (Next.js 16.1.7, nginx 1.29.4)"],
+    ["Website PROD (baseline, read-only)", "https://www.marwadichandaranagroup.com (Next.js 16.1.7)"],
+    ["CMS UAT", "https://cms-uat.marwadichandaranagroup.com – Strapi 5.37.1 CE, Node v22.23.4, PostgreSQL (pg 8.8.0)"],
+    ["CMS PROD", "https://cms.marwadichandaranagroup.com – version not visible without PROD admin access"],
+    ["Browsers / devices", "Chromium, Firefox, WebKit (Safari) @1440×900; iPad gen 7; Pixel 7; iPhone 14"],
+    ["Tooling", "Playwright 1.58.2 (JS), Python 3 + openpyxl for reporting; suite: uat-regression/ in MCG-Auto repo"],
+    ["Test account", "UAT Strapi Super Admin (only account provided) – Editor/Author roles not exercised"],
+    ["Safety controls", "PROD: read-only (form POSTs blocked by route interception, no write-method probes). UAT: test data prefixed QA-TEST and auto-deleted; write probes used non-existent IDs only."]
+  ],
+  "observations": [
+    ["Scope", "Blogs and Projects pages do not exist on UAT or PROD (/blogs, /projects → 404; not in sitemap/nav). Marked N/A. Note: CMS has empty, publicly readable Article/Author/Category types – confirm whether a blog is planned.", "PM checklist item partially not applicable", "PM to confirm"],
+    ["Node.js / dependencies", "UAT CMS reports Node v22.23.4 and Strapi 5.37.1. Website Node runtime version is not externally observable. No npm audit evidence available to QA.", "Cannot independently confirm the vulnerability is closed", "Dev: share node -v from UAT/PROD website & CMS containers + npm audit (prod deps) for both repos"],
+    ["PROD verification pending", "Critical permission flaw (MCG-QA-001) and open registration (MCG-QA-005) were verified on UAT only. Confirming on PROD needs a non-destructive write-method probe (fake ID) or PROD admin read access.", "Same config likely on PROD = live content tampering risk", "PM/Dev: approve PROD probe or check PROD role settings directly – TODAY"],
+    ["Role coverage", "Only a Super Admin account was provided; both UAT admin users are Super Admin (one also Editor). Editor/Author restrictions not tested.", "Least-privilege not verified; excess Super Admins", "Dev: provide Editor/Author test users; review admin roles"],
+    ["Contact API abuse protection", "/api/forms/contact has no CAPTCHA; 15 rapid requests returned no 429 (tested with invalid payloads only, so rate-limit behaviour for valid leads is unproven).", "Spam leads / mailbox flooding risk", "Dev: add rate-limit + CAPTCHA/honeypot"],
+    ["Firefox hydration warning", "React minified error #418 (hydration mismatch) logged once on /fund-management in Firefox; not reproducible on retry, no visible impact.", "Low – monitor", "Dev: check server/client rendered text (e.g. dates/ticker)"],
+    ["External links", "Footer Facebook link returns 400 to automated clients but opens correctly in a real browser (redirects to MCG page). LinkedIn/Instagram similar.", "None – not a defect", "—"],
+    ["Third-party cookie", "Firefox rejects YouTube embed cookie (__Secure-YEC) in cross-site context – browser privacy behaviour.", "None", "—"],
+    ["Performance", "All pages: LCP 260–720 ms, TTFB < 220 ms, CLS ≤ 0.091 (home page close to 0.1 threshold), ~235 KB per page. UAT on par with PROD.", "No performance regression from the Node upgrade", "Optional: reduce home-page layout shift"],
+    ["SEBI entity name", "/sebi-details: UAT shows 'MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED', PROD shows '…BROKERS' (no 'PRIVATE LIMITED').", "Regulatory text accuracy", "Compliance to confirm correct legal name for PROD"],
+    ["Schema tech-debt", "Strapi field 'homepage-stat.lable' is misspelled (label).", "Maintainability only", "Dev backlog"],
+    ["UAT isolation", "UAT correctly sends X-Robots-Tag: noindex and robots.txt Disallow: /. UAT sitemap lists www URLs (harmless while crawling is blocked).", "None", "—"],
+    ["Positive security controls", "Admin login rate-limited (429 after 5 failures); forged/malformed JWTs rejected; admin token revoked on logout; /api/users, /api/upload, admin APIs reject anonymous; no sensitive files (.env, .git) exposed; no source maps; CORS does not reflect foreign origins; clickjacking protection via CSP frame-ancestors.", "—", "—"],
+    ["Test data", "UAT contact form received 3 successful QA submissions (name 'QA Automation Tester', email qa.automation@atriina.com, message contains 'QA TEST'). Strapi QA-TEST entries/media were deleted automatically.", "Inbox/CRM noise", "Ops: ignore/delete these leads"]
+  ],
+  "timeline_note": "Assumes Dev fixes Critical/High by 10-Nov EOD. Automated suite re-runs in ~15 min, so retest effort is small. Sign-off date moves 1:1 with fix delivery.",
+  "timeline": [
+    ["Environment analysis, test design & automation build (6 suites + content-parity tool)", "QA", 1.0, "2026-11-07", "2026-11-07", "Done", "Reusable Playwright suite in uat-regression/"],
+    ["Execution: smoke ×6 browsers/devices, forms, Strapi admin, integration, security, performance", "QA", 0.5, "2026-11-07", "2026-11-07", "Done", "1,300+ automated checks"],
+    ["UAT vs PROD content verification + management reports", "QA", 0.5, "2026-11-07", "2026-11-07", "Done", "Content Verification workbook"],
+    ["Defect triage with Dev; Node runtime & npm audit confirmation", "QA + Dev", 0.25, "2026-11-09", "2026-11-09", "Pending", "Needs node -v / npm audit from Dev"],
+    ["Fix Critical/High: public permission, media restore, UAT content sync", "Dev", "Dev estimate", "2026-11-09", "2026-11-10", "Pending", "MCG-QA-001/002/003"],
+    ["PROD config check for MCG-QA-001 / 005", "Dev", "Dev estimate", "2026-11-09", "2026-11-09", "Pending", "Urgent – potential live exposure"],
+    ["Retest fixes + full automated regression re-run + content parity re-run", "QA", 0.5, "2026-11-11", "2026-11-11", "Pending", "Depends on fixes deployed to UAT"],
+    ["Exploratory pass on fixed build, final report & QA sign-off", "QA", 0.25, "2026-11-11", "2026-11-11", "Pending", "Expected sign-off: 11-Nov-2026"]
+  ]
+}
