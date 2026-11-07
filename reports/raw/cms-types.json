@@ -1,0 +1,326 @@
+[
+ {
+  "uid": "api::about.about",
+  "kind": "singleType",
+  "endpoint": "about",
+  "name": "About"
+ },
+ {
+  "uid": "api::about-highlight.about-highlight",
+  "kind": "collectionType",
+  "endpoint": "about-highlights",
+  "name": "about-highlight"
+ },
+ {
+  "uid": "api::about-milestone.about-milestone",
+  "kind": "collectionType",
+  "endpoint": "about-milestones",
+  "name": "about-milestone"
+ },
+ {
+  "uid": "api::about-page.about-page",
+  "kind": "singleType",
+  "endpoint": "about-page",
+  "name": "about-page"
+ },
+ {
+  "uid": "api::accessibility-page.accessibility-page",
+  "kind": "singleType",
+  "endpoint": "accessibility-page",
+  "name": "accessibility-page"
+ },
+ {
+  "uid": "api::algo-trading-benefit.algo-trading-benefit",
+  "kind": "collectionType",
+  "endpoint": "algo-trading-benefits",
+  "name": "algo-trading-benefit"
+ },
+ {
+  "uid": "api::algo-trading-feature.algo-trading-feature",
+  "kind": "collectionType",
+  "endpoint": "algo-trading-features",
+  "name": "algo-trading-feature"
+ },
+ {
+  "uid": "api::algo-trading-page.algo-trading-page",
+  "kind": "singleType",
+  "endpoint": "algo-trading-page",
+  "name": "algo-trading-page"
+ },
+ {
+  "uid": "api::article.article",
+  "kind": "collectionType",
+  "endpoint": "articles",
+  "name": "Article"
+ },
+ {
+  "uid": "api::author.author",
+  "kind": "collectionType",
+  "endpoint": "authors",
+  "name": "Author"
+ },
+ {
+  "uid": "api::broking-feature.broking-feature",
+  "kind": "collectionType",
+  "endpoint": "broking-features",
+  "name": "broking-feature"
+ },
+ {
+  "uid": "api::broking-page.broking-page",
+  "kind": "singleType",
+  "endpoint": "broking-page",
+  "name": "broking-page"
+ },
+ {
+  "uid": "api::broking-segment.broking-segment",
+  "kind": "collectionType",
+  "endpoint": "broking-segments",
+  "name": "broking-segment"
+ },
+ {
+  "uid": "api::business-vertical.business-vertical",
+  "kind": "collectionType",
+  "endpoint": "business-verticals",
+  "name": "business-vertical"
+ },
+ {
+  "uid": "api::careers-benefit.careers-benefit",
+  "kind": "collectionType",
+  "endpoint": "careers-benefits",
+  "name": "careers-benefit"
+ },
+ {
+  "uid": "api::careers-gallery-section.careers-gallery-section",
+  "kind": "collectionType",
+  "endpoint": "careers-gallery-sections",
+  "name": "careers-gallery-section"
+ },
+ {
+  "uid": "api::careers-page.careers-page",
+  "kind": "singleType",
+  "endpoint": "careers-page",
+  "name": "careers-page"
+ },
+ {
+  "uid": "api::category.category",
+  "kind": "collectionType",
+  "endpoint": "categories",
+  "name": "Category"
+ },
+ {
+  "uid": "api::contact-office.contact-office",
+  "kind": "collectionType",
+  "endpoint": "contact-offices",
+  "name": "contact-office"
+ },
+ {
+  "uid": "api::contact-page.contact-page",
+  "kind": "singleType",
+  "endpoint": "contact-page",
+  "name": "contact-page"
+ },
+ {
+  "uid": "api::depository-participant-feature.depository-participant-feature",
+  "kind": "collectionType",
+  "endpoint": "depository-participant-features",
+  "name": "depository-participant-feature"
+ },
+ {
+  "uid": "api::depository-participant-page.depository-participant-page",
+  "kind": "singleType",
+  "endpoint": "depository-participant-page",
+  "name": "depository-participant-page"
+ },
+ {
+  "uid": "api::distribution-services-feature.distribution-services-feature",
+  "kind": "collectionType",
+  "endpoint": "distribution-services-features",
+  "name": "distribution-services-feature"
+ },
+ {
+  "uid": "api::distribution-services-page.distribution-services-page",
+  "kind": "singleType",
+  "endpoint": "distribution-services-page",
+  "name": "distribution-services-page"
+ },
+ {
+  "uid": "api::etf-precious-metals-feature.etf-precious-metals-feature",
+  "kind": "collectionType",
+  "endpoint": "etf-precious-metals-features",
+  "name": "etf-precious-metals-feature"
+ },
+ {
+  "uid": "api::etf-precious-metals-page.etf-precious-metals-page",
+  "kind": "singleType",
+  "endpoint": "etf-precious-metals-page",
+  "name": "etf-precious-metals-page"
+ },
+ {
+  "uid": "api::footer-content.footer-content",
+  "kind": "singleType",
+  "endpoint": "footer-content",
+  "name": "footer-content"
+ },
+ {
+  "uid": "api::global.global",
+  "kind": "singleType",
+  "endpoint": "global",
+  "name": "Global"
+ },
+ {
+  "uid": "api::group-companies-page.group-companies-page",
+  "kind": "singleType",
+  "endpoint": "group-companies-page",
+  "name": "group-companies-page"
+ },
+ {
+  "uid": "api::group-company.group-company",
+  "kind": "collectionType",
+  "endpoint": "group-companies",
+  "name": "group-company"
+ },
+ {
+  "uid": "api::hft-trading-feature.hft-trading-feature",
+  "kind": "collectionType",
+  "endpoint": "hft-trading-features",
+  "name": "hft-trading-feature"
+ },
+ {
+  "uid": "api::hft-trading-metric.hft-trading-metric",
+  "kind": "collectionType",
+  "endpoint": "hft-trading-metrics",
+  "name": "hft-trading-metric"
+ },
+ {
+  "uid": "api::hft-trading-page.hft-trading-page",
+  "kind": "singleType",
+  "endpoint": "hft-trading-page",
+  "name": "hft-trading-page"
+ },
+ {
+  "uid": "api::homepage-content.homepage-content",
+  "kind": "singleType",
+  "endpoint": "homepage-content",
+  "name": "homepage-content"
+ },
+ {
+  "uid": "api::homepage-hero.homepage-hero",
+  "kind": "singleType",
+  "endpoint": "homepage-hero",
+  "name": "homepage-hero"
+ },
+ {
+  "uid": "api::homepage-stat.homepage-stat",
+  "kind": "collectionType",
+  "endpoint": "homepage-stats",
+  "name": "homepage-stats"
+ },
+ {
+  "uid": "api::investment-adviser-complaint.investment-adviser-complaint",
+  "kind": "collectionType",
+  "endpoint": "investment-adviser-complaints",
+  "name": "investment-adviser-complaint"
+ },
+ {
+  "uid": "api::investment-adviser-info-row.investment-adviser-info-row",
+  "kind": "collectionType",
+  "endpoint": "investment-adviser-info-rows",
+  "name": "investment-adviser-info-row"
+ },
+ {
+  "uid": "api::investment-adviser-offering.investment-adviser-offering",
+  "kind": "collectionType",
+  "endpoint": "investment-adviser-offerings",
+  "name": "investment-adviser-offering"
+ },
+ {
+  "uid": "api::investment-adviser-page.investment-adviser-page",
+  "kind": "singleType",
+  "endpoint": "investment-adviser-page",
+  "name": "investment-adviser-page"
+ },
+ {
+  "uid": "api::investor-relations-page.investor-relations-page",
+  "kind": "singleType",
+  "endpoint": "investor-relations-page",
+  "name": "investor-relations-page"
+ },
+ {
+  "uid": "api::investor-tile.investor-tile",
+  "kind": "collectionType",
+  "endpoint": "investor-tiles",
+  "name": "investor-tile"
+ },
+ {
+  "uid": "api::leadership-member.leadership-member",
+  "kind": "collectionType",
+  "endpoint": "leadership-members",
+  "name": "leadership-member"
+ },
+ {
+  "uid": "api::leadership-page.leadership-page",
+  "kind": "singleType",
+  "endpoint": "leadership-page",
+  "name": "leadership-page"
+ },
+ {
+  "uid": "api::merchant-banking-credential.merchant-banking-credential",
+  "kind": "collectionType",
+  "endpoint": "merchant-banking-credentials",
+  "name": "merchant-banking-credential"
+ },
+ {
+  "uid": "api::merchant-banking-feature.merchant-banking-feature",
+  "kind": "collectionType",
+  "endpoint": "merchant-banking-features",
+  "name": "merchant-banking-feature"
+ },
+ {
+  "uid": "api::merchant-banking-page.merchant-banking-page",
+  "kind": "singleType",
+  "endpoint": "merchant-banking-page",
+  "name": "merchant-banking-page"
+ },
+ {
+  "uid": "api::mld-valuation-page.mld-valuation-page",
+  "kind": "singleType",
+  "endpoint": "mld-valuation-page",
+  "name": "mld-valuation-page"
+ },
+ {
+  "uid": "api::mld-valuation-report.mld-valuation-report",
+  "kind": "collectionType",
+  "endpoint": "mld-valuation-reports",
+  "name": "mld-valuation-report"
+ },
+ {
+  "uid": "api::privacy-page.privacy-page",
+  "kind": "singleType",
+  "endpoint": "privacy-page",
+  "name": "privacy-page"
+ },
+ {
+  "uid": "api::sebi-registration-page.sebi-registration-page",
+  "kind": "singleType",
+  "endpoint": "sebi-registration-page",
+  "name": "sebi-registration-page"
+ },
+ {
+  "uid": "api::terms-page.terms-page",
+  "kind": "singleType",
+  "endpoint": "terms-page",
+  "name": "terms-page"
+ },
+ {
+  "uid": "api::vision-mission-page.vision-mission-page",
+  "kind": "singleType",
+  "endpoint": "vision-mission-page",
+  "name": "vision-mission-page"
+ },
+ {
+  "uid": "api::vision-mission-pillar.vision-mission-pillar",
+  "kind": "collectionType",
+  "endpoint": "vision-mission-pillars",
+  "name": "vision-mission-pillar"
+ }
+]

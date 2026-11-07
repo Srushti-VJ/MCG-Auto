@@ -1,0 +1,5680 @@
+{
+ "about": {
+  "status": 404,
+  "name": "About",
+  "kind": "singleType",
+  "body": null
+ },
+ "about-highlights": {
+  "status": 200,
+  "name": "about-highlight",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 14,
+     "documentId": "c8kde3qlhi3fzehyp49zy168",
+     "icon": "Target",
+     "value": "30 years ",
+     "label": "of Operations ",
+     "order": 2,
+     "createdAt": "2026-02-12T16:44:25.932Z",
+     "updatedAt": "2026-04-29T16:38:07.415Z",
+     "publishedAt": "2026-04-29T16:38:07.429Z"
+    },
+    {
+     "id": 18,
+     "documentId": "l6q3w6lv5qlc1olzadrgdy0r",
+     "icon": "Users",
+     "value": "2,200+  ",
+     "label": "Dedicated Professionals",
+     "order": 1,
+     "createdAt": "2026-02-12T16:43:52.216Z",
+     "updatedAt": "2026-07-13T11:50:33.560Z",
+     "publishedAt": "2026-07-13T11:50:33.606Z"
+    },
+    {
+     "id": 22,
+     "documentId": "ao2p5s6hyq7ru9d2h8qocuqr",
+     "icon": "Award",
+     "value": "₹2,650 Cr  ",
+     "label": "Combined Net Worth",
+     "order": 3,
+     "createdAt": "2026-02-12T16:45:30.785Z",
+     "updatedAt": "2026-08-07T05:54:30.073Z",
+     "publishedAt": "2026-08-07T05:54:30.102Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 3
+    }
+   }
+  }
+ },
+ "about-milestones": {
+  "status": 200,
+  "name": "about-milestone",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 6,
+     "documentId": "kvqmprjtsf7b37m6u7f1tlgp",
+     "year": "2009",
+     "event": "Marwadi University\\'s Academic Ecosystem is Established",
+     "description": "A world-class campus in Rajkot, Gujarat, offering diverse, expert-driven programs across key disciplines.",
+     "order": 3,
+     "createdAt": "2026-02-12T16:40:04.978Z",
+     "updatedAt": "2026-02-12T16:40:04.978Z",
+     "publishedAt": "2026-02-12T16:40:05.774Z"
+    },
+    {
+     "id": 8,
+     "documentId": "vlo78nckfajutl6pyrwibnal",
+     "year": "2018",
+     "event": "Marwadi Chandarana Intermediaries Brokers Pvt. Ltd. is Established",
+     "description": "MCIBPL operates as an integrated financial services platform encompassing equity, derivatives, currency, and commodity broking across NSE, BSE, MSEI, MCX, and NCDEX, supported by margin trading, research-backed execution, and customised hedging solutions. The company also undertakes algorithmic, arbitrage, and high-frequency trading strategies to ensure efficient and disciplined execution across asset classes.",
+     "order": 4,
+     "createdAt": "2026-02-12T16:40:35.265Z",
+     "updatedAt": "2026-02-12T16:40:35.265Z",
+     "publishedAt": "2026-02-12T16:40:35.930Z"
+    },
+    {
+     "id": 10,
+     "documentId": "qrnhh8ap6js3p1z3vvbtmxm9",
+     "year": "2019",
+     "event": "Pixon Begins Its Journey in Solar Energy Solutions",
+     "description": "With advanced production processes for solar products, the company converts the global vision of sustainability into tangible, real-world impact.",
+     "order": 5,
+     "createdAt": "2026-02-12T16:41:00.110Z",
+     "updatedAt": "2026-02-12T16:41:00.110Z",
+     "publishedAt": "2026-02-12T16:41:00.886Z"
+    },
+    {
+     "id": 12,
+     "documentId": "dcv7tex8ef5mhexpioi92utv",
+     "year": "2020",
+     "event": "Studio Paperheads",
+     "description": "A multi-disciplinary creative studio, builds enduring brands through identity, design, and illustration.",
+     "order": 6,
+     "createdAt": "2026-02-12T16:41:34.581Z",
+     "updatedAt": "2026-02-12T16:41:34.581Z",
+     "publishedAt": "2026-02-12T16:41:35.274Z"
+    },
+    {
+     "id": 14,
+     "documentId": "yfezvnj2okh3gbiw8t3ksq7s",
+     "year": "2021",
+     "event": "1 Finance marks the Group\\'s entry into Personal Finance Advisory",
+     "description": "Leveraging technology-driven insights, the institution provides personalized guidance tailored to individual traits.",
+     "order": 7,
+     "createdAt": "2026-02-12T16:42:40.912Z",
+     "updatedAt": "2026-02-12T16:42:40.912Z",
+     "publishedAt": "2026-02-12T16:42:41.625Z"
+    },
+    {
+     "id": 18,
+     "documentId": "uezz4ijzpi4bg5snc63e6ubc",
+     "year": "1992 ",
+     "event": "Marwadi Shares and Financial Ltd. is Established",
+     "description": "Having established a strong foothold in both the cash and derivatives markets, our stock brokerage firm has now diversified into a broad spectrum of financial services. ",
+     "order": 1,
+     "createdAt": "2026-02-12T16:38:19.461Z",
+     "updatedAt": "2026-04-29T16:39:22.913Z",
+     "publishedAt": "2026-04-29T16:39:22.928Z"
+    },
+    {
+     "id": 20,
+     "documentId": "z19zfmy0uzw1uwkyomnliryh",
+     "year": "2003 ",
+     "event": "Chandarana Intermediaries Brokers Pvt. Ltd. is Established",
+     "description": "Engaged in arbitrage trading and jobbing in the securities market for over two decades.",
+     "order": 2,
+     "createdAt": "2026-02-12T16:39:28.745Z",
+     "updatedAt": "2026-07-13T11:51:05.591Z",
+     "publishedAt": "2026-07-13T11:51:05.612Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 7
+    }
+   }
+  }
+ },
+ "about-page": {
+  "status": 200,
+  "name": "about-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 14,
+    "documentId": "ufukkyjxyccllnjza8489a7c",
+    "heroTitle": "Empowering Growth, ",
+    "heroHighlightedWords": [
+     "Inspiring Futures"
+    ],
+    "heroDescription": "Marwadi Chandarana Group (MCG) is a diversified conglomerate driving progress across finance, education, renewable energy, and technology. Rooted in integrity and innovation, we continue to build a sustainable tomorrow.",
+    "whoWeAreTitle": "Who We Are ",
+    "whoWeAreParagraphs": [
+     "Founded on the principles of trust and excellence, MCG has evolved into a leading enterprise with a nationwide presence. From our flagship financial services to pioneering education, green energy initiatives, and digital infrastructure, we strive to create value that goes beyond business.",
+     "With a workforce of 2,200+ dedicated professionals, we bring together expertise from diverse fields such as finance, technology, education, design, and renewable energy. Guided by visionary leadership and a culture of collaboration, we continue to expand our horizons while staying rooted in our values of trust, ethics, and long-term relationships."
+    ],
+    "legacyTitle": "Our Legacy & Milestones",
+    "presenceTitle": "Our Presence & Legacy",
+    "presenceCard": {
+     "stats": [
+      {
+       "label": "Branches & Authorised Persons",
+       "value": "500+"
+      },
+      {
+       "label": "Cities covered",
+       "value": "100+"
+      },
+      {
+       "label": "Clients Across Pincodes",
+       "value": "5,000+"
+      }
+     ],
+     "title": "Wide Network & Personalized Services",
+     "description": "Our on-ground network ensures clients receive consistent service quality and expert guidance, combining technology with personalized client engagement."
+    },
+    "legacyCard": {
+     "stats": [
+      {
+       "label": "Clients across segments #",
+       "value": "3 Lakh+"
+      },
+      {
+       "label": "Market Share (Equity – Cash & F&O Segment)^",
+       "value": "1.51%"
+      },
+      {
+       "label": "Market Share (SLBM Segment)^",
+       "value": "18.39%"
+      }
+     ],
+     "title": "Legacy with Sizeable Client Base",
+     "description": "With over 30+ years of operations, our legacy stands on strong governance, technology-led execution, and customer-centric innovation."
+    },
+    "createdAt": "2026-02-12T16:51:42.275Z",
+    "updatedAt": "2026-08-17T06:16:55.059Z",
+    "publishedAt": "2026-08-17T06:16:55.088Z"
+   },
+   "meta": {}
+  }
+ },
+ "accessibility-page": {
+  "status": 200,
+  "name": "accessibility-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 2,
+    "documentId": "taokv8cjd13bqhnrbeb0rd6i",
+    "pageTitle": "Accessibility Statement",
+    "sections": [
+     {
+      "type": "paragraph",
+      "content": "Marwadi Chandarana Group is committed to ensuring digital accessibility for persons with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards in compliance with SEBI Circular No. SEBI/HO/ITD-1/ITD_VIAP/P/CIR/2025/111 dated July 31, 2025.",
+      "heading": "Our Commitment"
+     },
+     {
+      "type": "list",
+      "intro": "This website aims to conform to the following standards:",
+      "items": [
+       "Web Content Accessibility Guidelines (WCAG) 2.1 Level AA",
+       "Rights of Persons with Disabilities Act, 2016 (RPwD Act)",
+       "Guidelines for Indian Government Websites (GIGW)",
+       "IS 17802: Indian Standards on Accessibility Requirements for ICT Products and Services"
+      ],
+      "heading": "Conformance Status"
+     },
+     {
+      "type": "list",
+      "intro": "Our website includes the following accessibility features:",
+      "items": [
+       "Keyboard navigation support throughout the website",
+       "Screen reader compatibility with ARIA labels and landmarks",
+       "Alternative text for all meaningful images",
+       "Sufficient color contrast ratios meeting WCAG AA standards",
+       "Semantic HTML structure with proper heading hierarchy",
+       "Accessible forms with clear labels and error messages",
+       "Skip navigation links for keyboard users",
+       "Resizable text without loss of functionality",
+       "Focus indicators for interactive elements",
+       "Support for screen magnification"
+      ],
+      "heading": "Accessibility Features"
+     },
+     {
+      "type": "list",
+      "intro": "This website is designed to work with the following assistive technologies:",
+      "items": [
+       "Screen readers (NVDA, JAWS, VoiceOver, TalkBack)",
+       "Screen magnification software",
+       "Speech recognition software",
+       "Alternative input devices"
+      ],
+      "heading": "Assistive Technologies"
+     },
+     {
+      "type": "paragraph",
+      "content": "We are continuously working to improve accessibility. If you encounter any accessibility barriers, please contact us using the information below.",
+      "heading": "Known Limitations"
+     },
+     {
+      "type": "list",
+      "intro": "The accessibility of this website relies on the following technologies:",
+      "items": [
+       "HTML5",
+       "CSS3",
+       "JavaScript/TypeScript",
+       "ARIA (Accessible Rich Internet Applications)"
+      ],
+      "heading": "Technical Specifications"
+     },
+     {
+      "type": "paragraph",
+      "content": "This website undergoes regular accessibility audits conducted by IAAP (International Association of Accessibility Professionals) certified accessibility professionals as required by SEBI regulations.",
+      "heading": "Audit and Compliance",
+      "showLastUpdated": true
+     },
+     {
+      "type": "paragraph",
+      "content": "This accessibility statement is in accordance with Section 40, 42, and 46 of the Rights of Persons with Disabilities Act, 2016, and Rule 15(1)(c) of the Rights of Persons with Disabilities Rules, 2017.",
+      "heading": "Legal Compliance"
+     }
+    ],
+    "createdAt": "2026-03-20T12:03:58.494Z",
+    "updatedAt": "2026-03-20T12:03:58.494Z",
+    "publishedAt": "2026-03-20T12:03:58.508Z"
+   },
+   "meta": {}
+  }
+ },
+ "algo-trading-benefits": {
+  "status": 200,
+  "name": "algo-trading-benefit",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 4,
+     "documentId": "cbmk221gee78dmix84qqptbu",
+     "value": "Multi",
+     "label": "Strategy Support",
+     "description": "Deploy multiple strategies simultaneously",
+     "order": 2,
+     "createdAt": "2026-03-16T05:24:37.829Z",
+     "updatedAt": "2026-03-16T05:24:37.829Z",
+     "publishedAt": "2026-03-16T05:24:37.839Z"
+    },
+    {
+     "id": 8,
+     "documentId": "cur4scelqf12nz12863dally",
+     "value": "100%  ",
+     "label": "Disciplined Execution",
+     "description": "Emotion-free trading decisions",
+     "order": 1,
+     "createdAt": "2026-03-16T05:24:08.899Z",
+     "updatedAt": "2026-07-13T11:51:41.954Z",
+     "publishedAt": "2026-07-13T11:51:41.976Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 2
+    }
+   }
+  }
+ },
+ "algo-trading-features": {
+  "status": 200,
+  "name": "algo-trading-feature",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 4,
+     "documentId": "za6y0qduhald38i79w423s0g",
+     "icon": "Zap",
+     "title": "High-Speed Execution",
+     "description": "Lightning-fast trade execution ensuring optimal entry and exit points",
+     "order": 2,
+     "createdAt": "2026-03-16T05:26:05.788Z",
+     "updatedAt": "2026-03-16T05:26:05.788Z",
+     "publishedAt": "2026-03-16T05:26:05.797Z"
+    },
+    {
+     "id": 6,
+     "documentId": "kcsgmwjgm3wsmiqki2c55nf7",
+     "icon": "Shield",
+     "title": "Risk Management",
+     "description": "Built-in risk controls and compliance monitoring for safe trading",
+     "order": 3,
+     "createdAt": "2026-03-16T05:26:37.952Z",
+     "updatedAt": "2026-03-16T05:26:37.952Z",
+     "publishedAt": "2026-03-16T05:26:37.958Z"
+    },
+    {
+     "id": 8,
+     "documentId": "saj1a5zdoue96nc98ge4yw7u",
+     "icon": "BarChart3",
+     "title": "Performance Analytics",
+     "description": "Continuous optimization through backtesting",
+     "order": 4,
+     "createdAt": "2026-03-16T05:26:58.089Z",
+     "updatedAt": "2026-03-16T05:26:58.089Z",
+     "publishedAt": "2026-03-16T05:26:58.096Z"
+    },
+    {
+     "id": 10,
+     "documentId": "vrxwqe29mboe4x1rqdo0x1n8",
+     "icon": "Cpu",
+     "title": "Advanced Quantitative Models ",
+     "description": "Sophisticated algorithms using real-time market data for precision execution",
+     "order": 1,
+     "createdAt": "2026-03-16T05:25:36.102Z",
+     "updatedAt": "2026-07-13T11:52:29.803Z",
+     "publishedAt": "2026-07-13T11:52:29.874Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "algo-trading-page": {
+  "status": 200,
+  "name": "algo-trading-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 2,
+    "documentId": "qbbsyxa09fnys9p4l0y11nck",
+    "heroTitle": "Algorithmic",
+    "heroHighlightedWord": "Trading",
+    "heroDescription": "Empowering institutions and sophisticated investors with cutting-edge automated trading systems",
+    "descriptionParagraphs": [
+     "Our Algorithmic Trading desk empowers institutions and sophisticated investors with cutting-edge automated trading systems designed for precision, scalability, and reliability. Using advanced quantitative models and real-time market data, our algorithms execute trades based on predefined logic, ensuring consistency, speed, and disciplined execution.",
+     "We continuously optimize our strategies through backtesting, performance monitoring, and machine learning insights to enhance profitability and reduce risk exposure. The infrastructure is designed to integrate seamlessly with exchanges, providing the flexibility to deploy and manage multiple strategies concurrently."
+    ],
+    "featuresTitle": null,
+    "benefitsTitle": "Key Benefits",
+    "createdAt": "2026-03-16T05:23:03.309Z",
+    "updatedAt": "2026-03-16T05:23:03.309Z",
+    "publishedAt": "2026-03-16T05:23:03.323Z"
+   },
+   "meta": {}
+  }
+ },
+ "articles": {
+  "status": 200,
+  "name": "Article",
+  "kind": "collectionType",
+  "body": {
+   "data": [],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 0,
+     "total": 0
+    }
+   }
+  }
+ },
+ "authors": {
+  "status": 200,
+  "name": "Author",
+  "kind": "collectionType",
+  "body": {
+   "data": [],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 0,
+     "total": 0
+    }
+   }
+  }
+ },
+ "broking-features": {
+  "status": 200,
+  "name": "broking-feature",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "uqb80vkca9g2ykphmzq38e5l",
+     "icon": "Smartphone",
+     "title": "Mobile Trading",
+     "description": "Trade anywhere with secure apps",
+     "order": 1,
+     "createdAt": "2026-03-16T06:10:20.124Z",
+     "updatedAt": "2026-03-16T06:10:20.124Z",
+     "publishedAt": "2026-03-16T06:10:20.138Z"
+    },
+    {
+     "id": 4,
+     "documentId": "lmqraq6gavjbw6wq30s8bj5z",
+     "icon": "BarChart",
+     "title": "Advanced Analytics",
+     "description": "Real-time charts and indicators",
+     "order": 2,
+     "createdAt": "2026-03-16T06:10:35.856Z",
+     "updatedAt": "2026-03-16T06:10:35.856Z",
+     "publishedAt": "2026-03-16T06:10:35.861Z"
+    },
+    {
+     "id": 8,
+     "documentId": "v1qb2npb8b5irvakp7ijwqze",
+     "icon": "Users",
+     "title": "Expert Advisory",
+     "description": "Research-driven recommendations",
+     "order": 4,
+     "createdAt": "2026-03-16T06:11:11.148Z",
+     "updatedAt": "2026-03-16T06:11:11.148Z",
+     "publishedAt": "2026-03-16T06:11:11.158Z"
+    },
+    {
+     "id": 10,
+     "documentId": "clsmdgv7td8x5h34xkpbjshy",
+     "icon": "Layers",
+     "title": "Multi-Segment Trading",
+     "description": "Equity, Commodities & Currency Derivatives",
+     "order": 5,
+     "createdAt": "2026-03-16T06:11:29.900Z",
+     "updatedAt": "2026-03-16T06:11:29.900Z",
+     "publishedAt": "2026-03-16T06:11:29.911Z"
+    },
+    {
+     "id": 12,
+     "documentId": "dkysm1mjp0f6kzzoi918b9bg",
+     "icon": "Shield",
+     "title": "Secured Platform ",
+     "description": "Compliance and risk controls",
+     "order": 3,
+     "createdAt": "2026-03-16T06:10:51.227Z",
+     "updatedAt": "2026-07-13T11:53:27.474Z",
+     "publishedAt": "2026-07-13T11:53:27.610Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 5
+    }
+   }
+  }
+ },
+ "broking-page": {
+  "status": 200,
+  "name": "broking-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 5,
+    "documentId": "twfnpze3fpuw46i6ulb6nk2g",
+    "heroTitle": "Broking",
+    "heroHighlightedText": "(Equity, Commodities & Currency Derivatives)",
+    "heroDescription": "Seamless trading across equity, commodity and currency markets with secured platforms and advisory-led support.",
+    "descriptionParagraphs": [
+     "Our Broking services provide a unified experience to trade Equities, Commodities & Currency Derivatives from a single, secured platform. Designed for all investor profiles, we combine advanced analytics, disciplined execution and research-backed insights.",
+     "With robust risk controls and expert advisory, clients get benefit from transparent pricing, real-time market data, and streamlined order workflows across segments."
+    ],
+    "segmentsTitle": "Segments",
+    "createdAt": "2026-03-16T06:08:52.181Z",
+    "updatedAt": "2026-04-01T06:51:11.817Z",
+    "publishedAt": "2026-04-01T06:51:11.838Z"
+   },
+   "meta": {}
+  }
+ },
+ "broking-segments": {
+  "status": 200,
+  "name": "broking-segment",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "xvuhttfj57fog47wrbtevf79",
+     "name": "Equity",
+     "order": 1,
+     "createdAt": "2026-03-16T06:11:58.908Z",
+     "updatedAt": "2026-03-16T06:11:58.908Z",
+     "publishedAt": "2026-03-16T06:11:58.918Z"
+    },
+    {
+     "id": 8,
+     "documentId": "shykg5h0evzssmh5zxfzo4hs",
+     "name": "Currency Derivatives ",
+     "order": 3,
+     "createdAt": "2026-03-16T06:12:14.762Z",
+     "updatedAt": "2026-07-03T07:31:25.249Z",
+     "publishedAt": "2026-07-03T07:31:25.272Z"
+    },
+    {
+     "id": 10,
+     "documentId": "o5l6n2sxixfhfmfdfg56hd4d",
+     "name": "Commodities ",
+     "order": 2,
+     "createdAt": "2026-03-16T06:12:06.310Z",
+     "updatedAt": "2026-07-13T11:54:00.813Z",
+     "publishedAt": "2026-07-13T11:54:00.868Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 3
+    }
+   }
+  }
+ },
+ "business-verticals": {
+  "status": 200,
+  "name": "business-vertical",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "o5zkyxtriykcnu8sh8ane59b",
+     "icon": "CandlestickChart",
+     "title": "Broking",
+     "shortDesc": "Equity, Commodity & Currency Derivatives",
+     "description": null,
+     "features": null,
+     "link": "/verticals/broking",
+     "gradient": "from-green-500/10 to-emerald-500/10",
+     "order": 1,
+     "createdAt": "2026-02-16T11:39:57.848Z",
+     "updatedAt": "2026-02-16T11:39:57.848Z",
+     "publishedAt": "2026-02-16T11:39:57.872Z"
+    },
+    {
+     "id": 4,
+     "documentId": "gjfa4hjxntc7imhhan3xojmt",
+     "icon": "Cpu",
+     "title": "Algo Trading",
+     "shortDesc": "Advanced algorithmic trading with quantitative models",
+     "description": "Our Algorithmic Trading desk empowers institutions and sophisticated investors with cutting-edge automated trading systems designed for precision, scalability, and reliability.",
+     "features": [
+      "Quantitative Models",
+      "Real-time Execution",
+      "Backtesting",
+      "Machine Learning"
+     ],
+     "link": "/verticals/algo-trading",
+     "gradient": "from-blue-500/10 to-cyan-500/10",
+     "order": 2,
+     "createdAt": "2026-02-16T11:41:36.320Z",
+     "updatedAt": "2026-02-16T11:41:36.320Z",
+     "publishedAt": "2026-02-16T11:41:36.351Z"
+    },
+    {
+     "id": 6,
+     "documentId": "ah7129debtqazpumhx4wewoy",
+     "icon": "Zap",
+     "title": "HFT Trading",
+     "shortDesc": "Ultra-low-latency high-frequency trading infrastructure",
+     "description": "Our HFT setup leverages ultra-low-latency technology, co-location facilities, and proprietary infrastructure for executing trades within microseconds.",
+     "features": [
+      "Microsecond Execution",
+      "Co-location",
+      "Order Book Analytics",
+      "Liquidity Access"
+     ],
+     "link": "/verticals/hft-trading",
+     "gradient": "from-purple-500/10 to-pink-500/10",
+     "order": 3,
+     "createdAt": "2026-02-16T11:42:50.681Z",
+     "updatedAt": "2026-02-16T11:42:50.681Z",
+     "publishedAt": "2026-02-16T11:42:50.701Z"
+    },
+    {
+     "id": 10,
+     "documentId": "wcicv67mpdrwwm2x37z6rdhy",
+     "icon": "TrendingUp",
+     "title": "Distribution Services",
+     "shortDesc": "Mutual Funds, IPO and NPS*",
+     "description": "Connecting investors with Mutual Funds, Bonds, NFOs, IPOs, and Structured Products through advisory-led distribution aligned to financial objectives.",
+     "features": [
+      "Mutual Funds",
+      "Bonds & NFOs",
+      "IPO Distribution",
+      "Portfolio Building"
+     ],
+     "link": "/verticals/distribution-services",
+     "gradient": "from-teal-500/10 to-cyan-500/10",
+     "order": 5,
+     "createdAt": "2026-02-16T11:46:30.628Z",
+     "updatedAt": "2026-02-16T11:46:30.628Z",
+     "publishedAt": "2026-02-16T11:46:30.646Z"
+    },
+    {
+     "id": 12,
+     "documentId": "h4ouynopzu6e0f4otys5pu3p",
+     "icon": "Coins",
+     "title": "ETF - Precious Metals",
+     "shortDesc": "Gold, Silver, and Platinum ETFs",
+     "description": "Efficient investment in precious metals through ETFs without storage complexity. Transparent pricing, robust liquidity for retail, HNI, and institutional investors.",
+     "features": [
+      "Gold ETFs",
+      "Silver ETFs",
+      "Platinum ETFs",
+      "Inflation Protection"
+     ],
+     "link": "/verticals/etf-precious-metals",
+     "gradient": "from-yellow-500/10 to-amber-500/10",
+     "order": 6,
+     "createdAt": "2026-02-16T11:47:27.784Z",
+     "updatedAt": "2026-02-16T11:47:27.784Z",
+     "publishedAt": "2026-02-16T11:47:27.798Z"
+    },
+    {
+     "id": 14,
+     "documentId": "mb2s4tlrcuy6ctff3pn06ta8",
+     "icon": "Package",
+     "title": "Depository Participant",
+     "shortDesc": "Secure paperless securities management",
+     "description": "Registered with NSDL and CDSL, we offer secure, efficient solutions for demat accounts, transfers, pledges, and corporate actions.",
+     "features": [
+      "NSDL & CDSL",
+      "Demat Services",
+      "Online Access",
+      "Corporate Actions"
+     ],
+     "link": "/verticals/depository-participant",
+     "gradient": "from-indigo-500/10 to-blue-500/10",
+     "order": 7,
+     "createdAt": "2026-02-16T11:48:47.288Z",
+     "updatedAt": "2026-02-16T11:48:47.288Z",
+     "publishedAt": "2026-02-16T11:48:47.309Z"
+    },
+    {
+     "id": 16,
+     "documentId": "nnkyg968ok5c5m30418lw3yy",
+     "icon": "Building2",
+     "title": "Merchant Banking ",
+     "shortDesc": "End-to-end capital market advisory services",
+     "description": "We assist clients in IPOs, FPOs, rights issues, private placements, and M&A. Successfully managed 5 IPOs with deep collaboration between promoters, investors, and regulators.",
+     "features": [
+      "IPO Management",
+      "5 IPOs Completed",
+      "M&A Advisory",
+      "Corporate Finance"
+     ],
+     "link": "/verticals/merchant-banking",
+     "gradient": "from-orange-500/10 to-red-500/10",
+     "order": 4,
+     "createdAt": "2026-02-16T11:44:22.902Z",
+     "updatedAt": "2026-07-13T11:54:40.426Z",
+     "publishedAt": "2026-07-13T11:54:40.462Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 7
+    }
+   }
+  }
+ },
+ "careers-benefits": {
+  "status": 200,
+  "name": "careers-benefit",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "wnartzsnd8uzz4h5b611pyu5",
+     "icon": "Users",
+     "title": "Collaborative Culture",
+     "description": "Work with 2,200+ professionals across diverse fields",
+     "order": 1,
+     "createdAt": "2026-02-16T12:24:12.207Z",
+     "updatedAt": "2026-02-16T12:24:12.207Z",
+     "publishedAt": "2026-02-16T12:24:12.240Z"
+    },
+    {
+     "id": 4,
+     "documentId": "fmr8qbxx5346sihdob3v0f2i",
+     "icon": "TrendingUp",
+     "title": "Growth Opportunities",
+     "description": "Career development across multiple business verticals",
+     "order": 2,
+     "createdAt": "2026-02-16T12:24:44.807Z",
+     "updatedAt": "2026-02-16T12:24:44.807Z",
+     "publishedAt": "2026-02-16T12:24:44.822Z"
+    },
+    {
+     "id": 10,
+     "documentId": "t6y9fdm8lolm2ntrtbyusxzb",
+     "icon": "Heart",
+     "title": "Work-Life Balance ",
+     "description": "Work-Life Balance",
+     "order": 4,
+     "createdAt": "2026-02-16T12:25:40.441Z",
+     "updatedAt": "2026-07-03T07:31:54.411Z",
+     "publishedAt": "2026-07-03T07:31:54.438Z"
+    },
+    {
+     "id": 12,
+     "documentId": "d2s5mzw12z9xjs5gzxwm83d2",
+     "icon": "Award",
+     "title": "Recognition ",
+     "description": "Performance-based rewards and advancement",
+     "order": 3,
+     "createdAt": "2026-02-16T12:24:59.916Z",
+     "updatedAt": "2026-07-13T11:55:10.910Z",
+     "publishedAt": "2026-07-13T11:55:10.950Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "careers-gallery-sections": {
+  "status": 200,
+  "name": "careers-gallery-section",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 13,
+     "documentId": "nwe7gxouwx7q2av82a51tuhh",
+     "title": "Working Environment @ MCG",
+     "speed": 45,
+     "reverse": true,
+     "order": 1,
+     "createdAt": "2026-02-16T12:28:39.799Z",
+     "updatedAt": "2026-04-01T08:53:52.127Z",
+     "publishedAt": "2026-04-01T08:53:52.163Z",
+     "images": [
+      {
+       "id": 45,
+       "documentId": "t7jh6g2c9qko3qwb0woucopm",
+       "name": "DSC03472.jpg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 4240,
+       "height": 2832,
+       "formats": {
+        "large": {
+         "ext": ".jpg",
+         "url": "/uploads/large_DSC_03472_54460db2b0.jpg",
+         "hash": "large_DSC_03472_54460db2b0",
+         "mime": "image/jpeg",
+         "name": "large_DSC03472.jpg",
+         "path": null,
+         "size": 98.61,
+         "width": 1000,
+         "height": 668,
+         "sizeInBytes": 98611
+        },
+        "small": {
+         "ext": ".jpg",
+         "url": "/uploads/small_DSC_03472_54460db2b0.jpg",
+         "hash": "small_DSC_03472_54460db2b0",
+         "mime": "image/jpeg",
+         "name": "small_DSC03472.jpg",
+         "path": null,
+         "size": 34.97,
+         "width": 500,
+         "height": 334,
+         "sizeInBytes": 34966
+        },
+        "medium": {
+         "ext": ".jpg",
+         "url": "/uploads/medium_DSC_03472_54460db2b0.jpg",
+         "hash": "medium_DSC_03472_54460db2b0",
+         "mime": "image/jpeg",
+         "name": "medium_DSC03472.jpg",
+         "path": null,
+         "size": 63.9,
+         "width": 750,
+         "height": 501,
+         "sizeInBytes": 63897
+        },
+        "thumbnail": {
+         "ext": ".jpg",
+         "url": "/uploads/thumbnail_DSC_03472_54460db2b0.jpg",
+         "hash": "thumbnail_DSC_03472_54460db2b0",
+         "mime": "image/jpeg",
+         "name": "thumbnail_DSC03472.jpg",
+         "path": null,
+         "size": 10.69,
+         "width": 234,
+         "height": 156,
+         "sizeInBytes": 10686
+        }
+       },
+       "hash": "DSC_03472_54460db2b0",
+       "ext": ".jpg",
+       "mime": "image/jpeg",
+       "size": 841.36,
+       "url": "/uploads/DSC_03472_54460db2b0.jpg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:52:33.364Z",
+       "updatedAt": "2026-04-01T08:52:33.364Z",
+       "publishedAt": "2026-04-01T08:52:33.365Z"
+      },
+      {
+       "id": 46,
+       "documentId": "afqhrkdvqt3v29zxiarb46hn",
+       "name": "DSC03465.jpg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 3896,
+       "height": 2423,
+       "formats": {
+        "large": {
+         "ext": ".jpg",
+         "url": "/uploads/large_DSC_03465_17a408dd5c.jpg",
+         "hash": "large_DSC_03465_17a408dd5c",
+         "mime": "image/jpeg",
+         "name": "large_DSC03465.jpg",
+         "path": null,
+         "size": 97.71,
+         "width": 1000,
+         "height": 622,
+         "sizeInBytes": 97713
+        },
+        "small": {
+         "ext": ".jpg",
+         "url": "/uploads/small_DSC_03465_17a408dd5c.jpg",
+         "hash": "small_DSC_03465_17a408dd5c",
+         "mime": "image/jpeg",
+         "name": "small_DSC03465.jpg",
+         "path": null,
+         "size": 32.51,
+         "width": 500,
+         "height": 311,
+         "sizeInBytes": 32509
+        },
+        "medium": {
+         "ext": ".jpg",
+         "url": "/uploads/medium_DSC_03465_17a408dd5c.jpg",
+         "hash": "medium_DSC_03465_17a408dd5c",
+         "mime": "image/jpeg",
+         "name": "medium_DSC03465.jpg",
+         "path": null,
+         "size": 60.95,
+         "width": 750,
+         "height": 466,
+         "sizeInBytes": 60953
+        },
+        "thumbnail": {
+         "ext": ".jpg",
+         "url": "/uploads/thumbnail_DSC_03465_17a408dd5c.jpg",
+         "hash": "thumbnail_DSC_03465_17a408dd5c",
+         "mime": "image/jpeg",
+         "name": "thumbnail_DSC03465.jpg",
+         "path": null,
+         "size": 10.71,
+         "width": 245,
+         "height": 152,
+         "sizeInBytes": 10710
+        }
+       },
+       "hash": "DSC_03465_17a408dd5c",
+       "ext": ".jpg",
+       "mime": "image/jpeg",
+       "size": 803.69,
+       "url": "/uploads/DSC_03465_17a408dd5c.jpg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:52:46.405Z",
+       "updatedAt": "2026-04-01T08:52:46.405Z",
+       "publishedAt": "2026-04-01T08:52:46.405Z"
+      },
+      {
+       "id": 47,
+       "documentId": "lpnl6yw0887ij0y6bxwtp15r",
+       "name": "DSC03503.jpg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 4129,
+       "height": 2712,
+       "formats": {
+        "large": {
+         "ext": ".jpg",
+         "url": "/uploads/large_DSC_03503_dafd35e776.jpg",
+         "hash": "large_DSC_03503_dafd35e776",
+         "mime": "image/jpeg",
+         "name": "large_DSC03503.jpg",
+         "path": null,
+         "size": 73.72,
+         "width": 1000,
+         "height": 657,
+         "sizeInBytes": 73724
+        },
+        "small": {
+         "ext": ".jpg",
+         "url": "/uploads/small_DSC_03503_dafd35e776.jpg",
+         "hash": "small_DSC_03503_dafd35e776",
+         "mime": "image/jpeg",
+         "name": "small_DSC03503.jpg",
+         "path": null,
+         "size": 27.68,
+         "width": 500,
+         "height": 328,
+         "sizeInBytes": 27683
+        },
+        "medium": {
+         "ext": ".jpg",
+         "url": "/uploads/medium_DSC_03503_dafd35e776.jpg",
+         "hash": "medium_DSC_03503_dafd35e776",
+         "mime": "image/jpeg",
+         "name": "medium_DSC03503.jpg",
+         "path": null,
+         "size": 48.48,
+         "width": 750,
+         "height": 493,
+         "sizeInBytes": 48481
+        },
+        "thumbnail": {
+         "ext": ".jpg",
+         "url": "/uploads/thumbnail_DSC_03503_dafd35e776.jpg",
+         "hash": "thumbnail_DSC_03503_dafd35e776",
+         "mime": "image/jpeg",
+         "name": "thumbnail_DSC03503.jpg",
+         "path": null,
+         "size": 9.46,
+         "width": 237,
+         "height": 156,
+         "sizeInBytes": 9458
+        }
+       },
+       "hash": "DSC_03503_dafd35e776",
+       "ext": ".jpg",
+       "mime": "image/jpeg",
+       "size": 527.99,
+       "url": "/uploads/DSC_03503_dafd35e776.jpg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:52:58.846Z",
+       "updatedAt": "2026-04-01T08:52:58.846Z",
+       "publishedAt": "2026-04-01T08:52:58.847Z"
+      },
+      {
+       "id": 48,
+       "documentId": "h5w2azb3eufhl1yk83q58gti",
+       "name": "DSC03488.jpg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 4240,
+       "height": 2832,
+       "formats": {
+        "large": {
+         "ext": ".jpg",
+         "url": "/uploads/large_DSC_03488_4541539d47.jpg",
+         "hash": "large_DSC_03488_4541539d47",
+         "mime": "image/jpeg",
+         "name": "large_DSC03488.jpg",
+         "path": null,
+         "size": 60.55,
+         "width": 1000,
+         "height": 668,
+         "sizeInBytes": 60554
+        },
+        "small": {
+         "ext": ".jpg",
+         "url": "/uploads/small_DSC_03488_4541539d47.jpg",
+         "hash": "small_DSC_03488_4541539d47",
+         "mime": "image/jpeg",
+         "name": "small_DSC03488.jpg",
+         "path": null,
+         "size": 22.59,
+         "width": 500,
+         "height": 334,
+         "sizeInBytes": 22587
+        },
+        "medium": {
+         "ext": ".jpg",
+         "url": "/uploads/medium_DSC_03488_4541539d47.jpg",
+         "hash": "medium_DSC_03488_4541539d47",
+         "mime": "image/jpeg",
+         "name": "medium_DSC03488.jpg",
+         "path": null,
+         "size": 40.02,
+         "width": 750,
+         "height": 501,
+         "sizeInBytes": 40021
+        },
+        "thumbnail": {
+         "ext": ".jpg",
+         "url": "/uploads/thumbnail_DSC_03488_4541539d47.jpg",
+         "hash": "thumbnail_DSC_03488_4541539d47",
+         "mime": "image/jpeg",
+         "name": "thumbnail_DSC03488.jpg",
+         "path": null,
+         "size": 7.44,
+         "width": 234,
+         "height": 156,
+         "sizeInBytes": 7444
+        }
+       },
+       "hash": "DSC_03488_4541539d47",
+       "ext": ".jpg",
+       "mime": "image/jpeg",
+       "size": 398.16,
+       "url": "/uploads/DSC_03488_4541539d47.jpg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:53:08.454Z",
+       "updatedAt": "2026-04-01T08:53:08.454Z",
+       "publishedAt": "2026-04-01T08:53:08.455Z"
+      },
+      {
+       "id": 49,
+       "documentId": "ghbk8y8rwr7qgizdhirql39u",
+       "name": "mcg_life_20260122_164051 (1).jpeg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 1600,
+       "height": 983,
+       "formats": {
+        "large": {
+         "ext": ".jpeg",
+         "url": "/uploads/large_mcg_life_20260122_164051_1_1749fe58e3.jpeg",
+         "hash": "large_mcg_life_20260122_164051_1_1749fe58e3",
+         "mime": "image/jpeg",
+         "name": "large_mcg_life_20260122_164051 (1).jpeg",
+         "path": null,
+         "size": 142.4,
+         "width": 1000,
+         "height": 614,
+         "sizeInBytes": 142397
+        },
+        "small": {
+         "ext": ".jpeg",
+         "url": "/uploads/small_mcg_life_20260122_164051_1_1749fe58e3.jpeg",
+         "hash": "small_mcg_life_20260122_164051_1_1749fe58e3",
+         "mime": "image/jpeg",
+         "name": "small_mcg_life_20260122_164051 (1).jpeg",
+         "path": null,
+         "size": 45.69,
+         "width": 500,
+         "height": 307,
+         "sizeInBytes": 45693
+        },
+        "medium": {
+         "ext": ".jpeg",
+         "url": "/uploads/medium_mcg_life_20260122_164051_1_1749fe58e3.jpeg",
+         "hash": "medium_mcg_life_20260122_164051_1_1749fe58e3",
+         "mime": "image/jpeg",
+         "name": "medium_mcg_life_20260122_164051 (1).jpeg",
+         "path": null,
+         "size": 90.51,
+         "width": 750,
+         "height": 461,
+         "sizeInBytes": 90511
+        },
+        "thumbnail": {
+         "ext": ".jpeg",
+         "url": "/uploads/thumbnail_mcg_life_20260122_164051_1_1749fe58e3.jpeg",
+         "hash": "thumbnail_mcg_life_20260122_164051_1_1749fe58e3",
+         "mime": "image/jpeg",
+         "name": "thumbnail_mcg_life_20260122_164051 (1).jpeg",
+         "path": null,
+         "size": 13.26,
+         "width": 245,
+         "height": 150,
+         "sizeInBytes": 13258
+        }
+       },
+       "hash": "mcg_life_20260122_164051_1_1749fe58e3",
+       "ext": ".jpeg",
+       "mime": "image/jpeg",
+       "size": 262.11,
+       "url": "/uploads/mcg_life_20260122_164051_1_1749fe58e3.jpeg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:53:15.235Z",
+       "updatedAt": "2026-04-01T08:53:15.235Z",
+       "publishedAt": "2026-04-01T08:53:15.235Z"
+      }
+     ]
+    },
+    {
+     "id": 17,
+     "documentId": "gock7og0my0aajfvqi6eyy6s",
+     "title": "Celebrations @ MCG  ",
+     "speed": 50,
+     "reverse": false,
+     "order": 2,
+     "createdAt": "2026-02-16T12:29:39.756Z",
+     "updatedAt": "2026-07-13T11:55:47.388Z",
+     "publishedAt": "2026-07-13T11:55:47.429Z",
+     "images": [
+      {
+       "id": 38,
+       "documentId": "vskyckqvcq743sp88ahv8jp9",
+       "name": "mcg_life_20260122_164051.jpeg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 1200,
+       "height": 1600,
+       "formats": {
+        "large": {
+         "ext": ".jpeg",
+         "url": "/uploads/large_mcg_life_20260122_164051_a4f3acd682.jpeg",
+         "hash": "large_mcg_life_20260122_164051_a4f3acd682",
+         "mime": "image/jpeg",
+         "name": "large_mcg_life_20260122_164051.jpeg",
+         "path": null,
+         "size": 142.49,
+         "width": 750,
+         "height": 1000,
+         "sizeInBytes": 142490
+        },
+        "small": {
+         "ext": ".jpeg",
+         "url": "/uploads/small_mcg_life_20260122_164051_a4f3acd682.jpeg",
+         "hash": "small_mcg_life_20260122_164051_a4f3acd682",
+         "mime": "image/jpeg",
+         "name": "small_mcg_life_20260122_164051.jpeg",
+         "path": null,
+         "size": 35.49,
+         "width": 375,
+         "height": 500,
+         "sizeInBytes": 35487
+        },
+        "medium": {
+         "ext": ".jpeg",
+         "url": "/uploads/medium_mcg_life_20260122_164051_a4f3acd682.jpeg",
+         "hash": "medium_mcg_life_20260122_164051_a4f3acd682",
+         "mime": "image/jpeg",
+         "name": "medium_mcg_life_20260122_164051.jpeg",
+         "path": null,
+         "size": 80.87,
+         "width": 563,
+         "height": 750,
+         "sizeInBytes": 80873
+        },
+        "thumbnail": {
+         "ext": ".jpeg",
+         "url": "/uploads/thumbnail_mcg_life_20260122_164051_a4f3acd682.jpeg",
+         "hash": "thumbnail_mcg_life_20260122_164051_a4f3acd682",
+         "mime": "image/jpeg",
+         "name": "thumbnail_mcg_life_20260122_164051.jpeg",
+         "path": null,
+         "size": 4.88,
+         "width": 117,
+         "height": 156,
+         "sizeInBytes": 4879
+        }
+       },
+       "hash": "mcg_life_20260122_164051_a4f3acd682",
+       "ext": ".jpeg",
+       "mime": "image/jpeg",
+       "size": 315.34,
+       "url": "/uploads/mcg_life_20260122_164051_a4f3acd682.jpeg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:47:51.029Z",
+       "updatedAt": "2026-04-01T08:47:51.029Z",
+       "publishedAt": "2026-04-01T08:47:51.029Z"
+      },
+      {
+       "id": 39,
+       "documentId": "sgd93osytxlqu6ncdyy6k2kv",
+       "name": "mcg_life_20260122_164051_6.jpeg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 1200,
+       "height": 1600,
+       "formats": {
+        "large": {
+         "ext": ".jpeg",
+         "url": "/uploads/large_mcg_life_20260122_164051_6_df2f9877e9.jpeg",
+         "hash": "large_mcg_life_20260122_164051_6_df2f9877e9",
+         "mime": "image/jpeg",
+         "name": "large_mcg_life_20260122_164051_6.jpeg",
+         "path": null,
+         "size": 168.84,
+         "width": 750,
+         "height": 1000,
+         "sizeInBytes": 168837
+        },
+        "small": {
+         "ext": ".jpeg",
+         "url": "/uploads/small_mcg_life_20260122_164051_6_df2f9877e9.jpeg",
+         "hash": "small_mcg_life_20260122_164051_6_df2f9877e9",
+         "mime": "image/jpeg",
+         "name": "small_mcg_life_20260122_164051_6.jpeg",
+         "path": null,
+         "size": 49.41,
+         "width": 375,
+         "height": 500,
+         "sizeInBytes": 49408
+        },
+        "medium": {
+         "ext": ".jpeg",
+         "url": "/uploads/medium_mcg_life_20260122_164051_6_df2f9877e9.jpeg",
+         "hash": "medium_mcg_life_20260122_164051_6_df2f9877e9",
+         "mime": "image/jpeg",
+         "name": "medium_mcg_life_20260122_164051_6.jpeg",
+         "path": null,
+         "size": 102.88,
+         "width": 563,
+         "height": 750,
+         "sizeInBytes": 102878
+        },
+        "thumbnail": {
+         "ext": ".jpeg",
+         "url": "/uploads/thumbnail_mcg_life_20260122_164051_6_df2f9877e9.jpeg",
+         "hash": "thumbnail_mcg_life_20260122_164051_6_df2f9877e9",
+         "mime": "image/jpeg",
+         "name": "thumbnail_mcg_life_20260122_164051_6.jpeg",
+         "path": null,
+         "size": 6.67,
+         "width": 117,
+         "height": 156,
+         "sizeInBytes": 6670
+        }
+       },
+       "hash": "mcg_life_20260122_164051_6_df2f9877e9",
+       "ext": ".jpeg",
+       "mime": "image/jpeg",
+       "size": 338.71,
+       "url": "/uploads/mcg_life_20260122_164051_6_df2f9877e9.jpeg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:48:46.310Z",
+       "updatedAt": "2026-04-01T08:48:46.310Z",
+       "publishedAt": "2026-04-01T08:48:46.311Z"
+      },
+      {
+       "id": 40,
+       "documentId": "pbqjyx76t5nk5gl4h3ixlhbh",
+       "name": "mcg_life_20260122_164051_4.jpeg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 1200,
+       "height": 1600,
+       "formats": {
+        "large": {
+         "ext": ".jpeg",
+         "url": "/uploads/large_mcg_life_20260122_164051_4_c77cb1f640.jpeg",
+         "hash": "large_mcg_life_20260122_164051_4_c77cb1f640",
+         "mime": "image/jpeg",
+         "name": "large_mcg_life_20260122_164051_4.jpeg",
+         "path": null,
+         "size": 120.26,
+         "width": 750,
+         "height": 1000,
+         "sizeInBytes": 120255
+        },
+        "small": {
+         "ext": ".jpeg",
+         "url": "/uploads/small_mcg_life_20260122_164051_4_c77cb1f640.jpeg",
+         "hash": "small_mcg_life_20260122_164051_4_c77cb1f640",
+         "mime": "image/jpeg",
+         "name": "small_mcg_life_20260122_164051_4.jpeg",
+         "path": null,
+         "size": 39.84,
+         "width": 375,
+         "height": 500,
+         "sizeInBytes": 39839
+        },
+        "medium": {
+         "ext": ".jpeg",
+         "url": "/uploads/medium_mcg_life_20260122_164051_4_c77cb1f640.jpeg",
+         "hash": "medium_mcg_life_20260122_164051_4_c77cb1f640",
+         "mime": "image/jpeg",
+         "name": "medium_mcg_life_20260122_164051_4.jpeg",
+         "path": null,
+         "size": 76.56,
+         "width": 563,
+         "height": 750,
+         "sizeInBytes": 76561
+        },
+        "thumbnail": {
+         "ext": ".jpeg",
+         "url": "/uploads/thumbnail_mcg_life_20260122_164051_4_c77cb1f640.jpeg",
+         "hash": "thumbnail_mcg_life_20260122_164051_4_c77cb1f640",
+         "mime": "image/jpeg",
+         "name": "thumbnail_mcg_life_20260122_164051_4.jpeg",
+         "path": null,
+         "size": 6.17,
+         "width": 117,
+         "height": 156,
+         "sizeInBytes": 6166
+        }
+       },
+       "hash": "mcg_life_20260122_164051_4_c77cb1f640",
+       "ext": ".jpeg",
+       "mime": "image/jpeg",
+       "size": 223.04,
+       "url": "/uploads/mcg_life_20260122_164051_4_c77cb1f640.jpeg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:49:07.623Z",
+       "updatedAt": "2026-04-01T08:49:07.623Z",
+       "publishedAt": "2026-04-01T08:49:07.625Z"
+      },
+      {
+       "id": 41,
+       "documentId": "c9whgdy6gnmg6tsmjtk6qfvi",
+       "name": "mcg_life_20260122_164051_2.jpeg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 967,
+       "height": 584,
+       "formats": {
+        "small": {
+         "ext": ".jpeg",
+         "url": "/uploads/small_mcg_life_20260122_164051_2_9cc763efc8.jpeg",
+         "hash": "small_mcg_life_20260122_164051_2_9cc763efc8",
+         "mime": "image/jpeg",
+         "name": "small_mcg_life_20260122_164051_2.jpeg",
+         "path": null,
+         "size": 37.85,
+         "width": 500,
+         "height": 302,
+         "sizeInBytes": 37854
+        },
+        "medium": {
+         "ext": ".jpeg",
+         "url": "/uploads/medium_mcg_life_20260122_164051_2_9cc763efc8.jpeg",
+         "hash": "medium_mcg_life_20260122_164051_2_9cc763efc8",
+         "mime": "image/jpeg",
+         "name": "medium_mcg_life_20260122_164051_2.jpeg",
+         "path": null,
+         "size": 69.69,
+         "width": 750,
+         "height": 453,
+         "sizeInBytes": 69693
+        },
+        "thumbnail": {
+         "ext": ".jpeg",
+         "url": "/uploads/thumbnail_mcg_life_20260122_164051_2_9cc763efc8.jpeg",
+         "hash": "thumbnail_mcg_life_20260122_164051_2_9cc763efc8",
+         "mime": "image/jpeg",
+         "name": "thumbnail_mcg_life_20260122_164051_2.jpeg",
+         "path": null,
+         "size": 11.82,
+         "width": 245,
+         "height": 148,
+         "sizeInBytes": 11821
+        }
+       },
+       "hash": "mcg_life_20260122_164051_2_9cc763efc8",
+       "ext": ".jpeg",
+       "mime": "image/jpeg",
+       "size": 101.18,
+       "url": "/uploads/mcg_life_20260122_164051_2_9cc763efc8.jpeg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:49:26.176Z",
+       "updatedAt": "2026-04-01T08:49:26.176Z",
+       "publishedAt": "2026-04-01T08:49:26.177Z"
+      },
+      {
+       "id": 42,
+       "documentId": "ym53zf79ievslukzshzbs546",
+       "name": "mcg_life_20260122_164051_1.jpeg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 960,
+       "height": 1280,
+       "formats": {
+        "large": {
+         "ext": ".jpeg",
+         "url": "/uploads/large_mcg_life_20260122_164051_1_452d872ba7.jpeg",
+         "hash": "large_mcg_life_20260122_164051_1_452d872ba7",
+         "mime": "image/jpeg",
+         "name": "large_mcg_life_20260122_164051_1.jpeg",
+         "path": null,
+         "size": 190.91,
+         "width": 750,
+         "height": 1000,
+         "sizeInBytes": 190911
+        },
+        "small": {
+         "ext": ".jpeg",
+         "url": "/uploads/small_mcg_life_20260122_164051_1_452d872ba7.jpeg",
+         "hash": "small_mcg_life_20260122_164051_1_452d872ba7",
+         "mime": "image/jpeg",
+         "name": "small_mcg_life_20260122_164051_1.jpeg",
+         "path": null,
+         "size": 57.09,
+         "width": 375,
+         "height": 500,
+         "sizeInBytes": 57092
+        },
+        "medium": {
+         "ext": ".jpeg",
+         "url": "/uploads/medium_mcg_life_20260122_164051_1_452d872ba7.jpeg",
+         "hash": "medium_mcg_life_20260122_164051_1_452d872ba7",
+         "mime": "image/jpeg",
+         "name": "medium_mcg_life_20260122_164051_1.jpeg",
+         "path": null,
+         "size": 116.92,
+         "width": 563,
+         "height": 750,
+         "sizeInBytes": 116918
+        },
+        "thumbnail": {
+         "ext": ".jpeg",
+         "url": "/uploads/thumbnail_mcg_life_20260122_164051_1_452d872ba7.jpeg",
+         "hash": "thumbnail_mcg_life_20260122_164051_1_452d872ba7",
+         "mime": "image/jpeg",
+         "name": "thumbnail_mcg_life_20260122_164051_1.jpeg",
+         "path": null,
+         "size": 7.46,
+         "width": 117,
+         "height": 156,
+         "sizeInBytes": 7462
+        }
+       },
+       "hash": "mcg_life_20260122_164051_1_452d872ba7",
+       "ext": ".jpeg",
+       "mime": "image/jpeg",
+       "size": 282.69,
+       "url": "/uploads/mcg_life_20260122_164051_1_452d872ba7.jpeg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:49:36.412Z",
+       "updatedAt": "2026-04-01T08:49:36.412Z",
+       "publishedAt": "2026-04-01T08:49:36.412Z"
+      },
+      {
+       "id": 43,
+       "documentId": "xmor4le7srnk69tghs0bj3ou",
+       "name": "mcg_life_20260122_164051_3.jpeg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 1280,
+       "height": 960,
+       "formats": {
+        "large": {
+         "ext": ".jpeg",
+         "url": "/uploads/large_mcg_life_20260122_164051_3_0c8d648635.jpeg",
+         "hash": "large_mcg_life_20260122_164051_3_0c8d648635",
+         "mime": "image/jpeg",
+         "name": "large_mcg_life_20260122_164051_3.jpeg",
+         "path": null,
+         "size": 153.4,
+         "width": 1000,
+         "height": 750,
+         "sizeInBytes": 153396
+        },
+        "small": {
+         "ext": ".jpeg",
+         "url": "/uploads/small_mcg_life_20260122_164051_3_0c8d648635.jpeg",
+         "hash": "small_mcg_life_20260122_164051_3_0c8d648635",
+         "mime": "image/jpeg",
+         "name": "small_mcg_life_20260122_164051_3.jpeg",
+         "path": null,
+         "size": 51.84,
+         "width": 500,
+         "height": 375,
+         "sizeInBytes": 51835
+        },
+        "medium": {
+         "ext": ".jpeg",
+         "url": "/uploads/medium_mcg_life_20260122_164051_3_0c8d648635.jpeg",
+         "hash": "medium_mcg_life_20260122_164051_3_0c8d648635",
+         "mime": "image/jpeg",
+         "name": "medium_mcg_life_20260122_164051_3.jpeg",
+         "path": null,
+         "size": 99.82,
+         "width": 750,
+         "height": 563,
+         "sizeInBytes": 99820
+        },
+        "thumbnail": {
+         "ext": ".jpeg",
+         "url": "/uploads/thumbnail_mcg_life_20260122_164051_3_0c8d648635.jpeg",
+         "hash": "thumbnail_mcg_life_20260122_164051_3_0c8d648635",
+         "mime": "image/jpeg",
+         "name": "thumbnail_mcg_life_20260122_164051_3.jpeg",
+         "path": null,
+         "size": 11.36,
+         "width": 208,
+         "height": 156,
+         "sizeInBytes": 11361
+        }
+       },
+       "hash": "mcg_life_20260122_164051_3_0c8d648635",
+       "ext": ".jpeg",
+       "mime": "image/jpeg",
+       "size": 210.21,
+       "url": "/uploads/mcg_life_20260122_164051_3_0c8d648635.jpeg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:49:46.476Z",
+       "updatedAt": "2026-04-01T08:49:46.476Z",
+       "publishedAt": "2026-04-01T08:49:46.477Z"
+      },
+      {
+       "id": 44,
+       "documentId": "bk8tmv19j3synncqyzjjclk4",
+       "name": "mcg_life_20260122_164051_5.jpeg",
+       "alternativeText": null,
+       "caption": null,
+       "focalPoint": null,
+       "width": 1280,
+       "height": 960,
+       "formats": {
+        "large": {
+         "ext": ".jpeg",
+         "url": "/uploads/large_mcg_life_20260122_164051_5_cc1e01aaab.jpeg",
+         "hash": "large_mcg_life_20260122_164051_5_cc1e01aaab",
+         "mime": "image/jpeg",
+         "name": "large_mcg_life_20260122_164051_5.jpeg",
+         "path": null,
+         "size": 136.45,
+         "width": 1000,
+         "height": 750,
+         "sizeInBytes": 136448
+        },
+        "small": {
+         "ext": ".jpeg",
+         "url": "/uploads/small_mcg_life_20260122_164051_5_cc1e01aaab.jpeg",
+         "hash": "small_mcg_life_20260122_164051_5_cc1e01aaab",
+         "mime": "image/jpeg",
+         "name": "small_mcg_life_20260122_164051_5.jpeg",
+         "path": null,
+         "size": 40.1,
+         "width": 500,
+         "height": 375,
+         "sizeInBytes": 40103
+        },
+        "medium": {
+         "ext": ".jpeg",
+         "url": "/uploads/medium_mcg_life_20260122_164051_5_cc1e01aaab.jpeg",
+         "hash": "medium_mcg_life_20260122_164051_5_cc1e01aaab",
+         "mime": "image/jpeg",
+         "name": "medium_mcg_life_20260122_164051_5.jpeg",
+         "path": null,
+         "size": 83.2,
+         "width": 750,
+         "height": 563,
+         "sizeInBytes": 83201
+        },
+        "thumbnail": {
+         "ext": ".jpeg",
+         "url": "/uploads/thumbnail_mcg_life_20260122_164051_5_cc1e01aaab.jpeg",
+         "hash": "thumbnail_mcg_life_20260122_164051_5_cc1e01aaab",
+         "mime": "image/jpeg",
+         "name": "thumbnail_mcg_life_20260122_164051_5.jpeg",
+         "path": null,
+         "size": 8.43,
+         "width": 208,
+         "height": 156,
+         "sizeInBytes": 8427
+        }
+       },
+       "hash": "mcg_life_20260122_164051_5_cc1e01aaab",
+       "ext": ".jpeg",
+       "mime": "image/jpeg",
+       "size": 197.44,
+       "url": "/uploads/mcg_life_20260122_164051_5_cc1e01aaab.jpeg",
+       "previewUrl": null,
+       "provider": "local",
+       "provider_metadata": null,
+       "createdAt": "2026-04-01T08:49:54.596Z",
+       "updatedAt": "2026-04-01T08:49:54.596Z",
+       "publishedAt": "2026-04-01T08:49:54.596Z"
+      }
+     ]
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 2
+    }
+   }
+  }
+ },
+ "careers-page": {
+  "status": 200,
+  "name": "careers-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 5,
+    "documentId": "aizkn8jf0m0l6itb9ftm21nk",
+    "heroTitle": "Build Your Career",
+    "heroHighlightedWords": [
+     "With Us"
+    ],
+    "heroDescription": "Join a team of 2,200+ professionals driving innovation across finance, education, technology, and renewable energy. ",
+    "whyJoinTitle": "Why Join MCG?",
+    "whyJoinDescription": "We believe in empowering our people to reach their full potential through continuous learning, innovation, and collaboration.",
+    "openingsTitle": "Current Openings",
+    "openingsDescription": "Explore opportunities across our diverse business verticals",
+    "openingsBodyText": "We are constantly looking for talented individuals to join our team. Visit our careers portal to explore current opportunities.",
+    "openingsEmail": "careers@marwadichandarana.com",
+    "lifeAtMcgTitle": "Life at MCG",
+    "lifeAtMcgDescription": "At Marwadi Chandarana Group, we foster an environment of collaboration, innovation, and continuous learning. Our diverse team works together to create lasting impact across industries while maintaining a healthy work-life balance.",
+    "createdAt": "2026-02-16T12:19:30.244Z",
+    "updatedAt": "2026-04-01T06:39:36.562Z",
+    "publishedAt": "2026-04-01T06:39:36.584Z"
+   },
+   "meta": {}
+  }
+ },
+ "categories": {
+  "status": 200,
+  "name": "Category",
+  "kind": "collectionType",
+  "body": {
+   "data": [],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 0,
+     "total": 0
+    }
+   }
+  }
+ },
+ "contact-offices": {
+  "status": 200,
+  "name": "contact-office",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "ndvgek77jtdil2plvsc1gm2y",
+     "name": "Registered Office",
+     "address": "X-change Plaza, Office no. 1201 to 1205, 12th Floor, Building No. 53E, Zone-5, Road 5E, GIFT CITY, Gandhinagar- 382355, Gujarat, India",
+     "phone": "+91 079 69218200",
+     "email": "inquiry@marwadichandarana.com",
+     "order": 1,
+     "createdAt": "2026-02-12T23:46:01.621Z",
+     "updatedAt": "2026-02-12T23:46:01.621Z",
+     "publishedAt": "2026-02-12T23:46:02.327Z"
+    },
+    {
+     "id": 4,
+     "documentId": "xc497l84yf2qdw2mypo9t79m",
+     "name": "Corporate Office",
+     "address": "Chandarana House, Dr. Radha Krishnan Road, Kathiyawad Gymkhana, Rajkot – 360001",
+     "phone": "+91 281 6199100 / 101",
+     "email": "inquiry@marwadichandarana.com",
+     "order": 2,
+     "createdAt": "2026-02-12T23:47:30.019Z",
+     "updatedAt": "2026-02-12T23:47:30.019Z",
+     "publishedAt": "2026-02-12T23:47:30.720Z"
+    },
+    {
+     "id": 11,
+     "documentId": "w6zq20ve1xa5alga9wmhxvqn",
+     "name": "Branch Office",
+     "address": "1901 - 1902, 19th Floor, A-Wing, Lotus Corporate Park, Off Western Express Highway, Goregaon (E), Mumbai - 400063",
+     "phone": "+91 2262453333 ",
+     "email": "inquiry@marwadichandarana.com",
+     "order": 4,
+     "createdAt": "2026-02-12T23:48:41.898Z",
+     "updatedAt": "2026-06-23T05:45:38.448Z",
+     "publishedAt": "2026-06-23T05:45:38.549Z"
+    },
+    {
+     "id": 13,
+     "documentId": "gqv00svr3odhr5uxcf1k1l1p",
+     "name": "Branch Office ",
+     "address": "ALAP-B, 03rd Floor, Office No. 301, 302, 303, Opp. Shastri Maidan, Rajkot- 360001, Gujarat, India",
+     "phone": "+91 281 6199100 / 101",
+     "email": "inquiry@marwadichandarana.com",
+     "order": 3,
+     "createdAt": "2026-02-12T23:48:07.127Z",
+     "updatedAt": "2026-07-13T11:56:20.682Z",
+     "publishedAt": "2026-07-13T11:56:20.704Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "contact-page": {
+  "status": 200,
+  "name": "contact-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 5,
+    "documentId": "ehcyekbkm7lyrf18x7nc9fvz",
+    "heroTitle": "Get in ",
+    "heroHighlightedWord": "Touch",
+    "heroDescription": "Have a question or want to partner with us? We'd love to hear from you.",
+    "createdAt": "2026-02-12T23:44:45.447Z",
+    "updatedAt": "2026-07-03T07:36:53.995Z",
+    "publishedAt": "2026-07-03T07:36:54.053Z"
+   },
+   "meta": {}
+  }
+ },
+ "depository-participant-features": {
+  "status": 200,
+  "name": "depository-participant-feature",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 4,
+     "documentId": "riann0irhakfkpeg54kjarsu",
+     "icon": "FileCheck",
+     "title": "Transfers & Pledges",
+     "description": "Efficient transfers, pledges, and de-pledges with compliance checks.",
+     "order": 1,
+     "createdAt": "2026-03-16T08:13:32.037Z",
+     "updatedAt": "2026-03-16T08:13:32.037Z",
+     "publishedAt": "2026-03-16T08:13:32.043Z"
+    },
+    {
+     "id": 6,
+     "documentId": "ab6tmvnf9c6wtulmgv52pk4b",
+     "icon": "Shield",
+     "title": "Corporate Actions",
+     "description": "Timely processing of dividends, splits, bonus, and rights issues.",
+     "order": 2,
+     "createdAt": "2026-03-16T08:13:53.694Z",
+     "updatedAt": "2026-03-16T08:13:53.694Z",
+     "publishedAt": "2026-03-16T08:13:53.705Z"
+    },
+    {
+     "id": 8,
+     "documentId": "ku4jky44iyjs2pmw9582r2vv",
+     "icon": "RefreshCw",
+     "title": "Online Services",
+     "description": "Convenient digital interactions for statements and service requests.",
+     "order": 3,
+     "createdAt": "2026-03-16T08:14:09.138Z",
+     "updatedAt": "2026-03-16T08:14:09.138Z",
+     "publishedAt": "2026-03-16T08:14:09.146Z"
+    },
+    {
+     "id": 10,
+     "documentId": "a517w071d0ytwnff0r87apsq",
+     "icon": "Package",
+     "title": "Demat Accounts ",
+     "description": "Paperless securities holding with secure access via NSDL & CDSL.",
+     "order": 0,
+     "createdAt": "2026-03-16T08:13:18.048Z",
+     "updatedAt": "2026-07-03T07:33:14.136Z",
+     "publishedAt": "2026-07-03T07:33:14.157Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "depository-participant-page": {
+  "status": 200,
+  "name": "depository-participant-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 4,
+    "documentId": "wcegh046nyulg5ulv92gzze1",
+    "heroTitle": "Depository ",
+    "heroHighlightedWord": "Participant",
+    "heroDescription": "Secure, compliant, and efficient depository services across NSDL and CDSL.",
+    "descriptionParagraphs": [
+     "We provide secure paperless management of securities with seamless access to demat accounts registered under NSDL and CDSL. Our platform supports efficient transfers, pledges, and de-pledges while maintaining strict compliance and transparency.",
+     "Corporate actions are handled with accuracy and speed, ensuring investors receive timely benefits. With online services and robust support, managing your holdings is simple and reliable."
+    ],
+    "createdAt": "2026-03-16T08:12:48.127Z",
+    "updatedAt": "2026-07-03T07:37:17.730Z",
+    "publishedAt": "2026-07-03T07:37:17.752Z"
+   },
+   "meta": {}
+  }
+ },
+ "distribution-services-features": {
+  "status": 200,
+  "name": "distribution-services-feature",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "ld3tc2d9vqz91j3fg2kxt0ua",
+     "icon": "TrendingUp",
+     "title": "Mutual Funds",
+     "description": "Goal-aligned MF distribution with SIPs and lumpsum options.",
+     "order": 1,
+     "createdAt": "2026-03-16T07:38:04.203Z",
+     "updatedAt": "2026-03-16T07:38:04.203Z",
+     "publishedAt": "2026-03-16T07:38:04.213Z"
+    },
+    {
+     "id": 6,
+     "documentId": "sosqpoi9rs5bhiwtmfvl22v9",
+     "icon": "Ticket",
+     "title": "IPO Distribution",
+     "description": "End-to-end application support for primary market participation.",
+     "order": 3,
+     "createdAt": "2026-03-16T07:38:38.215Z",
+     "updatedAt": "2026-03-16T07:38:38.215Z",
+     "publishedAt": "2026-03-16T07:38:38.226Z"
+    },
+    {
+     "id": 8,
+     "documentId": "b8qg5ix1is6xpziticulbb0o",
+     "icon": "Layers",
+     "title": "Structured Products",
+     "description": "Curated strategies tailored to investor risk profiles.",
+     "order": 4,
+     "createdAt": "2026-03-16T07:38:54.688Z",
+     "updatedAt": "2026-03-16T07:38:54.688Z",
+     "publishedAt": "2026-03-16T07:38:54.698Z"
+    },
+    {
+     "id": 10,
+     "documentId": "qrc5zmvczc6z3bh2loyqtnmi",
+     "icon": "Coins",
+     "title": "Bonds & NFOs ",
+     "description": "Access to fixed-income products and new fund offerings.",
+     "order": 2,
+     "createdAt": "2026-03-16T07:38:21.796Z",
+     "updatedAt": "2026-07-03T07:33:50.666Z",
+     "publishedAt": "2026-07-03T07:33:50.696Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "distribution-services-page": {
+  "status": 200,
+  "name": "distribution-services-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 2,
+    "documentId": "kh0v3tpz0iixzl58ojv11w77",
+    "heroTitle": "Distribution",
+    "heroHighlightedWord": "Services",
+    "heroDescription": "Advisory-led distribution aligned to financial objectives and risk profiles.",
+    "descriptionParagraphs": [
+     "We connect investors with a broad suite of investment avenues—from Mutual Funds and Bonds to NFOs and IPOs. Our approach emphasizes suitability, transparency, and disciplined portfolio construction tailored to individual goals.",
+     "With research-backed insights and structured product access, investors benefit from diversified opportunities across market cycles."
+    ],
+    "createdAt": "2026-03-16T07:37:37.138Z",
+    "updatedAt": "2026-03-16T07:37:37.138Z",
+    "publishedAt": "2026-03-16T07:37:37.159Z"
+   },
+   "meta": {}
+  }
+ },
+ "etf-precious-metals-features": {
+  "status": 200,
+  "name": "etf-precious-metals-feature",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "hyqc9q0p3r41hkclkxmweuza",
+     "icon": "Coins",
+     "title": "Gold ETFs",
+     "description": "Efficient gold exposure without storage or making charges.",
+     "order": 1,
+     "createdAt": "2026-03-16T07:55:24.507Z",
+     "updatedAt": "2026-03-16T07:55:24.507Z",
+     "publishedAt": "2026-03-16T07:55:24.515Z"
+    },
+    {
+     "id": 4,
+     "documentId": "ktw63tcvx7d8qby8e0vqs08a",
+     "icon": "Gem",
+     "title": "Silver ETFs",
+     "description": "Transparent pricing and robust liquidity for silver investments.",
+     "order": 2,
+     "createdAt": "2026-03-16T07:55:44.130Z",
+     "updatedAt": "2026-03-16T07:55:44.130Z",
+     "publishedAt": "2026-03-16T07:55:44.142Z"
+    },
+    {
+     "id": 6,
+     "documentId": "g5dflls1k2osz8xi29ssgy81",
+     "icon": "CircleDollarSign",
+     "title": "Platinum ETFs",
+     "description": "Diversify with platinum to complement precious metal allocation.",
+     "order": 3,
+     "createdAt": "2026-03-16T07:55:59.200Z",
+     "updatedAt": "2026-03-16T07:55:59.200Z",
+     "publishedAt": "2026-03-16T07:55:59.214Z"
+    },
+    {
+     "id": 8,
+     "documentId": "ivbqm0z0bzirbtblxarhmccx",
+     "icon": "Scale",
+     "title": "Inflation Protection",
+     "description": "Hedge portfolios against inflation with metal-backed instruments.",
+     "order": 4,
+     "createdAt": "2026-03-16T07:56:19.055Z",
+     "updatedAt": "2026-03-16T07:56:19.055Z",
+     "publishedAt": "2026-03-16T07:56:19.064Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "etf-precious-metals-page": {
+  "status": 200,
+  "name": "etf-precious-metals-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 2,
+    "documentId": "k8301gi05b6cherwgodl2xbt",
+    "heroTitle": "ETF -",
+    "heroHighlightedWord": "Precious Metals",
+    "heroDescription": "Efficient access to precious metals via ETFs without storage complexity.",
+    "descriptionParagraphs": [
+     "Precious metals ETFs offer a streamlined way to gain exposure to gold, silver, and platinum without the logistics and costs of physical storage. Suitable for retail, HNI, and institutional investors seeking diversification and inflation hedges.",
+     "With transparent pricing and robust liquidity, ETFs provide efficient execution and portfolio integration alongside traditional asset classes."
+    ],
+    "createdAt": "2026-03-16T07:55:00.775Z",
+    "updatedAt": "2026-03-16T07:55:00.775Z",
+    "publishedAt": "2026-03-16T07:55:00.787Z"
+   },
+   "meta": {}
+  }
+ },
+ "footer-content": {
+  "status": 200,
+  "name": "footer-content",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 7,
+    "documentId": "bb1onks0tk3zpi1d94itfxmp",
+    "companyDescription": "Advancing capital and share markets through trading, broking, merchant banking, depository participant, distribution services, ETFs, and agri commodities.",
+    "quickLinks": [
+     {
+      "href": "/about",
+      "label": "About Us"
+     },
+     {
+      "href": "/vision-mission",
+      "label": "Vision & Mission"
+     },
+     {
+      "href": "/leadership",
+      "label": "Leadership"
+     },
+     {
+      "href": "/group-companies",
+      "label": "Group Companies"
+     },
+     {
+      "href": "https://broking.marwadichandaranagroup.com",
+      "label": "Broking",
+      "target": "_blank"
+     },
+     {
+      "href": "https://ib.marwadichandaranagroup.com",
+      "label": "Merchant Banking",
+      "target": "_blank"
+     },
+     {
+      "href": "/investment-adviser",
+      "label": "Investment Adviser"
+     },
+     {
+      "href": "/fund-management",
+      "label": "Fund Management"
+     },
+     {
+      "href": "/careers",
+      "label": "Careers"
+     },
+     {
+      "href": "/sebi-details",
+      "label": "SEBI Registration Details"
+     }
+    ],
+    "verticalLinks": [
+     {
+      "href": "/verticals/broking",
+      "label": "Broking"
+     },
+     {
+      "href": "/verticals/algo-trading",
+      "label": "Algo Trading"
+     },
+     {
+      "href": "/verticals/hft-trading",
+      "label": "HFT Trading"
+     },
+     {
+      "href": "/verticals/merchant-banking",
+      "label": "Merchant Banking"
+     },
+     {
+      "href": "/verticals/distribution-services",
+      "label": "*Distribution Services"
+     },
+     {
+      "href": "/verticals/etf-precious-metals",
+      "label": "ETF - Precious Metals"
+     },
+     {
+      "href": "/verticals/depository-participant",
+      "label": "Depository Participant"
+     }
+    ],
+    "contactAddress": "Chandarana House, Dr. Radha Krishnan Road, Kathiyawad Gymkhana, Rajkot – 360001",
+    "contactAddressMapUrl": "https://www.google.com/maps/search/?api=1&query=Chandarana%20House%2C%20Kathiyawad%20Gymkhana%2C%20Rajkot%20-%20360001",
+    "contactEmail": "inquiry@marwadichandarana.com",
+    "contactPhone": "+91 281 6199100 / 101",
+    "socialLinks": [
+     {
+      "href": "https://www.linkedin.com/company/mcibpl/?originalSubdomain=in",
+      "label": "LinkedIn",
+      "platform": "Linkedin"
+     },
+     {
+      "href": "https://www.instagram.com/marwadi_chandarana/",
+      "label": "Instagram",
+      "platform": "Instagram"
+     },
+     {
+      "href": "https://x.com/MCG_India",
+      "label": "X (Twitter)",
+      "platform": "XIcon"
+     },
+     {
+      "href": "https://www.facebook.com/share/14KJDPME4sZ/",
+      "label": "Facebook",
+      "platform": "Facebook"
+     }
+    ],
+    "mcibplInfo": {
+     "cin": "U67120GJ2018PTC103598",
+     "title": "MCIBPL",
+     "companyName": "Marwadi Chandarana Intermediaries Brokers Private Limited (MCIBPL) CIN: U67120GJ2018PTC103598",
+     "registrations": [
+      "SEBI Reg. No. for Stock Broker: INZ000250531",
+      "Trading Membership No. NSE: 90197, BSE: 4091, MSEI: 84850, MCX: 56780, NCDEX: 01316",
+      "SEBI Reg. No. for Merchant Banking: INM000013165 | Investment Advisor: INA000021517"
+     ],
+     "corporateOffice": "Chandarana House, Dr. Radhakrishnan Road, Nr Kathiyawad Gymkhana, Rajkot, Gujarat, India, 360001",
+     "registeredOffice": "X-Change Plaza, Office No. 1201 to 1205, 12th Floor, Building No. 53E, Zone-5, Road 5E, GIFT CITY, Gandhinagar, Gujarat, India, 382050",
+     "corporateOfficeMapUrl": "https://www.google.com/maps/search/?api=1&query=Chandarana%20House%2C%20Dr.%20Radhakrishnan%20Road%2C%20Nr%20Kathiyawad%20Gymkhana%2C%20Rajkot%2C%20Gujarat%2C%20India%2C%20360001",
+     "registeredOfficeMapUrl": "https://www.google.com/maps/search/?api=1&query=X-Change%20Plaza%2C%20Office%20No.%201201%20to%201205%2C%2012th%20Floor%2C%20Building%20No.%2053E%2C%20Zone-5%2C%20Road%205E%2C%20GIFT%20CITY%2C%20Gandhinagar%2C%20Gujarat%2C%20India%2C%20382050"
+    },
+    "msflInfo": {
+     "cin": "U65910GJ1992PLC017544",
+     "title": "MSFL",
+     "companyName": "Marwadi Shares and Finance Limited (MSFL) CIN: U65910GJ1992PLC017544",
+     "registrations": [
+      "SEBI Reg. No. of for Stock Broker: INZ000174730",
+      "Trading Membership No.: NSE: 08760, BSE: 0910, MCX: 56410, NCDEX: 1280",
+      "SEBI Reg. No. of DP: IN-DP-476-2020 (NSDL DPID:IN300974) (CDSL DPID:12035100)"
+     ],
+     "corporateOffice": "Marwadi Financial Plaza, Nana Mava Main Road, Off 150 Feet Ring Road, Rajkot- 360001, Gujarat (India)",
+     "registeredOffice": "X-Change Plaza, Office No. 1201 to 1205, 12th Floor, Building No. 53E, Zone-5, Road 5E, GIFT CITY, Gandhinagar, Gujarat, India, 382050",
+     "corporateOfficeMapUrl": "https://www.google.com/maps/search/?api=1&query=Marwadi%20Financial%20Plaza%2C%20Nana%20Mava%20Main%20Road%2C%20Off%20150%20Feet%20Ring%20Road%2C%20Rajkot%20360001",
+     "registeredOfficeMapUrl": "https://www.google.com/maps/search/?api=1&query=X-Change%20Plaza%2C%20Office%20No.%201201%20to%201205%2C%2012th%20Floor%2C%20Building%20No.%2053E%2C%20Zone-5%2C%20Road%205E%2C%20GIFT%20CITY%2C%20Gandhinagar%2C%20Gujarat%2C%20India%2C%20382050"
+    },
+    "footnotes": [
+     "<sup>#</sup>Including active and inactive clients.",
+     "<sup>*</sup>MSFL act as distributor for Mutual Funds, IPO and NPS.",
+     "<sup>^</sup>Based on the certificate issued by a Chartered Accountant for the period FY 2025-26.",
+     "Data as on March 31, 2026",
+     "All the above services are offered by Marwadi Chandarana Group (MCG) which includes MCIBPL & MSFL."
+    ],
+    "disclaimer": "\"Investment in securities market are subject to market risks, read all the related documents carefully before investing.\"",
+    "legalLinks": [
+     {
+      "href": "/privacy",
+      "label": "Privacy Policy"
+     },
+     {
+      "href": "/terms",
+      "label": "Terms of Service"
+     },
+     {
+      "href": "/accessibility",
+      "label": "Accessibility"
+     }
+    ],
+    "createdAt": "2026-02-16T15:42:49.296Z",
+    "updatedAt": "2026-10-30T13:13:26.902Z",
+    "publishedAt": "2026-10-30T13:13:26.935Z"
+   },
+   "meta": {}
+  }
+ },
+ "global": {
+  "status": 404,
+  "name": "Global",
+  "kind": "singleType",
+  "body": null
+ },
+ "group-companies-page": {
+  "status": 200,
+  "name": "group-companies-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 7,
+    "documentId": "yemi5i1te4qhfbf19jca7t4d",
+    "heroTitle": "Our Group Companies",
+    "heroHighlightedWords": [
+     "Group Companies"
+    ],
+    "heroDescription": "A diverse portfolio of companies driving excellence across finance, education, technology, and renewable energy",
+    "groModalTitle": "Below are the details of GRO",
+    "groModalSubtitle": "Designated Officer for Complaint Resolution",
+    "groModalDescription": "The present Grievance Redressal Officer (GRO) details are as follows:",
+    "groOfficers": [
+     {
+      "name": "Mr. Vrajesh B. Mandalia",
+      "email": "marwadi.ifsc@marwadigroup.in",
+      "contactNo": "0281-6199231",
+      "designation": "Complaint Redressal Officer (CRO)"
+     },
+     {
+      "name": "Mr. Amish J. Chandarana",
+      "email": "amish@chandaranaonline.net",
+      "contactNo": "0281-6199155",
+      "designation": "Complaint Redressal Appellate Officer (CRAO)"
+     }
+    ],
+    "groPolicyLink": "/documents/Complaints_Handling_and_grievance_redressal_policy_Blomfield.pdf",
+    "createdAt": "2026-02-12T23:08:53.405Z",
+    "updatedAt": "2026-04-30T09:30:42.223Z",
+    "publishedAt": "2026-04-30T09:30:42.272Z"
+   },
+   "meta": {}
+  }
+ },
+ "group-companies": {
+  "status": 200,
+  "name": "group-company",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 4,
+     "documentId": "evn83p3v5zwoyowon43rjgdo",
+     "name": "Marwadi University",
+     "description": "The university creates a dynamic learning ecosystem that blends knowledge, research, and innovation, preparing individuals to excel and contribute meaningfully to society.",
+     "url": "https://www.marwadiuniversity.ac.in",
+     "services": [
+      "Undergraduate Programs",
+      "Postgraduate Programs",
+      "Research",
+      "Innovation"
+     ],
+     "order": 2,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:18:33.105Z",
+     "updatedAt": "2026-02-12T23:18:33.105Z",
+     "publishedAt": "2026-02-12T23:18:34.208Z",
+     "logo": {
+      "id": 32,
+      "documentId": "r8hkh84gepn8qi28ufvi0g49",
+      "name": "marwadi-university.svg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 226,
+      "height": 64,
+      "formats": null,
+      "hash": "marwadi_university_de6b75e9fe",
+      "ext": ".svg",
+      "mime": "image/svg+xml",
+      "size": 48.69,
+      "url": "/uploads/marwadi_university_de6b75e9fe.svg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:29.488Z",
+      "updatedAt": "2026-02-12T23:15:29.488Z",
+      "publishedAt": "2026-02-12T23:15:29.488Z"
+     }
+    },
+    {
+     "id": 8,
+     "documentId": "eexz28okfl9vjqcqzfxsjmvj",
+     "name": "Bloomfield Innovations Private Limited",
+     "description": "Having a futuristic vision to automate and customise multiple operations of every department of Institutes and Universities for a coherent work flow.",
+     "url": "https://bloomfieldinnovations.in",
+     "services": [
+      "Hardware Development",
+      "Software Development",
+      "Technology Solutions",
+      "Innovation"
+     ],
+     "order": 4,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:21:07.961Z",
+     "updatedAt": "2026-02-12T23:21:07.961Z",
+     "publishedAt": "2026-02-12T23:21:09.043Z",
+     "logo": {
+      "id": 30,
+      "documentId": "cqht3me9p8wd2c7rx4dzaigt",
+      "name": "bloomfiled_innovations.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 5555,
+      "height": 1275,
+      "formats": {
+       "large": {
+        "ext": ".png",
+        "url": "/uploads/large_bloomfiled_innovations_c346e7ad4a.png",
+        "hash": "large_bloomfiled_innovations_c346e7ad4a",
+        "mime": "image/png",
+        "name": "large_bloomfiled_innovations.png",
+        "path": null,
+        "size": 44.34,
+        "width": 1000,
+        "height": 230,
+        "sizeInBytes": 44344
+       },
+       "small": {
+        "ext": ".png",
+        "url": "/uploads/small_bloomfiled_innovations_c346e7ad4a.png",
+        "hash": "small_bloomfiled_innovations_c346e7ad4a",
+        "mime": "image/png",
+        "name": "small_bloomfiled_innovations.png",
+        "path": null,
+        "size": 20.05,
+        "width": 500,
+        "height": 115,
+        "sizeInBytes": 20052
+       },
+       "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_bloomfiled_innovations_c346e7ad4a.png",
+        "hash": "medium_bloomfiled_innovations_c346e7ad4a",
+        "mime": "image/png",
+        "name": "medium_bloomfiled_innovations.png",
+        "path": null,
+        "size": 32.26,
+        "width": 750,
+        "height": 172,
+        "sizeInBytes": 32260
+       },
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_bloomfiled_innovations_c346e7ad4a.png",
+        "hash": "thumbnail_bloomfiled_innovations_c346e7ad4a",
+        "mime": "image/png",
+        "name": "thumbnail_bloomfiled_innovations.png",
+        "path": null,
+        "size": 8.46,
+        "width": 245,
+        "height": 56,
+        "sizeInBytes": 8463
+       }
+      },
+      "hash": "bloomfiled_innovations_c346e7ad4a",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 58.85,
+      "url": "/uploads/bloomfiled_innovations_c346e7ad4a.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:27.828Z",
+      "updatedAt": "2026-02-12T23:15:27.828Z",
+      "publishedAt": "2026-02-12T23:15:27.828Z"
+     }
+    },
+    {
+     "id": 10,
+     "documentId": "furgw78n8yai9ssac7bkh8t3",
+     "name": "Bloomfield Fincap Private Limited",
+     "description": "An NBFC company to carry on the business of financing.",
+     "url": null,
+     "services": [
+      "Financial Services",
+      "Capital Management",
+      "Investment Solutions"
+     ],
+     "order": 5,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:22:22.665Z",
+     "updatedAt": "2026-02-12T23:22:22.665Z",
+     "publishedAt": "2026-02-12T23:22:23.722Z",
+     "logo": {
+      "id": 35,
+      "documentId": "nldb4rzb66ydnfz4dwtohr0u",
+      "name": "bloomflied_capital.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 5431,
+      "height": 1259,
+      "formats": {
+       "large": {
+        "ext": ".png",
+        "url": "/uploads/large_bloomflied_capital_649d3363c9.png",
+        "hash": "large_bloomflied_capital_649d3363c9",
+        "mime": "image/png",
+        "name": "large_bloomflied_capital.png",
+        "path": null,
+        "size": 43.2,
+        "width": 1000,
+        "height": 232,
+        "sizeInBytes": 43195
+       },
+       "small": {
+        "ext": ".png",
+        "url": "/uploads/small_bloomflied_capital_649d3363c9.png",
+        "hash": "small_bloomflied_capital_649d3363c9",
+        "mime": "image/png",
+        "name": "small_bloomflied_capital.png",
+        "path": null,
+        "size": 19.65,
+        "width": 500,
+        "height": 116,
+        "sizeInBytes": 19649
+       },
+       "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_bloomflied_capital_649d3363c9.png",
+        "hash": "medium_bloomflied_capital_649d3363c9",
+        "mime": "image/png",
+        "name": "medium_bloomflied_capital.png",
+        "path": null,
+        "size": 31.2,
+        "width": 750,
+        "height": 174,
+        "sizeInBytes": 31198
+       },
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_bloomflied_capital_649d3363c9.png",
+        "hash": "thumbnail_bloomflied_capital_649d3363c9",
+        "mime": "image/png",
+        "name": "thumbnail_bloomflied_capital.png",
+        "path": null,
+        "size": 8.21,
+        "width": 245,
+        "height": 57,
+        "sizeInBytes": 8210
+       }
+      },
+      "hash": "bloomflied_capital_649d3363c9",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 56.39,
+      "url": "/uploads/bloomflied_capital_649d3363c9.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:29.907Z",
+      "updatedAt": "2026-02-12T23:15:29.907Z",
+      "publishedAt": "2026-02-12T23:15:29.907Z"
+     }
+    },
+    {
+     "id": 12,
+     "documentId": "c2cj5rk0sojdiadj5lr2ja2a",
+     "name": "Bloomfield International Securities (IFSC) Limited",
+     "description": "An IFSC Company in Gift City (SEZ) for dealing in shares and securities traded globally.",
+     "url": null,
+     "services": [
+      "International Securities",
+      "IFSC Operations",
+      "Cross-border Finance"
+     ],
+     "order": 6,
+     "showContactButton": true,
+     "createdAt": "2026-02-12T23:24:01.974Z",
+     "updatedAt": "2026-02-12T23:24:01.974Z",
+     "publishedAt": "2026-02-12T23:24:03.136Z",
+     "logo": {
+      "id": 35,
+      "documentId": "nldb4rzb66ydnfz4dwtohr0u",
+      "name": "bloomflied_capital.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 5431,
+      "height": 1259,
+      "formats": {
+       "large": {
+        "ext": ".png",
+        "url": "/uploads/large_bloomflied_capital_649d3363c9.png",
+        "hash": "large_bloomflied_capital_649d3363c9",
+        "mime": "image/png",
+        "name": "large_bloomflied_capital.png",
+        "path": null,
+        "size": 43.2,
+        "width": 1000,
+        "height": 232,
+        "sizeInBytes": 43195
+       },
+       "small": {
+        "ext": ".png",
+        "url": "/uploads/small_bloomflied_capital_649d3363c9.png",
+        "hash": "small_bloomflied_capital_649d3363c9",
+        "mime": "image/png",
+        "name": "small_bloomflied_capital.png",
+        "path": null,
+        "size": 19.65,
+        "width": 500,
+        "height": 116,
+        "sizeInBytes": 19649
+       },
+       "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_bloomflied_capital_649d3363c9.png",
+        "hash": "medium_bloomflied_capital_649d3363c9",
+        "mime": "image/png",
+        "name": "medium_bloomflied_capital.png",
+        "path": null,
+        "size": 31.2,
+        "width": 750,
+        "height": 174,
+        "sizeInBytes": 31198
+       },
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_bloomflied_capital_649d3363c9.png",
+        "hash": "thumbnail_bloomflied_capital_649d3363c9",
+        "mime": "image/png",
+        "name": "thumbnail_bloomflied_capital.png",
+        "path": null,
+        "size": 8.21,
+        "width": 245,
+        "height": 57,
+        "sizeInBytes": 8210
+       }
+      },
+      "hash": "bloomflied_capital_649d3363c9",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 56.39,
+      "url": "/uploads/bloomflied_capital_649d3363c9.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:29.907Z",
+      "updatedAt": "2026-02-12T23:15:29.907Z",
+      "publishedAt": "2026-02-12T23:15:29.907Z"
+     }
+    },
+    {
+     "id": 14,
+     "documentId": "qhvgbto24wta77b3h9evrgsy",
+     "name": "1 Finance P2P Private Limited",
+     "description": "To carry on the business of peer to peer lending by providing the service of loan facilitation and other related services.",
+     "url": "https://1financep2p.com",
+     "services": [
+      "Peer-to-Peer Lending",
+      "Loan Facilitation",
+      "Digital Lending",
+      "Financial Inclusion"
+     ],
+     "order": 7,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:25:59.755Z",
+     "updatedAt": "2026-02-12T23:25:59.755Z",
+     "publishedAt": "2026-02-12T23:26:00.871Z",
+     "logo": {
+      "id": 28,
+      "documentId": "ezae0jz0bha9itljvd93772k",
+      "name": "1f_p2p.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 773,
+      "height": 223,
+      "formats": {
+       "small": {
+        "ext": ".png",
+        "url": "/uploads/small_1f_p2p_3da11ecc65.png",
+        "hash": "small_1f_p2p_3da11ecc65",
+        "mime": "image/png",
+        "name": "small_1f_p2p.png",
+        "path": null,
+        "size": 12.85,
+        "width": 500,
+        "height": 144,
+        "sizeInBytes": 12845
+       },
+       "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_1f_p2p_3da11ecc65.png",
+        "hash": "medium_1f_p2p_3da11ecc65",
+        "mime": "image/png",
+        "name": "medium_1f_p2p.png",
+        "path": null,
+        "size": 21.59,
+        "width": 750,
+        "height": 216,
+        "sizeInBytes": 21592
+       },
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_1f_p2p_3da11ecc65.png",
+        "hash": "thumbnail_1f_p2p_3da11ecc65",
+        "mime": "image/png",
+        "name": "thumbnail_1f_p2p.png",
+        "path": null,
+        "size": 5.56,
+        "width": 245,
+        "height": 71,
+        "sizeInBytes": 5558
+       }
+      },
+      "hash": "1f_p2p_3da11ecc65",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 3.7,
+      "url": "/uploads/1f_p2p_3da11ecc65.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:27.551Z",
+      "updatedAt": "2026-02-12T23:15:27.551Z",
+      "publishedAt": "2026-02-12T23:15:27.551Z"
+     }
+    },
+    {
+     "id": 20,
+     "documentId": "e68dcqkv5qs5tbfpfp6pkhz2",
+     "name": "Ishan",
+     "description": "Ishan stands as a leading system integrator and premium internet service provider, delivering complete visibility into network performance and functionality.",
+     "url": "https://ishantechnologies.com",
+     "services": [
+      "System Integration",
+      "Internet Services",
+      "Network Solutions",
+      "IT Infrastructure"
+     ],
+     "order": 10,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:30:00.484Z",
+     "updatedAt": "2026-02-12T23:30:00.484Z",
+     "publishedAt": "2026-02-12T23:30:01.593Z",
+     "logo": {
+      "id": 27,
+      "documentId": "v0096ewykgb8q1gkvfqj5ba4",
+      "name": "12449ishan_305_39_png.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 305,
+      "height": 39,
+      "formats": {
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_12449ishan_305_39_png_f33abc3259.png",
+        "hash": "thumbnail_12449ishan_305_39_png_f33abc3259",
+        "mime": "image/png",
+        "name": "thumbnail_12449ishan_305_39_png.png",
+        "path": null,
+        "size": 8.18,
+        "width": 245,
+        "height": 31,
+        "sizeInBytes": 8180
+       }
+      },
+      "hash": "12449ishan_305_39_png_f33abc3259",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 2.47,
+      "url": "/uploads/12449ishan_305_39_png_f33abc3259.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:27.499Z",
+      "updatedAt": "2026-02-12T23:15:27.499Z",
+      "publishedAt": "2026-02-12T23:15:27.502Z"
+     }
+    },
+    {
+     "id": 21,
+     "documentId": "lw1n7bbqcf5qwctcwlnrngcl",
+     "name": "1 Finance",
+     "description": "Redefining personal finance with user-centric solutions, providing independent and customized advice to empower people toward lasting financial well-being.",
+     "url": "https://1finance.co.in",
+     "services": [
+      "Financial Planning",
+      "Investment Advisory",
+      "Wealth Management",
+      "Personal Finance"
+     ],
+     "order": 3,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:20:01.028Z",
+     "updatedAt": "2026-03-31T11:41:41.827Z",
+     "publishedAt": "2026-03-31T11:41:41.869Z",
+     "logo": {
+      "id": 26,
+      "documentId": "qfbx6fnxfzn16qmq4nk1mhp6",
+      "name": "1f.svg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 1078,
+      "height": 1225,
+      "formats": null,
+      "hash": "1f_3847284988",
+      "ext": ".svg",
+      "mime": "image/svg+xml",
+      "size": 674.63,
+      "url": "/uploads/1f_3847284988.svg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:27.047Z",
+      "updatedAt": "2026-02-12T23:15:27.047Z",
+      "publishedAt": "2026-02-12T23:15:27.050Z"
+     }
+    },
+    {
+     "id": 23,
+     "documentId": "cik1d99dcb8yl92z42gkbrlw",
+     "name": "Pixon",
+     "description": "Pixon focuses on clean energy and offers advanced solar solutions that transform natural power into sustainable answers for the world's critical needs.",
+     "url": "https://www.pixonenergy.com",
+     "services": [
+      "Solar Solutions",
+      "Renewable Energy",
+      "Green Technology",
+      "Sustainability"
+     ],
+     "order": 9,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:28:41.977Z",
+     "updatedAt": "2026-07-30T09:57:33.928Z",
+     "publishedAt": "2026-07-30T09:57:33.987Z",
+     "logo": {
+      "id": 34,
+      "documentId": "z7rrix26decaom0q9eusq0pr",
+      "name": "PIXON_SVG.svg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 515,
+      "height": 101,
+      "formats": null,
+      "hash": "PIXON_SVG_85a8393e50",
+      "ext": ".svg",
+      "mime": "image/svg+xml",
+      "size": 14.1,
+      "url": "/uploads/PIXON_SVG_85a8393e50.svg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:29.602Z",
+      "updatedAt": "2026-02-12T23:15:29.602Z",
+      "publishedAt": "2026-02-12T23:15:29.602Z"
+     }
+    },
+    {
+     "id": 24,
+     "documentId": "vqo68n5sqfywl9dzx7tehgl3",
+     "name": "Marwadi Shares and Finance Ltd.",
+     "description": "Our flagship company and one of India's leading stock broking firm, offering a comprehensive suite of financial services to individuals, institutions, and businesses across the nation.",
+     "url": "https://marwadionline.com",
+     "services": [
+      "Equity-Trading",
+      "Commodity Trading",
+      "Currency Derivatives Trading",
+      "Risk Management"
+     ],
+     "order": 1,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:17:12.106Z",
+     "updatedAt": "2026-10-23T05:36:56.217Z",
+     "publishedAt": "2026-10-23T05:36:56.263Z",
+     "logo": {
+      "id": 33,
+      "documentId": "yvv2wf785xtgm6pmahk80m24",
+      "name": "mfsl.svg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 339,
+      "height": 80,
+      "formats": null,
+      "hash": "mfsl_8834ebb755",
+      "ext": ".svg",
+      "mime": "image/svg+xml",
+      "size": 9.08,
+      "url": "/uploads/mfsl_8834ebb755.svg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T23:15:29.547Z",
+      "updatedAt": "2026-02-12T23:15:29.547Z",
+      "publishedAt": "2026-02-12T23:15:29.547Z"
+     }
+    },
+    {
+     "id": 25,
+     "documentId": "k22yn0gpzgp6fcxwynrvm6kj",
+     "name": "Marwadi Chandarana IFSC LLP",
+     "description": "Marwadi Chandarana IFSC LLP primary focus on alternative investment funds (AIFs), pooling non-resident investors' capital for securities investments and launching schemes in accordance with the FM Regulations and other applicable laws.",
+     "url": null,
+     "services": [
+      "Alternative Investment Funds",
+      "Securities Investments",
+      "Fund Management"
+     ],
+     "order": 8,
+     "showContactButton": false,
+     "createdAt": "2026-02-12T23:27:13.302Z",
+     "updatedAt": "2026-10-23T05:41:58.663Z",
+     "publishedAt": "2026-10-23T05:41:58.731Z",
+     "logo": null
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 10
+    }
+   }
+  }
+ },
+ "hft-trading-features": {
+  "status": 200,
+  "name": "hft-trading-feature",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 4,
+     "documentId": "hr895gc5xh6vvs5c1kcein0r",
+     "icon": "Network",
+     "title": "Advanced Order Book Analytics",
+     "description": "Real-time market depth analysis for optimal execution",
+     "order": 2,
+     "createdAt": "2026-03-16T06:28:59.937Z",
+     "updatedAt": "2026-03-16T06:28:59.937Z",
+     "publishedAt": "2026-03-16T06:28:59.944Z"
+    },
+    {
+     "id": 6,
+     "documentId": "wk5613mvs3a5q1e07g6irfrn",
+     "icon": "Clock",
+     "title": "Microsecond Execution",
+     "description": "Lightning-fast trade execution capturing market opportunities",
+     "order": 3,
+     "createdAt": "2026-03-16T06:29:30.797Z",
+     "updatedAt": "2026-03-16T06:29:30.797Z",
+     "publishedAt": "2026-03-16T06:29:30.809Z"
+    },
+    {
+     "id": 8,
+     "documentId": "aydvxh7neeqegyqju3om8yko",
+     "icon": "CircleDollarSign",
+     "title": "Liquidity Access",
+     "description": "Deep liquidity channels for consistent fills and throughput",
+     "order": 4,
+     "createdAt": "2026-03-16T06:29:51.286Z",
+     "updatedAt": "2026-03-16T06:29:51.286Z",
+     "publishedAt": "2026-03-16T06:29:51.295Z"
+    },
+    {
+     "id": 10,
+     "documentId": "hqwsa3dar4pnpmsdffkw83z5",
+     "icon": "Server",
+     "title": "Co-location Infrastructure ",
+     "description": "Direct exchange connectivity minimizing network latency",
+     "order": 1,
+     "createdAt": "2026-03-16T06:28:20.692Z",
+     "updatedAt": "2026-07-03T07:34:25.242Z",
+     "publishedAt": "2026-07-03T07:34:25.270Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "hft-trading-metrics": {
+  "status": 200,
+  "name": "hft-trading-metric",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "de04skavifk7v9w99ant23cb",
+     "value": "<1μs",
+     "label": "Execution Latency",
+     "order": 1,
+     "createdAt": "2026-03-16T06:30:19.937Z",
+     "updatedAt": "2026-03-16T06:30:19.937Z",
+     "publishedAt": "2026-03-16T06:30:19.948Z"
+    },
+    {
+     "id": 4,
+     "documentId": "wcl2y0j13drxryzzpb9p2vl6",
+     "value": "99.9%",
+     "label": "System Uptime",
+     "order": 2,
+     "createdAt": "2026-03-16T06:30:32.759Z",
+     "updatedAt": "2026-03-16T06:30:32.759Z",
+     "publishedAt": "2026-03-16T06:30:32.769Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 2
+    }
+   }
+  }
+ },
+ "hft-trading-page": {
+  "status": 200,
+  "name": "hft-trading-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 2,
+    "documentId": "b0k4p9m1ypf2sgnn5huf8r8y",
+    "heroTitle": "High-Frequency",
+    "heroHighlightedWord": "Trading",
+    "heroDescription": "Ultra-low-latency technology for microsecond-level trade execution",
+    "descriptionParagraphs": [
+     "Our High-Frequency Trading (HFT) setup leverages ultra-low-latency technology, co-location facilities, and proprietary infrastructure for executing trades within microseconds. We serve institutions and proprietary desks that require immediate access to liquidity and best execution.",
+     "By combining robust data feeds, order book analytics, and latency-optimized connectivity, we help clients capture opportunities from even the smallest market inefficiencies. Each trading model is rigorously tested under live market conditions, ensuring compliance, consistency, and superior performance."
+    ],
+    "metricsTitle": "Performance Metrics",
+    "createdAt": "2026-03-16T06:27:39.972Z",
+    "updatedAt": "2026-03-16T06:27:39.972Z",
+    "publishedAt": "2026-03-16T06:27:40.002Z"
+   },
+   "meta": {}
+  }
+ },
+ "homepage-content": {
+  "status": 200,
+  "name": "homepage-content",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 12,
+    "documentId": "n7d668mj6pxq1zl963oxh7xt",
+    "verticalsTitle": "Core Business Verticals   ",
+    "verticalsDescription": "Comprehensive financial services across multiple asset classes and business segments",
+    "overviewTitle": "Overview",
+    "overviewParagraphs": [
+     "The Marwadi Chandarana Group is a diversified Indian conglomerate with a proud legacy of over 30 years in financial market. Registered office in Gandhinagar, Gujarat with a Corporate office in Rajkot, Gujarat we have consistently built businesses that drive growth, trust, and innovation.",
+     "Our presence spans across Financial Services, Education, Technology, Design, and Renewable Energy, supported by strategic investments in multiple start-ups and early-stage growth companies. With a workforce of 2,200+ professionals, we are committed to delivering excellence and creating sustainable value for our stakeholders."
+    ],
+    "overviewVideoUrl": "https://www.youtube.com/embed/gsYa3QG5Ibc",
+    "ctaTitle": "Ready to Partner with Us?",
+    "ctaDescription": "Join us in building a sustainable and prosperous future through innovation and excellence",
+    "ctaButtonText": "Contact Us Today",
+    "ctaButtonLink": "/contact",
+    "createdAt": "2026-02-16T14:38:57.876Z",
+    "updatedAt": "2026-10-08T06:22:42.723Z",
+    "publishedAt": "2026-10-08T06:22:42.748Z"
+   },
+   "meta": {}
+  }
+ },
+ "homepage-hero": {
+  "status": 200,
+  "name": "homepage-hero",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 8,
+    "documentId": "l083ffssxepths7edla651bn",
+    "title": "Empowering Partners & Customers with Enduring Financial Foundations",
+    "highlightedWords": [
+     "Enduring",
+     "Financial",
+     "Foundations"
+    ],
+    "description": "Advancing capital markets across core verticals: algorithmic & HFT trading, retail broking, merchant banking. ",
+    "createdAt": "2026-02-16T11:36:25.281Z",
+    "updatedAt": "2026-07-03T07:29:52.709Z",
+    "publishedAt": "2026-07-03T07:29:52.757Z"
+   },
+   "meta": {}
+  }
+ },
+ "homepage-stats": {
+  "status": 200,
+  "name": "homepage-stats",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 4,
+     "documentId": "hksiwpa0wmc6wdya2kpzi0wy",
+     "value": "30 years",
+     "order": 2,
+     "lable": [
+      {
+       "type": "paragraph",
+       "children": [
+        {
+         "text": "of<br />Operations",
+         "type": "text"
+        }
+       ]
+      }
+     ],
+     "createdAt": "2026-02-16T11:51:03.425Z",
+     "updatedAt": "2026-02-16T11:51:03.425Z",
+     "publishedAt": "2026-02-16T11:51:03.439Z"
+    },
+    {
+     "id": 6,
+     "documentId": "k4tzav6r91ooaddap9y9ti24",
+     "value": "500+",
+     "order": 3,
+     "lable": [
+      {
+       "type": "paragraph",
+       "children": [
+        {
+         "text": "Branches &<br />Authorised Persons",
+         "type": "text"
+        }
+       ]
+      }
+     ],
+     "createdAt": "2026-02-16T11:51:24.421Z",
+     "updatedAt": "2026-02-16T11:51:24.421Z",
+     "publishedAt": "2026-02-16T11:51:24.445Z"
+    },
+    {
+     "id": 8,
+     "documentId": "z78zcqj8p2oh5rwu0ga7wsxz",
+     "value": "3 lakh+",
+     "order": 4,
+     "lable": [
+      {
+       "type": "paragraph",
+       "children": [
+        {
+         "text": "Clients<sup className=\"text-[10px] ml-0.5\">#</sup>",
+         "type": "text"
+        }
+       ]
+      }
+     ],
+     "createdAt": "2026-02-16T11:51:45.890Z",
+     "updatedAt": "2026-02-16T11:51:45.890Z",
+     "publishedAt": "2026-02-16T11:51:45.916Z"
+    },
+    {
+     "id": 10,
+     "documentId": "fe9wboje2cph9v2m52qabvn4",
+     "value": "5,000+",
+     "order": 5,
+     "lable": [
+      {
+       "type": "paragraph",
+       "children": [
+        {
+         "text": "Pin Codes<br />having Client Presence",
+         "type": "text"
+        }
+       ]
+      }
+     ],
+     "createdAt": "2026-02-16T11:52:10.060Z",
+     "updatedAt": "2026-02-16T11:52:10.060Z",
+     "publishedAt": "2026-02-16T11:52:10.071Z"
+    },
+    {
+     "id": 13,
+     "documentId": "bk748znams80g19ko411xryu",
+     "value": "15.53%",
+     "order": 1,
+     "lable": [
+      {
+       "type": "paragraph",
+       "children": [
+        {
+         "text": "Market Share<br />(SLBM Segment)<sup className=\"text-[10px] ml-0.5\">^</sup>",
+         "type": "text"
+        }
+       ]
+      }
+     ],
+     "createdAt": "2026-02-16T11:50:32.114Z",
+     "updatedAt": "2026-06-15T12:49:26.763Z",
+     "publishedAt": "2026-06-15T12:49:26.789Z"
+    },
+    {
+     "id": 14,
+     "documentId": "qy2w9pwc5xhq8n0n356jhohn",
+     "value": "1.50%",
+     "order": 6,
+     "lable": [
+      {
+       "type": "paragraph",
+       "children": [
+        {
+         "text": " Market Share<br />(Equity – Cash &<br />F&O Segment)<sup className=\"text-[10px] ml-0.5\">^</sup>",
+         "type": "text"
+        }
+       ]
+      }
+     ],
+     "createdAt": "2026-02-16T11:52:35.496Z",
+     "updatedAt": "2026-06-15T12:50:04.239Z",
+     "publishedAt": "2026-06-15T12:50:04.262Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 6
+    }
+   }
+  }
+ },
+ "investment-adviser-complaints": {
+  "status": 200,
+  "name": "investment-adviser-complaint",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 44,
+     "documentId": "zsz34iu3dsz5gut59pi53b7x",
+     "month": "September 2026",
+     "pdfPath": null,
+     "order": 10,
+     "createdAt": "2026-10-05T10:32:59.206Z",
+     "updatedAt": "2026-10-05T10:32:59.206Z",
+     "publishedAt": "2026-10-05T10:32:59.237Z",
+     "pdfFile": {
+      "id": 88,
+      "documentId": "xqqzvuonbbz6q9zu9w4563t6",
+      "name": "9...INVESTOR COMPLAINTS-Sept 2026.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "9_INVESTOR_COMPLAINTS_Sept_2026_e1275ee12e",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 604.54,
+      "url": "/uploads/9_INVESTOR_COMPLAINTS_Sept_2026_e1275ee12e.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-10-05T10:32:56.433Z",
+      "updatedAt": "2026-10-05T10:32:56.433Z",
+      "publishedAt": "2026-10-05T10:32:56.434Z"
+     }
+    },
+    {
+     "id": 46,
+     "documentId": "djii3xhwama82ebbdxu4q5bi",
+     "month": "October 2026",
+     "pdfPath": null,
+     "order": 11,
+     "createdAt": "2026-11-02T10:59:05.252Z",
+     "updatedAt": "2026-11-02T10:59:05.252Z",
+     "publishedAt": "2026-11-02T10:59:05.315Z",
+     "pdfFile": {
+      "id": 95,
+      "documentId": "qad9h5x1010o8ju07uv68xpp",
+      "name": "10.INVESTOR COMPLAINTS-Oct 2026.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "10_INVESTOR_COMPLAINTS_Oct_2026_edfc76e683",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 605.86,
+      "url": "/uploads/10_INVESTOR_COMPLAINTS_Oct_2026_edfc76e683.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-11-02T10:59:02.028Z",
+      "updatedAt": "2026-11-02T10:59:02.028Z",
+      "publishedAt": "2026-11-02T10:59:02.028Z"
+     }
+    },
+    {
+     "id": 31,
+     "documentId": "cdbvebyublcs6i1egpnlq9nb",
+     "month": "January 2026 ",
+     "pdfPath": "https://uat.marwadichandaranagroup.com/documents/investor-relations/investor-complaints-feb-2026.pdf",
+     "order": 2,
+     "createdAt": "2026-05-18T08:39:54.692Z",
+     "updatedAt": "2026-08-20T06:17:41.017Z",
+     "publishedAt": "2026-08-20T06:17:41.050Z",
+     "pdfFile": {
+      "id": 74,
+      "documentId": "d4cm8q0otr6j55ey1q528d5p",
+      "name": "1..INVESTOR COMPLAINTS-Jan-2026-Final.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "1_INVESTOR_COMPLAINTS_Jan_2026_Final_dc1a522760",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 310.27,
+      "url": "/uploads/1_INVESTOR_COMPLAINTS_Jan_2026_Final_dc1a522760.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-08-20T06:17:38.543Z",
+      "updatedAt": "2026-08-20T06:17:38.543Z",
+      "publishedAt": "2026-08-20T06:17:38.543Z"
+     }
+    },
+    {
+     "id": 24,
+     "documentId": "oy878rmymy2unpqr9840lzil",
+     "month": "December 2025  ",
+     "pdfPath": "https://uat.marwadichandaranagroup.com/documents/investor-relations/investor-complaints-jan-2026.pdf",
+     "order": 1,
+     "createdAt": "2026-05-18T08:40:27.645Z",
+     "updatedAt": "2026-08-03T10:31:31.021Z",
+     "publishedAt": "2026-08-03T10:31:31.067Z",
+     "pdfFile": {
+      "id": 56,
+      "documentId": "t1pyfs4jsc6vldd7l7m7bc04",
+      "name": "investor-complaints-jan-2026.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "investor_complaints_jan_2026_729fb447d4",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 292,
+      "url": "/uploads/investor_complaints_jan_2026_729fb447d4.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-05-18T09:19:39.213Z",
+      "updatedAt": "2026-05-18T09:19:39.213Z",
+      "publishedAt": "2026-05-18T09:19:39.214Z"
+     }
+    },
+    {
+     "id": 32,
+     "documentId": "mvwi7g8tm3368s0icyta34cw",
+     "month": "February 2026  ",
+     "pdfPath": "https://uat.marwadichandaranagroup.com/documents/investor-relations/investor-complaints-march-2026.pdf",
+     "order": 3,
+     "createdAt": "2026-05-18T08:35:50.933Z",
+     "updatedAt": "2026-08-20T06:19:33.556Z",
+     "publishedAt": "2026-08-20T06:19:33.588Z",
+     "pdfFile": {
+      "id": 75,
+      "documentId": "p4orbvpry70yab0yga6i48pf",
+      "name": "2...INVESTOR COMPLAINTS-Feb-2026-Final.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "2_INVESTOR_COMPLAINTS_Feb_2026_Final_c265c686b7",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 310.56,
+      "url": "/uploads/2_INVESTOR_COMPLAINTS_Feb_2026_Final_c265c686b7.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-08-20T06:19:30.741Z",
+      "updatedAt": "2026-08-20T06:19:30.741Z",
+      "publishedAt": "2026-08-20T06:19:30.742Z"
+     }
+    },
+    {
+     "id": 33,
+     "documentId": "c83v2gs5vkl5vodfp7h5aci4",
+     "month": "March 2026 ",
+     "pdfPath": "https://uat.marwadichandaranagroup.com/documents/investor-relations/investor-complaints-april-2026.pdf",
+     "order": 4,
+     "createdAt": "2026-05-18T08:39:18.572Z",
+     "updatedAt": "2026-08-20T06:20:19.823Z",
+     "publishedAt": "2026-08-20T06:20:19.851Z",
+     "pdfFile": {
+      "id": 76,
+      "documentId": "btsi2xbaxao49mzroldbg54g",
+      "name": "3...INVESTOR COMPLAINTS-March -2026-Final.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "3_INVESTOR_COMPLAINTS_March_2026_Final_507083e8e4",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 310.54,
+      "url": "/uploads/3_INVESTOR_COMPLAINTS_March_2026_Final_507083e8e4.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-08-20T06:20:16.749Z",
+      "updatedAt": "2026-08-20T06:20:16.749Z",
+      "publishedAt": "2026-08-20T06:20:16.749Z"
+     }
+    },
+    {
+     "id": 34,
+     "documentId": "aihjrww8jekjneb5c7hrp6y1",
+     "month": "April 2026",
+     "pdfPath": null,
+     "order": 5,
+     "createdAt": "2026-06-05T12:19:44.175Z",
+     "updatedAt": "2026-08-20T06:21:19.773Z",
+     "publishedAt": "2026-08-20T06:21:19.817Z",
+     "pdfFile": {
+      "id": 77,
+      "documentId": "ogbc9ntp35m1xfsao9qf6z5p",
+      "name": "4...INVESTOR COMPLAINTS-April 2026-Final.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "4_INVESTOR_COMPLAINTS_April_2026_Final_7e7da02259",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 310.54,
+      "url": "/uploads/4_INVESTOR_COMPLAINTS_April_2026_Final_7e7da02259.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-08-20T06:21:16.760Z",
+      "updatedAt": "2026-08-20T06:21:16.760Z",
+      "publishedAt": "2026-08-20T06:21:16.761Z"
+     }
+    },
+    {
+     "id": 35,
+     "documentId": "e9vx7m81orz9x9f4vfvkam4l",
+     "month": "May 2026",
+     "pdfPath": null,
+     "order": 6,
+     "createdAt": "2026-06-05T12:47:45.093Z",
+     "updatedAt": "2026-08-20T06:21:50.579Z",
+     "publishedAt": "2026-08-20T06:21:50.621Z",
+     "pdfFile": {
+      "id": 78,
+      "documentId": "fvk7gyr4vfee325nl62d5y8j",
+      "name": "5...INVESTOR COMPLAINTS-May 2026-Final.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "5_INVESTOR_COMPLAINTS_May_2026_Final_b285fd9398",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 310.59,
+      "url": "/uploads/5_INVESTOR_COMPLAINTS_May_2026_Final_b285fd9398.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-08-20T06:21:47.978Z",
+      "updatedAt": "2026-08-20T06:21:47.978Z",
+      "publishedAt": "2026-08-20T06:21:47.978Z"
+     }
+    },
+    {
+     "id": 36,
+     "documentId": "vfn3r7zdvno1xranlumaggbi",
+     "month": "June 2026",
+     "pdfPath": null,
+     "order": 7,
+     "createdAt": "2026-07-14T06:36:38.510Z",
+     "updatedAt": "2026-08-20T06:22:22.679Z",
+     "publishedAt": "2026-08-20T06:22:22.712Z",
+     "pdfFile": {
+      "id": 79,
+      "documentId": "rauhc53cr64rvdb0gp66z8fj",
+      "name": "6...INVESTOR COMPLAINTS-June 2026-Final.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "6_INVESTOR_COMPLAINTS_June_2026_Final_07d41c0c23",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 310.53,
+      "url": "/uploads/6_INVESTOR_COMPLAINTS_June_2026_Final_07d41c0c23.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-08-20T06:22:19.171Z",
+      "updatedAt": "2026-08-20T06:22:19.171Z",
+      "publishedAt": "2026-08-20T06:22:19.172Z"
+     }
+    },
+    {
+     "id": 39,
+     "documentId": "ifohy5h0eeyfro7r109n5ryc",
+     "month": "July 2026",
+     "pdfPath": null,
+     "order": 9,
+     "createdAt": "2026-08-20T06:23:12.070Z",
+     "updatedAt": "2026-08-20T06:23:41.446Z",
+     "publishedAt": "2026-08-20T06:23:41.492Z",
+     "pdfFile": {
+      "id": 80,
+      "documentId": "u244otm7i9ou4jhb603hzmg5",
+      "name": "7...INVESTOR COMPLAINTS-July  2026-Final.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "7_INVESTOR_COMPLAINTS_July_2026_Final_2a76a0d3fa",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 310.51,
+      "url": "/uploads/7_INVESTOR_COMPLAINTS_July_2026_Final_2a76a0d3fa.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-08-20T06:23:09.242Z",
+      "updatedAt": "2026-08-20T06:23:09.242Z",
+      "publishedAt": "2026-08-20T06:23:09.243Z"
+     }
+    },
+    {
+     "id": 42,
+     "documentId": "l1gmhmacam7gxt6ux5scaqjt",
+     "month": "August 2026",
+     "pdfPath": null,
+     "order": 9,
+     "createdAt": "2026-09-05T04:42:44.998Z",
+     "updatedAt": "2026-09-05T04:43:03.173Z",
+     "publishedAt": "2026-09-05T04:43:03.209Z",
+     "pdfFile": {
+      "id": 83,
+      "documentId": "t8u1zutmiyn0hh9pel78fkad",
+      "name": "8...INVESTOR COMPLAINTS-August 2026.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "8_INVESTOR_COMPLAINTS_August_2026_9f528ec58f",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 603.89,
+      "url": "/uploads/8_INVESTOR_COMPLAINTS_August_2026_9f528ec58f.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-09-05T04:42:40.583Z",
+      "updatedAt": "2026-09-05T04:42:40.583Z",
+      "publishedAt": "2026-09-05T04:42:40.583Z"
+     }
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 11
+    }
+   }
+  }
+ },
+ "investment-adviser-info-rows": {
+  "status": 200,
+  "name": "investment-adviser-info-row",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 7,
+     "documentId": "m5xayofimt56kexppq0m06rt",
+     "field": "Type of Registration — Individual / Non-Individual ",
+     "value": "Non-Individual",
+     "order": 2,
+     "createdAt": "2026-05-18T08:48:57.273Z",
+     "updatedAt": "2026-05-18T08:48:57.273Z",
+     "publishedAt": "2026-05-18T08:48:57.297Z"
+    },
+    {
+     "id": 8,
+     "documentId": "jkd51oi4n9po4hm9kpi0zr35",
+     "field": "Registration number, validity of registration  ",
+     "value": "SEBI Registration No.: **INA000021517**\nEnlistment Number: **2387** (Valid for 5 years from 11.12.2025) ",
+     "order": 3,
+     "createdAt": "2026-05-18T08:48:13.957Z",
+     "updatedAt": "2026-05-19T11:04:44.943Z",
+     "publishedAt": "2026-05-19T11:04:44.962Z"
+    },
+    {
+     "id": 9,
+     "documentId": "shpk5brem42osotiomlpxgoa",
+     "field": "Corresponding SEBI regional / local office address ",
+     "value": "SEBI Bhavan, Western Regional Office,\nPanchvati 1st Lane, Gulbai Tekra Road,\nAhmedabad – 380006, Gujarat\nTel. Board: [079-27467018-20](tel:0792746701820)\nEmail: [sebiwro@sebi.gov.in](mailto:sebiwro@sebi.gov.in)",
+     "order": 6,
+     "createdAt": "2026-05-18T08:47:37.246Z",
+     "updatedAt": "2026-05-19T11:04:53.077Z",
+     "publishedAt": "2026-05-19T11:04:53.099Z"
+    },
+    {
+     "id": 10,
+     "documentId": "pjsixj80zh3pq3k5gs394f44",
+     "field": "Contact details of the Principal Officer",
+     "value": "**Pruthvi Tejasbhai Joshi**\nCall: [+91 8200438144](tel:+918200438144)\nEmail: [pruthvi.joshi@marwadichandarana.com](mailto:pruthvi.joshi@marwadichandarana.com)",
+     "order": 5,
+     "createdAt": "2026-05-18T08:45:32.592Z",
+     "updatedAt": "2026-05-19T11:04:57.941Z",
+     "publishedAt": "2026-05-19T11:04:57.955Z"
+    },
+    {
+     "id": 11,
+     "documentId": "k1t1ge68kqwm5nmsc5dixnp0",
+     "field": "Complete name of Investment Adviser as registered with SEBI  ",
+     "value": "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED   ",
+     "order": 1,
+     "createdAt": "2026-05-18T08:44:46.742Z",
+     "updatedAt": "2026-05-19T11:05:04.379Z",
+     "publishedAt": "2026-05-19T11:05:04.398Z"
+    },
+    {
+     "id": 12,
+     "documentId": "z7bysh27zrjb7669nnwkjcud",
+     "field": "Complete address with telephone numbers  ",
+     "value": "**Registered Office:** X-Change Plaza, Office No. 1201 to 1205, 12th Floor, Building No. 53E, Zone-5, Road 5E, GIFT CITY, Gandhinagar – 382050.\nCall: [079-69218200](tel:07969218200)\n\n**Corporate Office:** Chandarana House, Dr. Radhakrishnan Road, Nr. Kathiyawad Gymkhana, Rajkot – 360 001, Gujarat.\nCall: [0281-6199100](tel:02816199100)  \n",
+     "order": 4,
+     "createdAt": "2026-05-18T08:44:02.989Z",
+     "updatedAt": "2026-05-19T11:05:10.494Z",
+     "publishedAt": "2026-05-19T11:05:10.513Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 6
+    }
+   }
+  }
+ },
+ "investment-adviser-offerings": {
+  "status": 200,
+  "name": "investment-adviser-offering",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 5,
+     "documentId": "a0qcv4d5jnwtgd9xlicqdkhh",
+     "icon": "TrendingUp",
+     "title": "Equity & Derivatives Advisory",
+     "description": "Structured strategies backed by research.",
+     "order": 1,
+     "createdAt": "2026-05-18T08:53:05.542Z",
+     "updatedAt": "2026-05-19T11:03:52.577Z",
+     "publishedAt": "2026-05-19T11:03:52.599Z"
+    },
+    {
+     "id": 6,
+     "documentId": "xuk4ziuud4c7mhg9x9qpqt32",
+     "icon": "Target",
+     "title": "Goal-Based Investment Planning",
+     "description": "Aligning investments with your life goals.",
+     "order": 2,
+     "createdAt": "2026-05-18T08:52:29.587Z",
+     "updatedAt": "2026-05-19T11:04:27.715Z",
+     "publishedAt": "2026-05-19T11:04:27.738Z"
+    },
+    {
+     "id": 7,
+     "documentId": "zpsfgamrl77l923drakwwo2n",
+     "icon": "BookOpen",
+     "title": "Market Insights & Research   ",
+     "description": "Actionable, data-driven inputs.  ",
+     "order": 4,
+     "createdAt": "2026-05-18T08:51:34.951Z",
+     "updatedAt": "2026-05-19T11:04:32.433Z",
+     "publishedAt": "2026-05-19T11:04:32.452Z"
+    },
+    {
+     "id": 8,
+     "documentId": "vwsu5dq21qsiftdg4pm48bf4",
+     "icon": "BarChart3",
+     "title": "Risk Profiling & Portfolio Structuring ",
+     "description": "Tailored to your financial behaviour. ",
+     "order": 3,
+     "createdAt": "2026-05-18T08:50:57.140Z",
+     "updatedAt": "2026-05-19T11:04:37.693Z",
+     "publishedAt": "2026-05-19T11:04:37.709Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "investment-adviser-page": {
+  "status": 200,
+  "name": "investment-adviser-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 6,
+    "documentId": "ra3fqwdtmz8x326tpjpnp6c8",
+    "heroLabel": "Investment Advisory   ",
+    "heroTitle": "Make informed investment decisions with clarity and confidence.  ",
+    "heroHighlightedWords": [
+     "clarity and confidence."
+    ],
+    "heroDescription": "At Marwadi Chandarana Group (MCG), our Investment Advisory services are designed to help investors navigate markets with a structured, research-driven approach. ",
+    "aboutTitle": "About the Service ",
+    "aboutParagraph1": "MCG offers SEBI-registered Investment Advisory services tailored for individuals seeking disciplined wealth creation. Our approach combines market expertise, data-backed insights, and risk-aware strategies to align your investments with your financial objectives.",
+    "aboutParagraph2": "Unlike generic recommendations, we focus on personalised advisory, ensuring that every strategy reflects your risk profile, investment horizon, and financial goals.",
+    "philosophyTitle": "Our Philosophy  ",
+    "philosophyIntro": "We believe successful investing is not about chasing returns, but about consistency, discipline, and informed decision-making. Our advisory framework is built on: ",
+    "philosophyPoints": [
+     "Long-term wealth creation over short-term speculation",
+     "Risk management as a core priority",
+     "Transparent and compliant communication",
+     "Investor education alongside advisory"
+    ],
+    "offeringsTitle": "What We Offer  ",
+    "whyChooseTitle": "Why Choose MCG? ",
+    "whyChoosePoints": [
+     "SEBI-registered Investment Advisory framework",
+     "Strong research and execution ecosystem",
+     "Focus on transparency and compliance",
+     "Experience across retail and HNI client segments"
+    ],
+    "moreInfoTitle": "More Information ",
+    "investorRelationsTitle": "Investor Relations ",
+    "investorRelationsSubtitle": "Statutory disclosures and monthly investor complaint reports. ",
+    "investorCharterTitle": "Investor Charter ",
+    "investorCharterPdfPath": "https://uat.marwadichandaranagroup.com/documents/investor-relations/investor-charter.pdf",
+    "createdAt": "2026-05-18T08:59:00.619Z",
+    "updatedAt": "2026-07-03T07:38:15.744Z",
+    "publishedAt": "2026-07-03T07:38:15.789Z",
+    "investorCharterPdfFile": {
+     "id": 51,
+     "documentId": "xf86te0ui6bmli7cgagxe8re",
+     "name": "investor-charter (2).pdf",
+     "alternativeText": null,
+     "caption": null,
+     "focalPoint": null,
+     "width": null,
+     "height": null,
+     "formats": null,
+     "hash": "investor_charter_2_5c6f425f56",
+     "ext": ".pdf",
+     "mime": "application/pdf",
+     "size": 773.69,
+     "url": "/uploads/investor_charter_2_5c6f425f56.pdf",
+     "previewUrl": null,
+     "provider": "local",
+     "provider_metadata": null,
+     "createdAt": "2026-05-18T08:59:36.760Z",
+     "updatedAt": "2026-05-18T08:59:36.760Z",
+     "publishedAt": "2026-05-18T08:59:36.760Z"
+    }
+   },
+   "meta": {}
+  }
+ },
+ "investor-relations-page": {
+  "status": 200,
+  "name": "investor-relations-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 4,
+    "documentId": "mn7gv92wkh7vf8k5bruzmexk",
+    "heroTitle": "Investor Relation  ",
+    "heroHighlightedWords": [
+     "Relation"
+    ],
+    "heroDescription": "At Marwadi Chandarana Group, we are committed to maintaining the highest standards of transparency, governance, and investor communication.  ",
+    "cardHeading": "Access valuable insights, disclosures, and updates. ",
+    "createdAt": "2026-07-03T04:34:22.895Z",
+    "updatedAt": "2026-07-03T07:38:38.080Z",
+    "publishedAt": "2026-07-03T07:38:38.118Z"
+   },
+   "meta": {}
+  }
+ },
+ "investor-tiles": {
+  "status": 200,
+  "name": "investor-tile",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "o0n1vgsy16gdqvxwtoo50o2c",
+     "title": "MLD Valuation  ",
+     "description": "Independent valuation of our Market Linked Debentures by CARE. ",
+     "href": "/investor-relations/mld-valuation",
+     "icon": "FileBarChart2",
+     "order": 0,
+     "createdAt": "2026-07-03T04:54:11.679Z",
+     "updatedAt": "2026-07-03T04:54:11.679Z",
+     "publishedAt": "2026-07-03T04:54:11.707Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 1
+    }
+   }
+  }
+ },
+ "leadership-members": {
+  "status": 200,
+  "name": "leadership-member",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "iw5g5jjlbg6lrtgmhwybxxbq",
+     "name": "Ketan H. Marwadi",
+     "position": "Co-Founder & Chairman",
+     "bio": "Propels progress at MCG through valuable insights, sound guidance and a clear vision.",
+     "sequence": 1,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:28:47.345Z",
+     "updatedAt": "2026-02-12T22:28:47.345Z",
+     "publishedAt": "2026-02-12T22:28:48.625Z",
+     "image": {
+      "id": 13,
+      "documentId": "vym9wxcxgq6eqbh36n1x0hmy",
+      "name": "ketan_marwadi.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "ketan_marwadi_12ef685a9c",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 7.12,
+      "url": "/uploads/ketan_marwadi_12ef685a9c.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:45.104Z",
+      "updatedAt": "2026-02-12T22:25:45.104Z",
+      "publishedAt": "2026-02-12T22:25:45.104Z"
+     }
+    },
+    {
+     "id": 4,
+     "documentId": "l84fhdoh4qiac8zgkzb4vyce",
+     "name": "Jitubhai A. Chandarana",
+     "position": "Co-Founder & Vice Chairman",
+     "bio": "A pioneer in formal financial market participation in Gujarat, whose mentorship guides key verticals.",
+     "sequence": 2,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:33:12.183Z",
+     "updatedAt": "2026-02-12T22:33:12.183Z",
+     "publishedAt": "2026-02-12T22:33:13.329Z",
+     "image": {
+      "id": 9,
+      "documentId": "uekgivxa2d5ia5y4592ln6dv",
+      "name": "Jitu_Bhai_Chandarana-removebg-preview-1-2.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "Jitu_Bhai_Chandarana_removebg_preview_1_2_a9392beef7",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 7.47,
+      "url": "/uploads/Jitu_Bhai_Chandarana_removebg_preview_1_2_a9392beef7.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:43.681Z",
+      "updatedAt": "2026-02-12T22:25:43.681Z",
+      "publishedAt": "2026-02-12T22:25:43.681Z"
+     }
+    },
+    {
+     "id": 6,
+     "documentId": "gxbfukxei3xz3j95p2jokhp5",
+     "name": "Deven H. Marwadi",
+     "position": null,
+     "bio": "Brings his expertise in risk management to niche and routine broking operations.",
+     "sequence": 3,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:34:16.243Z",
+     "updatedAt": "2026-02-12T22:34:16.243Z",
+     "publishedAt": "2026-02-12T22:34:17.293Z",
+     "image": {
+      "id": 7,
+      "documentId": "be5dgm1ok6ijs4g1sd8ksfz6",
+      "name": "deven_marwadi.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "deven_marwadi_f51ae7750d",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 7.16,
+      "url": "/uploads/deven_marwadi_f51ae7750d.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:43.265Z",
+      "updatedAt": "2026-02-12T22:25:43.265Z",
+      "publishedAt": "2026-02-12T22:25:43.266Z"
+     }
+    },
+    {
+     "id": 8,
+     "documentId": "h7gl9l87tx57ni5254idwllk",
+     "name": "Sandeep H. Marwadi",
+     "position": null,
+     "bio": "Designs and upgrades systems for smooth functioning across our organisations.",
+     "sequence": 4,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:35:16.537Z",
+     "updatedAt": "2026-02-12T22:35:16.537Z",
+     "publishedAt": "2026-02-12T22:35:17.667Z",
+     "image": {
+      "id": 23,
+      "documentId": "kaw4t6dc0mno7su7l58t8cd9",
+      "name": "sandeep_marwadi.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "sandeep_marwadi_50b4b1d9c5",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 6.53,
+      "url": "/uploads/sandeep_marwadi_50b4b1d9c5.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:47.868Z",
+      "updatedAt": "2026-02-12T22:25:47.868Z",
+      "publishedAt": "2026-02-12T22:25:47.868Z"
+     }
+    },
+    {
+     "id": 12,
+     "documentId": "ucjeby6b75q8lukqeyxjgrye",
+     "name": "Amish J. Chandarana",
+     "position": null,
+     "bio": "Explores and executes new approaches to business development.",
+     "sequence": 6,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:36:48.370Z",
+     "updatedAt": "2026-02-12T22:36:48.370Z",
+     "publishedAt": "2026-02-12T22:36:49.498Z",
+     "image": {
+      "id": 1,
+      "documentId": "d6uezt344pr2qizmlx3su8qh",
+      "name": "AmishChandarana.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "Amish_Chandarana_1f8b0fdd66",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 8.04,
+      "url": "/uploads/Amish_Chandarana_1f8b0fdd66.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:41.119Z",
+      "updatedAt": "2026-02-12T22:36:31.901Z",
+      "publishedAt": "2026-02-12T22:25:41.122Z"
+     }
+    },
+    {
+     "id": 14,
+     "documentId": "pc5gvpompwc9vzy4s5pgx288",
+     "name": "Jeet K. Marwadi",
+     "position": null,
+     "bio": "Believes in bringing about change by practicing service design approach.",
+     "sequence": 7,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:37:27.166Z",
+     "updatedAt": "2026-02-12T22:37:27.166Z",
+     "publishedAt": "2026-02-12T22:37:28.290Z",
+     "image": {
+      "id": 10,
+      "documentId": "mnwlfnqryqdlpfm19hobdh7e",
+      "name": "jeet-marwadi.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "jeet_marwadi_2f7672cb89",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 8.43,
+      "url": "/uploads/jeet_marwadi_2f7672cb89.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:43.751Z",
+      "updatedAt": "2026-02-12T22:25:43.751Z",
+      "publishedAt": "2026-02-12T22:25:43.751Z"
+     }
+    },
+    {
+     "id": 16,
+     "documentId": "z534wzjp1pbksk9h5b6b6ayg",
+     "name": "Juhi V. Patel",
+     "position": null,
+     "bio": "Leads strategic planning, project management, marketing and communications.",
+     "sequence": 8,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:38:17.644Z",
+     "updatedAt": "2026-02-12T22:38:17.644Z",
+     "publishedAt": "2026-02-12T22:38:18.689Z",
+     "image": {
+      "id": 11,
+      "documentId": "vqxecmeyq7dlrz9ptnjijkcw",
+      "name": "juhi.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "juhi_6873e51975",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 6.95,
+      "url": "/uploads/juhi_6873e51975.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:44.133Z",
+      "updatedAt": "2026-02-12T22:25:44.133Z",
+      "publishedAt": "2026-02-12T22:25:44.134Z"
+     }
+    },
+    {
+     "id": 18,
+     "documentId": "f87q35vgi5hbph0mse8j1ibv",
+     "name": "Dhruv S. Marwadi",
+     "position": null,
+     "bio": "Explores novel avenues for promoting financial awareness.",
+     "sequence": 9,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:39:04.762Z",
+     "updatedAt": "2026-02-12T22:39:04.762Z",
+     "publishedAt": "2026-02-12T22:39:05.729Z",
+     "image": {
+      "id": 8,
+      "documentId": "ndsj04v0rozk3d2d4yzvv07e",
+      "name": "dhruv.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 160,
+      "height": 160,
+      "formats": {
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_dhruv_9b51ef9b59.png",
+        "hash": "thumbnail_dhruv_9b51ef9b59",
+        "mime": "image/png",
+        "name": "thumbnail_dhruv.png",
+        "path": null,
+        "size": 22.15,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 22154
+       }
+      },
+      "hash": "dhruv_9b51ef9b59",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 6.82,
+      "url": "/uploads/dhruv_9b51ef9b59.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:43.449Z",
+      "updatedAt": "2026-02-12T22:25:43.449Z",
+      "publishedAt": "2026-02-12T22:25:43.449Z"
+     }
+    },
+    {
+     "id": 56,
+     "documentId": "rfi9ljjrjd6vjc6cdva44u9e",
+     "name": "Abhiram Bhattacharjee",
+     "position": "Group COO",
+     "bio": "Over 3 decades in Financial services including Investment Banking, Capital Market, Commercial Banking & Strategy.",
+     "sequence": 2,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:44:46.194Z",
+     "updatedAt": "2026-03-31T11:35:35.740Z",
+     "publishedAt": "2026-03-31T11:35:35.778Z",
+     "image": {
+      "id": 4,
+      "documentId": "gsrniqcl15ruppr3f7qxtii0",
+      "name": "abhiram.jpeg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 2210,
+      "height": 2156,
+      "formats": {
+       "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_abhiram_43d2bd64c3.jpeg",
+        "hash": "large_abhiram_43d2bd64c3",
+        "mime": "image/jpeg",
+        "name": "large_abhiram.jpeg",
+        "path": null,
+        "size": 87.23,
+        "width": 1000,
+        "height": 976,
+        "sizeInBytes": 87227
+       },
+       "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_abhiram_43d2bd64c3.jpeg",
+        "hash": "small_abhiram_43d2bd64c3",
+        "mime": "image/jpeg",
+        "name": "small_abhiram.jpeg",
+        "path": null,
+        "size": 24.82,
+        "width": 500,
+        "height": 488,
+        "sizeInBytes": 24815
+       },
+       "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_abhiram_43d2bd64c3.jpeg",
+        "hash": "medium_abhiram_43d2bd64c3",
+        "mime": "image/jpeg",
+        "name": "medium_abhiram.jpeg",
+        "path": null,
+        "size": 52.08,
+        "width": 750,
+        "height": 732,
+        "sizeInBytes": 52084
+       },
+       "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_abhiram_43d2bd64c3.jpeg",
+        "hash": "thumbnail_abhiram_43d2bd64c3",
+        "mime": "image/jpeg",
+        "name": "thumbnail_abhiram.jpeg",
+        "path": null,
+        "size": 3.94,
+        "width": 160,
+        "height": 156,
+        "sizeInBytes": 3939
+       }
+      },
+      "hash": "abhiram_43d2bd64c3",
+      "ext": ".jpeg",
+      "mime": "image/jpeg",
+      "size": 356.65,
+      "url": "/uploads/abhiram_43d2bd64c3.jpeg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:41.518Z",
+      "updatedAt": "2026-02-12T22:25:41.518Z",
+      "publishedAt": "2026-02-12T22:25:41.518Z"
+     }
+    },
+    {
+     "id": 61,
+     "documentId": "esyx5zgd1c28ycbkuniomwyc",
+     "name": "Kayomarz Sadri",
+     "position": "Head - Commodities Trading",
+     "bio": "Commodity Trader with 2 decades of experience in Physical and Derivatives Market",
+     "sequence": 7,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:49:10.503Z",
+     "updatedAt": "2026-03-31T11:36:57.744Z",
+     "publishedAt": "2026-03-31T11:36:57.776Z",
+     "image": {
+      "id": 12,
+      "documentId": "li1uqi185eucxxnrlt2e0787",
+      "name": "kayomarz_sadri.jpg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 482,
+      "height": 468,
+      "formats": {
+       "thumbnail": {
+        "ext": ".jpg",
+        "url": "/uploads/thumbnail_kayomarz_sadri_a2104db0e5.jpg",
+        "hash": "thumbnail_kayomarz_sadri_a2104db0e5",
+        "mime": "image/jpeg",
+        "name": "thumbnail_kayomarz_sadri.jpg",
+        "path": null,
+        "size": 5.58,
+        "width": 161,
+        "height": 156,
+        "sizeInBytes": 5576
+       }
+      },
+      "hash": "kayomarz_sadri_a2104db0e5",
+      "ext": ".jpg",
+      "mime": "image/jpeg",
+      "size": 27.72,
+      "url": "/uploads/kayomarz_sadri_a2104db0e5.jpg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:44.375Z",
+      "updatedAt": "2026-02-12T22:25:44.375Z",
+      "publishedAt": "2026-02-12T22:25:44.376Z"
+     }
+    },
+    {
+     "id": 57,
+     "documentId": "pjk4tk4spuux3p48ccrggote",
+     "name": "Mayur Khetan",
+     "position": "Group CFO",
+     "bio": "A CA (All-India Rank holder), CFA and FRM, IIM Ahmedabad alumnus, with 20+ years of leadership experience across large conglomerates.",
+     "sequence": 3,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:45:33.548Z",
+     "updatedAt": "2026-03-31T11:35:53.010Z",
+     "publishedAt": "2026-03-31T11:35:53.038Z",
+     "image": {
+      "id": 21,
+      "documentId": "emvuo33lo0i77tw8t8lmr8sw",
+      "name": "Mayur-Khetan-2.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 3320,
+      "height": 3312,
+      "formats": {
+       "large": {
+        "ext": ".png",
+        "url": "/uploads/large_Mayur_Khetan_2_3256dfd9e2.png",
+        "hash": "large_Mayur_Khetan_2_3256dfd9e2",
+        "mime": "image/png",
+        "name": "large_Mayur-Khetan-2.png",
+        "path": null,
+        "size": 509.17,
+        "width": 1000,
+        "height": 998,
+        "sizeInBytes": 509169
+       },
+       "small": {
+        "ext": ".png",
+        "url": "/uploads/small_Mayur_Khetan_2_3256dfd9e2.png",
+        "hash": "small_Mayur_Khetan_2_3256dfd9e2",
+        "mime": "image/png",
+        "name": "small_Mayur-Khetan-2.png",
+        "path": null,
+        "size": 133.35,
+        "width": 500,
+        "height": 499,
+        "sizeInBytes": 133349
+       },
+       "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_Mayur_Khetan_2_3256dfd9e2.png",
+        "hash": "medium_Mayur_Khetan_2_3256dfd9e2",
+        "mime": "image/png",
+        "name": "medium_Mayur-Khetan-2.png",
+        "path": null,
+        "size": 286,
+        "width": 750,
+        "height": 748,
+        "sizeInBytes": 285998
+       },
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_Mayur_Khetan_2_3256dfd9e2.png",
+        "hash": "thumbnail_Mayur_Khetan_2_3256dfd9e2",
+        "mime": "image/png",
+        "name": "thumbnail_Mayur-Khetan-2.png",
+        "path": null,
+        "size": 19.39,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 19385
+       }
+      },
+      "hash": "Mayur_Khetan_2_3256dfd9e2",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 1382.84,
+      "url": "/uploads/Mayur_Khetan_2_3256dfd9e2.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:47.399Z",
+      "updatedAt": "2026-02-12T22:25:47.399Z",
+      "publishedAt": "2026-02-12T22:25:47.399Z"
+     }
+    },
+    {
+     "id": 62,
+     "documentId": "ohxm3ol8h1fd5mhi6wzaq1na",
+     "name": "Keval Bhanushali",
+     "position": "Co-Founder & CEO, 1 Finance",
+     "bio": "Contributed in creating the core business model at 1 Finance",
+     "sequence": 8,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:49:53.277Z",
+     "updatedAt": "2026-03-31T11:37:13.098Z",
+     "publishedAt": "2026-03-31T11:37:13.128Z",
+     "image": {
+      "id": 17,
+      "documentId": "iikh1ksowqva9voh8c37j9h4",
+      "name": "KevalSir_PNG.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 143,
+      "height": 146,
+      "formats": null,
+      "hash": "Keval_Sir_PNG_5b21d7158d",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 5,
+      "url": "/uploads/Keval_Sir_PNG_5b21d7158d.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:46.368Z",
+      "updatedAt": "2026-02-12T22:25:46.368Z",
+      "publishedAt": "2026-02-12T22:25:46.368Z"
+     }
+    },
+    {
+     "id": 64,
+     "documentId": "fdphzsdbpa9m8tazf3gx1t1f",
+     "name": "Ketan Shah",
+     "position": "CTO & CISO",
+     "bio": "Technology leader with 25+ years of experience in BFSI, specializing in secure, low-latency, trading infrastructure.",
+     "sequence": 10,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:51:30.791Z",
+     "updatedAt": "2026-03-31T11:37:43.917Z",
+     "publishedAt": "2026-03-31T11:37:43.954Z",
+     "image": {
+      "id": 14,
+      "documentId": "msmnjr77mb3ohylw32ijklop",
+      "name": "Ketan_Sep.jpg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 482,
+      "height": 468,
+      "formats": {
+       "thumbnail": {
+        "ext": ".jpg",
+        "url": "/uploads/thumbnail_Ketan_Sep_82758a0071.jpg",
+        "hash": "thumbnail_Ketan_Sep_82758a0071",
+        "mime": "image/jpeg",
+        "name": "thumbnail_Ketan_Sep.jpg",
+        "path": null,
+        "size": 4.16,
+        "width": 161,
+        "height": 156,
+        "sizeInBytes": 4159
+       }
+      },
+      "hash": "Ketan_Sep_82758a0071",
+      "ext": ".jpg",
+      "mime": "image/jpeg",
+      "size": 21.32,
+      "url": "/uploads/Ketan_Sep_82758a0071.jpg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:45.283Z",
+      "updatedAt": "2026-02-12T22:25:45.283Z",
+      "publishedAt": "2026-02-12T22:25:45.283Z"
+     }
+    },
+    {
+     "id": 66,
+     "documentId": "kc9x5lg0zl1h1jwz33kskvhz",
+     "name": "Bhavin M. Chandarana",
+     "position": "Co Head - Prop Trading",
+     "bio": "A highly experienced trader with deep expertise in options trading.",
+     "sequence": 1,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:40:00.198Z",
+     "updatedAt": "2026-06-30T09:31:38.843Z",
+     "publishedAt": "2026-06-30T09:31:38.893Z",
+     "image": {
+      "id": 59,
+      "documentId": "ieikbglhsfsvyfrex91ucy8i",
+      "name": "Bhavin Chandarana (1) (2).png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 3375,
+      "height": 4219,
+      "formats": {
+       "large": {
+        "ext": ".png",
+        "url": "/uploads/large_Bhavin_Chandarana_1_2_17b76af620.png",
+        "hash": "large_Bhavin_Chandarana_1_2_17b76af620",
+        "mime": "image/png",
+        "name": "large_Bhavin Chandarana (1) (2).png",
+        "path": null,
+        "size": 414.5,
+        "width": 800,
+        "height": 1000,
+        "sizeInBytes": 414495
+       },
+       "small": {
+        "ext": ".png",
+        "url": "/uploads/small_Bhavin_Chandarana_1_2_17b76af620.png",
+        "hash": "small_Bhavin_Chandarana_1_2_17b76af620",
+        "mime": "image/png",
+        "name": "small_Bhavin Chandarana (1) (2).png",
+        "path": null,
+        "size": 127.24,
+        "width": 400,
+        "height": 500,
+        "sizeInBytes": 127236
+       },
+       "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_Bhavin_Chandarana_1_2_17b76af620.png",
+        "hash": "medium_Bhavin_Chandarana_1_2_17b76af620",
+        "mime": "image/png",
+        "name": "medium_Bhavin Chandarana (1) (2).png",
+        "path": null,
+        "size": 248.75,
+        "width": 600,
+        "height": 750,
+        "sizeInBytes": 248751
+       },
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_Bhavin_Chandarana_1_2_17b76af620.png",
+        "hash": "thumbnail_Bhavin_Chandarana_1_2_17b76af620",
+        "mime": "image/png",
+        "name": "thumbnail_Bhavin Chandarana (1) (2).png",
+        "path": null,
+        "size": 25.12,
+        "width": 125,
+        "height": 156,
+        "sizeInBytes": 25115
+       }
+      },
+      "hash": "Bhavin_Chandarana_1_2_17b76af620",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 901.95,
+      "url": "/uploads/Bhavin_Chandarana_1_2_17b76af620.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-06-30T09:31:33.754Z",
+      "updatedAt": "2026-06-30T09:31:33.754Z",
+      "publishedAt": "2026-06-30T09:31:33.754Z"
+     }
+    },
+    {
+     "id": 58,
+     "documentId": "at7rmhpmxjdsibrvp56i29iy",
+     "name": "Atul Bapna",
+     "position": "Group Chief Compliance Officer",
+     "bio": "Core leader in compliance over 25 years of experience in the financial service industry with deep expertise in compliance, risk management and audit across domestic and global geographies.",
+     "sequence": 4,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:46:17.340Z",
+     "updatedAt": "2026-03-31T11:36:10.541Z",
+     "publishedAt": "2026-03-31T11:36:10.580Z",
+     "image": {
+      "id": 5,
+      "documentId": "pn18zc8vbp8pwjkdre53r6dc",
+      "name": "atul_bapna.jpg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 682,
+      "height": 648,
+      "formats": {
+       "small": {
+        "ext": ".jpg",
+        "url": "/uploads/small_atul_bapna_0a47e270dd.jpg",
+        "hash": "small_atul_bapna_0a47e270dd",
+        "mime": "image/jpeg",
+        "name": "small_atul_bapna.jpg",
+        "path": null,
+        "size": 20.33,
+        "width": 500,
+        "height": 475,
+        "sizeInBytes": 20328
+       },
+       "thumbnail": {
+        "ext": ".jpg",
+        "url": "/uploads/thumbnail_atul_bapna_0a47e270dd.jpg",
+        "hash": "thumbnail_atul_bapna_0a47e270dd",
+        "mime": "image/jpeg",
+        "name": "thumbnail_atul_bapna.jpg",
+        "path": null,
+        "size": 4.14,
+        "width": 164,
+        "height": 156,
+        "sizeInBytes": 4143
+       }
+      },
+      "hash": "atul_bapna_0a47e270dd",
+      "ext": ".jpg",
+      "mime": "image/jpeg",
+      "size": 32.75,
+      "url": "/uploads/atul_bapna_0a47e270dd.jpg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:41.516Z",
+      "updatedAt": "2026-02-12T22:25:41.516Z",
+      "publishedAt": "2026-02-12T22:25:41.517Z"
+     }
+    },
+    {
+     "id": 59,
+     "documentId": "jkoo2dhptmrt9pcqslujj4en",
+     "name": "Samir Doshi",
+     "position": "Co Head - Prop Trading",
+     "bio": "Pioneer in Proprietary Trading Strategies",
+     "sequence": 5,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:47:30.355Z",
+     "updatedAt": "2026-03-31T11:36:25.583Z",
+     "publishedAt": "2026-03-31T11:36:25.623Z",
+     "image": {
+      "id": 22,
+      "documentId": "n0h0ry61fry700jlw28b1fwl",
+      "name": "samirdoshi-copy.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "samirdoshi_copy_14b2abcace",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 7.98,
+      "url": "/uploads/samirdoshi_copy_14b2abcace.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:47.866Z",
+      "updatedAt": "2026-02-12T22:47:20.693Z",
+      "publishedAt": "2026-02-12T22:25:47.866Z"
+     }
+    },
+    {
+     "id": 63,
+     "documentId": "gjcv4752unbti3yol6yn5cjr",
+     "name": "Bipin Bhanushali",
+     "position": "Head - Merchant Banking",
+     "bio": "A decisive Merchant Banking professional with a decade of proven leadership and deal-making excellence in capital market.",
+     "sequence": 9,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:50:37.473Z",
+     "updatedAt": "2026-03-31T11:37:28.670Z",
+     "publishedAt": "2026-03-31T11:37:28.714Z",
+     "image": {
+      "id": 6,
+      "documentId": "w080f4wildtccq7gfol61q8j",
+      "name": "bipin.jpeg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 2380,
+      "height": 2085,
+      "formats": {
+       "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_bipin_1b8fb3cb4f.jpeg",
+        "hash": "large_bipin_1b8fb3cb4f",
+        "mime": "image/jpeg",
+        "name": "large_bipin.jpeg",
+        "path": null,
+        "size": 87.56,
+        "width": 1000,
+        "height": 876,
+        "sizeInBytes": 87559
+       },
+       "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_bipin_1b8fb3cb4f.jpeg",
+        "hash": "small_bipin_1b8fb3cb4f",
+        "mime": "image/jpeg",
+        "name": "small_bipin.jpeg",
+        "path": null,
+        "size": 22.28,
+        "width": 500,
+        "height": 438,
+        "sizeInBytes": 22277
+       },
+       "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_bipin_1b8fb3cb4f.jpeg",
+        "hash": "medium_bipin_1b8fb3cb4f",
+        "mime": "image/jpeg",
+        "name": "medium_bipin.jpeg",
+        "path": null,
+        "size": 47.16,
+        "width": 750,
+        "height": 657,
+        "sizeInBytes": 47157
+       },
+       "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_bipin_1b8fb3cb4f.jpeg",
+        "hash": "thumbnail_bipin_1b8fb3cb4f",
+        "mime": "image/jpeg",
+        "name": "thumbnail_bipin.jpeg",
+        "path": null,
+        "size": 4.43,
+        "width": 178,
+        "height": 156,
+        "sizeInBytes": 4433
+       }
+      },
+      "hash": "bipin_1b8fb3cb4f",
+      "ext": ".jpeg",
+      "mime": "image/jpeg",
+      "size": 491.69,
+      "url": "/uploads/bipin_1b8fb3cb4f.jpeg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:41.531Z",
+      "updatedAt": "2026-02-12T22:25:41.531Z",
+      "publishedAt": "2026-02-12T22:25:41.531Z"
+     }
+    },
+    {
+     "id": 65,
+     "documentId": "t8vg8cfaldy9xde5fgrrewok",
+     "name": "Vinit Birla",
+     "position": "Head - Research",
+     "bio": "Leads the research initiatives with deep insights into market trends and analysis.",
+     "sequence": 11,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:52:10.820Z",
+     "updatedAt": "2026-03-31T11:37:59.780Z",
+     "publishedAt": "2026-03-31T11:37:59.806Z",
+     "image": {
+      "id": 24,
+      "documentId": "tmguq9h7uge83g0jviyoa1i3",
+      "name": "Vinit_Birla.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 375,
+      "height": 666,
+      "formats": {
+       "small": {
+        "ext": ".png",
+        "url": "/uploads/small_Vinit_Birla_dd75467a1c.png",
+        "hash": "small_Vinit_Birla_dd75467a1c",
+        "mime": "image/png",
+        "name": "small_Vinit_Birla.png",
+        "path": null,
+        "size": 169.32,
+        "width": 282,
+        "height": 500,
+        "sizeInBytes": 169321
+       },
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_Vinit_Birla_dd75467a1c.png",
+        "hash": "thumbnail_Vinit_Birla_dd75467a1c",
+        "mime": "image/png",
+        "name": "thumbnail_Vinit_Birla.png",
+        "path": null,
+        "size": 21.48,
+        "width": 88,
+        "height": 156,
+        "sizeInBytes": 21482
+       }
+      },
+      "hash": "Vinit_Birla_dd75467a1c",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 79.5,
+      "url": "/uploads/Vinit_Birla_dd75467a1c.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:49.213Z",
+      "updatedAt": "2026-02-12T22:25:49.213Z",
+      "publishedAt": "2026-02-12T22:25:49.213Z"
+     }
+    },
+    {
+     "id": 60,
+     "documentId": "u1y51ln7xti0asufkb3lortz",
+     "name": "Aravind Nadarajan",
+     "position": "Head - HFT",
+     "bio": "Expert in High Frequency Trading strategies and systems.",
+     "sequence": 6,
+     "tag": "Capital Markets and Advisory Verticals",
+     "createdAt": "2026-02-12T22:48:14.451Z",
+     "updatedAt": "2026-03-31T11:36:42.163Z",
+     "publishedAt": "2026-03-31T11:36:42.191Z",
+     "image": {
+      "id": 3,
+      "documentId": "d6jssxa6n6flab4wnabpe2tv",
+      "name": "Aravind.jpg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 972,
+      "height": 944,
+      "formats": {
+       "small": {
+        "ext": ".jpg",
+        "url": "/uploads/small_Aravind_163a8fed37.jpg",
+        "hash": "small_Aravind_163a8fed37",
+        "mime": "image/jpeg",
+        "name": "small_Aravind.jpg",
+        "path": null,
+        "size": 27.31,
+        "width": 500,
+        "height": 486,
+        "sizeInBytes": 27305
+       },
+       "medium": {
+        "ext": ".jpg",
+        "url": "/uploads/medium_Aravind_163a8fed37.jpg",
+        "hash": "medium_Aravind_163a8fed37",
+        "mime": "image/jpeg",
+        "name": "medium_Aravind.jpg",
+        "path": null,
+        "size": 49.39,
+        "width": 750,
+        "height": 728,
+        "sizeInBytes": 49391
+       },
+       "thumbnail": {
+        "ext": ".jpg",
+        "url": "/uploads/thumbnail_Aravind_163a8fed37.jpg",
+        "hash": "thumbnail_Aravind_163a8fed37",
+        "mime": "image/jpeg",
+        "name": "thumbnail_Aravind.jpg",
+        "path": null,
+        "size": 5.18,
+        "width": 161,
+        "height": 156,
+        "sizeInBytes": 5181
+       }
+      },
+      "hash": "Aravind_163a8fed37",
+      "ext": ".jpg",
+      "mime": "image/jpeg",
+      "size": 70.82,
+      "url": "/uploads/Aravind_163a8fed37.jpg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:41.270Z",
+      "updatedAt": "2026-02-12T22:25:41.270Z",
+      "publishedAt": "2026-02-12T22:25:41.271Z"
+     }
+    },
+    {
+     "id": 49,
+     "documentId": "ogve0aav4b3wr3xan8ci7v2r",
+     "name": "Nishit J. Chandarana",
+     "position": null,
+     "bio": "Introduces innovation and creates offerings that are relevant and progressive.",
+     "sequence": 5,
+     "tag": "Promoters / Directors",
+     "createdAt": "2026-02-12T22:36:02.327Z",
+     "updatedAt": "2026-03-31T04:48:42.236Z",
+     "publishedAt": "2026-03-31T04:48:42.285Z",
+     "image": {
+      "id": 36,
+      "documentId": "jf1ghb9a1vgfzos6ogao1nlu",
+      "name": "Nishit Chandarana (1) (2) (1).png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 1600,
+      "height": 1600,
+      "formats": {
+       "large": {
+        "ext": ".png",
+        "url": "/uploads/large_Nishit_Chandarana_1_2_1_d155b3317e.png",
+        "hash": "large_Nishit_Chandarana_1_2_1_d155b3317e",
+        "mime": "image/png",
+        "name": "large_Nishit Chandarana (1) (2) (1).png",
+        "path": null,
+        "size": 614.49,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 614487
+       },
+       "small": {
+        "ext": ".png",
+        "url": "/uploads/small_Nishit_Chandarana_1_2_1_d155b3317e.png",
+        "hash": "small_Nishit_Chandarana_1_2_1_d155b3317e",
+        "mime": "image/png",
+        "name": "small_Nishit Chandarana (1) (2) (1).png",
+        "path": null,
+        "size": 167.96,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 167958
+       },
+       "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_Nishit_Chandarana_1_2_1_d155b3317e.png",
+        "hash": "medium_Nishit_Chandarana_1_2_1_d155b3317e",
+        "mime": "image/png",
+        "name": "medium_Nishit Chandarana (1) (2) (1).png",
+        "path": null,
+        "size": 356.67,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 356668
+       },
+       "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_Nishit_Chandarana_1_2_1_d155b3317e.png",
+        "hash": "thumbnail_Nishit_Chandarana_1_2_1_d155b3317e",
+        "mime": "image/png",
+        "name": "thumbnail_Nishit Chandarana (1) (2) (1).png",
+        "path": null,
+        "size": 23.05,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 23045
+       }
+      },
+      "hash": "Nishit_Chandarana_1_2_1_d155b3317e",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 323.72,
+      "url": "/uploads/Nishit_Chandarana_1_2_1_d155b3317e.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-03-31T04:48:29.891Z",
+      "updatedAt": "2026-03-31T04:48:29.891Z",
+      "publishedAt": "2026-03-31T04:48:29.892Z"
+     }
+    },
+    {
+     "id": 51,
+     "documentId": "d1cdgn9f5nsj2soca6nwvxg9",
+     "name": "Parin Ramavat",
+     "position": "Head - Bloomfield Innovations",
+     "bio": "Focused on long-term technology strategy, governance, and innovation for sustainable institutional growth.",
+     "sequence": 1,
+     "tag": "Software Vertical",
+     "createdAt": "2026-02-12T22:55:05.970Z",
+     "updatedAt": "2026-03-31T04:55:11.636Z",
+     "publishedAt": "2026-03-31T04:55:11.673Z",
+     "image": {
+      "id": 19,
+      "documentId": "lh9pckx5bevax36ganaki5s7",
+      "name": "parin_ramavat.jpg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 2139,
+      "height": 2139,
+      "formats": {
+       "large": {
+        "ext": ".jpg",
+        "url": "/uploads/large_parin_ramavat_57f8e03386.jpg",
+        "hash": "large_parin_ramavat_57f8e03386",
+        "mime": "image/jpeg",
+        "name": "large_parin_ramavat.jpg",
+        "path": null,
+        "size": 90.81,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 90813
+       },
+       "small": {
+        "ext": ".jpg",
+        "url": "/uploads/small_parin_ramavat_57f8e03386.jpg",
+        "hash": "small_parin_ramavat_57f8e03386",
+        "mime": "image/jpeg",
+        "name": "small_parin_ramavat.jpg",
+        "path": null,
+        "size": 27.23,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 27233
+       },
+       "medium": {
+        "ext": ".jpg",
+        "url": "/uploads/medium_parin_ramavat_57f8e03386.jpg",
+        "hash": "medium_parin_ramavat_57f8e03386",
+        "mime": "image/jpeg",
+        "name": "medium_parin_ramavat.jpg",
+        "path": null,
+        "size": 54.62,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 54624
+       },
+       "thumbnail": {
+        "ext": ".jpg",
+        "url": "/uploads/thumbnail_parin_ramavat_57f8e03386.jpg",
+        "hash": "thumbnail_parin_ramavat_57f8e03386",
+        "mime": "image/jpeg",
+        "name": "thumbnail_parin_ramavat.jpg",
+        "path": null,
+        "size": 4.76,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 4762
+       }
+      },
+      "hash": "parin_ramavat_57f8e03386",
+      "ext": ".jpg",
+      "mime": "image/jpeg",
+      "size": 301.63,
+      "url": "/uploads/parin_ramavat_57f8e03386.jpg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:47.279Z",
+      "updatedAt": "2026-02-12T22:25:47.279Z",
+      "publishedAt": "2026-02-12T22:25:47.280Z"
+     }
+    },
+    {
+     "id": 52,
+     "documentId": "w709j8rd90q0yc2ylkznomll",
+     "name": "Naresh Jadeja",
+     "position": "Executive Registrar",
+     "bio": "Academic impact through governance and quality mindset",
+     "sequence": 3,
+     "tag": "Education Vertical (Marwadi University)",
+     "createdAt": "2026-02-12T22:54:21.274Z",
+     "updatedAt": "2026-03-31T11:29:42.071Z",
+     "publishedAt": "2026-03-31T11:29:42.135Z",
+     "image": {
+      "id": 16,
+      "documentId": "r7pqrjf1mqiya1p9rb1ka158",
+      "name": "naresh.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 150,
+      "height": 150,
+      "formats": null,
+      "hash": "naresh_8a26b1597b",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 5.82,
+      "url": "/uploads/naresh_8a26b1597b.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:46.345Z",
+      "updatedAt": "2026-02-12T22:25:46.345Z",
+      "publishedAt": "2026-02-12T22:25:46.346Z"
+     }
+    },
+    {
+     "id": 53,
+     "documentId": "qy0uawz3p4hs47vepxe90n1o",
+     "name": "Dr. Sanjeet Singh",
+     "position": "Pro Vice Chancellor",
+     "bio": "Drives innovation through research-led education, creating impactful and future-oriented academic models",
+     "sequence": 2,
+     "tag": "Education Vertical (Marwadi University)",
+     "createdAt": "2026-02-12T22:53:36.968Z",
+     "updatedAt": "2026-03-31T11:30:39.356Z",
+     "publishedAt": "2026-03-31T11:30:39.388Z",
+     "image": {
+      "id": 25,
+      "documentId": "zx21srwblwirig46u9q2qbb4",
+      "name": "sanjeet_singh.jpeg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 7008,
+      "height": 4672,
+      "formats": {
+       "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_sanjeet_singh_658ced6e9f.jpeg",
+        "hash": "large_sanjeet_singh_658ced6e9f",
+        "mime": "image/jpeg",
+        "name": "large_sanjeet_singh.jpeg",
+        "path": null,
+        "size": 63.01,
+        "width": 1000,
+        "height": 667,
+        "sizeInBytes": 63012
+       },
+       "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_sanjeet_singh_658ced6e9f.jpeg",
+        "hash": "small_sanjeet_singh_658ced6e9f",
+        "mime": "image/jpeg",
+        "name": "small_sanjeet_singh.jpeg",
+        "path": null,
+        "size": 23.25,
+        "width": 500,
+        "height": 333,
+        "sizeInBytes": 23252
+       },
+       "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_sanjeet_singh_658ced6e9f.jpeg",
+        "hash": "medium_sanjeet_singh_658ced6e9f",
+        "mime": "image/jpeg",
+        "name": "medium_sanjeet_singh.jpeg",
+        "path": null,
+        "size": 41.33,
+        "width": 750,
+        "height": 500,
+        "sizeInBytes": 41331
+       },
+       "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_sanjeet_singh_658ced6e9f.jpeg",
+        "hash": "thumbnail_sanjeet_singh_658ced6e9f",
+        "mime": "image/jpeg",
+        "name": "thumbnail_sanjeet_singh.jpeg",
+        "path": null,
+        "size": 7.93,
+        "width": 234,
+        "height": 156,
+        "sizeInBytes": 7928
+       }
+      },
+      "hash": "sanjeet_singh_658ced6e9f",
+      "ext": ".jpeg",
+      "mime": "image/jpeg",
+      "size": 1555.16,
+      "url": "/uploads/sanjeet_singh_658ced6e9f.jpeg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:49.786Z",
+      "updatedAt": "2026-02-12T22:25:49.786Z",
+      "publishedAt": "2026-02-12T22:25:49.786Z"
+     }
+    },
+    {
+     "id": 54,
+     "documentId": "pyt2vztw6cxhhrdsdxohxl2q",
+     "name": "Prof (Dr.) R. B Jadeja",
+     "position": "Provost",
+     "bio": "A visionary leader committed to academic excellence through research, quality education, innovative pedagogy, internationalization, strengthening global engagement and aiming institutional advancement.",
+     "sequence": 1,
+     "tag": "Education Vertical (Marwadi University)",
+     "createdAt": "2026-02-12T22:52:50.799Z",
+     "updatedAt": "2026-03-31T11:31:08.261Z",
+     "publishedAt": "2026-03-31T11:31:08.289Z",
+     "image": {
+      "id": 20,
+      "documentId": "fickibbr1t4hsc68x2ntcjo9",
+      "name": "Prof-Dr.-R.-B-Jadeja1.jpg",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 489,
+      "height": 566,
+      "formats": {
+       "small": {
+        "ext": ".jpg",
+        "url": "/uploads/small_Prof_Dr_R_B_Jadeja1_30f48c936e.jpg",
+        "hash": "small_Prof_Dr_R_B_Jadeja1_30f48c936e",
+        "mime": "image/jpeg",
+        "name": "small_Prof-Dr.-R.-B-Jadeja1.jpg",
+        "path": null,
+        "size": 23.51,
+        "width": 432,
+        "height": 500,
+        "sizeInBytes": 23513
+       },
+       "thumbnail": {
+        "ext": ".jpg",
+        "url": "/uploads/thumbnail_Prof_Dr_R_B_Jadeja1_30f48c936e.jpg",
+        "hash": "thumbnail_Prof_Dr_R_B_Jadeja1_30f48c936e",
+        "mime": "image/jpeg",
+        "name": "thumbnail_Prof-Dr.-R.-B-Jadeja1.jpg",
+        "path": null,
+        "size": 3.77,
+        "width": 135,
+        "height": 156,
+        "sizeInBytes": 3768
+       }
+      },
+      "hash": "Prof_Dr_R_B_Jadeja1_30f48c936e",
+      "ext": ".jpg",
+      "mime": "image/jpeg",
+      "size": 29.62,
+      "url": "/uploads/Prof_Dr_R_B_Jadeja1_30f48c936e.jpg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-02-12T22:25:47.293Z",
+      "updatedAt": "2026-02-12T22:25:47.293Z",
+      "publishedAt": "2026-02-12T22:25:47.293Z"
+     }
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 24
+    }
+   }
+  }
+ },
+ "leadership-page": {
+  "status": 200,
+  "name": "leadership-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 5,
+    "documentId": "k5t1vj3ch1e3ehogw19h739q",
+    "heroTitle": "Board & Leadership",
+    "heroHighlightedWords": [
+     "Leadership"
+    ],
+    "heroDescription": "Our strength lies in our people. Meet the visionary leaders guiding MCG towards excellence and innovation.",
+    "teamSectionTitle": "Our Team",
+    "teamSectionDescription": "With a team of 2,200+ dedicated professionals, we bring together expertise from diverse fields such as finance, technology, education, design, and renewable energy. Guided by visionary leadership and a culture of collaboration, we continue to expand our horizons while staying rooted in our values of trust, ethics, and long-term relationships.",
+    "teamStats": [
+     {
+      "label": "Professionals",
+      "value": "2,200+"
+     },
+     {
+      "label": "Business Verticals",
+      "value": "5+"
+     },
+     {
+      "label": "Branch Locations",
+      "value": "96"
+     },
+     {
+      "label": "Cities Covered",
+      "value": "100+"
+     }
+    ],
+    "categories": [
+     {
+      "tag": "Promoters / Directors",
+      "title": "Promoters / Directors"
+     },
+     {
+      "title": "Senior Leadership Team",
+      "subcategories": [
+       {
+        "tag": "Capital Markets and Advisory Verticals",
+        "title": "Capital Markets and Advisory Verticals"
+       }
+      ]
+     },
+     {
+      "tag": "Education Vertical (Marwadi University)",
+      "title": "Education Vertical (Marwadi University)"
+     },
+     {
+      "tag": "Software Vertical",
+      "title": "Software Vertical"
+     }
+    ],
+    "createdAt": "2026-02-12T22:18:33.585Z",
+    "updatedAt": "2026-03-31T11:38:18.525Z",
+    "publishedAt": "2026-03-31T11:38:18.559Z"
+   },
+   "meta": {}
+  }
+ },
+ "merchant-banking-credentials": {
+  "status": 200,
+  "name": "merchant-banking-credential",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 16,
+     "documentId": "tgjfv4l1xf4wgfsaihyi42wz",
+     "value": "13 # ",
+     "label": "IPOs Managed",
+     "description": "Deep collaboration with issuers and regulators",
+     "order": 1,
+     "createdAt": "2026-03-16T06:44:43.526Z",
+     "updatedAt": "2026-10-07T07:48:36.094Z",
+     "publishedAt": "2026-10-07T07:48:36.112Z"
+    },
+    {
+     "id": 17,
+     "documentId": "azy8fyvvz7jxrhaielm6ef7q",
+     "value": "~Rs 501. 48 Cr #",
+     "label": "Issue managed",
+     "description": "Executed with institutional-grade discipline",
+     "order": 2,
+     "createdAt": "2026-03-16T06:45:05.857Z",
+     "updatedAt": "2026-10-07T07:49:15.842Z",
+     "publishedAt": "2026-10-07T07:49:15.872Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 2
+    }
+   }
+  }
+ },
+ "merchant-banking-features": {
+  "status": 200,
+  "name": "merchant-banking-feature",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "vy7dffxsj78ckzpx5c3ojwzg",
+     "icon": "FileCheck",
+     "title": "IPO & FPO Management",
+     "description": "End-to-end public issue execution including due diligence, documentation, marketing and allotment.",
+     "order": 1,
+     "createdAt": "2026-03-16T06:43:11.322Z",
+     "updatedAt": "2026-03-16T06:43:11.322Z",
+     "publishedAt": "2026-03-16T06:43:11.344Z"
+    },
+    {
+     "id": 4,
+     "documentId": "a3d9i7ttqbw0k9p52sy67kjl",
+     "icon": "Briefcase",
+     "title": "Corporate Finance",
+     "description": "Advisory on capital raising, private placements, rights issues and structured solutions.",
+     "order": 2,
+     "createdAt": "2026-03-16T06:43:28.094Z",
+     "updatedAt": "2026-03-16T06:43:28.094Z",
+     "publishedAt": "2026-03-16T06:43:28.105Z"
+    },
+    {
+     "id": 6,
+     "documentId": "o69zqy7oht0vw4413eviwtgv",
+     "icon": "Users",
+     "title": "M&A Advisory",
+     "description": "Buy-side and sell-side advisory with valuation, negotiation and deal structuring.",
+     "order": 3,
+     "createdAt": "2026-03-16T06:43:44.338Z",
+     "updatedAt": "2026-03-16T06:43:44.338Z",
+     "publishedAt": "2026-03-16T06:43:44.351Z"
+    },
+    {
+     "id": 8,
+     "documentId": "p697jmulgtmxoila3dovf5fp",
+     "icon": "BarChart3",
+     "title": "Equity Advisory",
+     "description": "Institutional-grade research and market intelligence for investment decisions.",
+     "order": 4,
+     "createdAt": "2026-03-16T06:44:07.978Z",
+     "updatedAt": "2026-03-16T06:44:07.978Z",
+     "publishedAt": "2026-03-16T06:44:07.987Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 4
+    }
+   }
+  }
+ },
+ "merchant-banking-page": {
+  "status": 200,
+  "name": "merchant-banking-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 6,
+    "documentId": "h2kocsolx3icigsyxvnad7s2",
+    "heroTitle": "Merchant",
+    "heroHighlightedWord": "Banking",
+    "heroDescription": "End-to-end capital market advisory and execution for issuers, institutions and promoters.",
+    "descriptionParagraphs": [
+     "We assist clients across public and private markets—from IPOs, FPOs and rights issues to private placements and structured finance. Our disciplined approach combines regulatory compliance, investor communication and underwriting coordination for reliable execution.",
+     "With deep market access and cross-functional teams, we deliver valuation support, deal structuring and post-issue analytics. Our collaboration-first model aligns issuers, investors and regulators to achieve efficient outcomes."
+    ],
+    "credentialsTitle": "Credentials",
+    "credentialsFootnote": "Data published as of September, 2026",
+    "createdAt": "2026-03-16T06:42:15.087Z",
+    "updatedAt": "2026-10-07T07:49:04.818Z",
+    "publishedAt": "2026-10-07T07:49:04.847Z"
+   },
+   "meta": {}
+  }
+ },
+ "mld-valuation-page": {
+  "status": 200,
+  "name": "mld-valuation-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 4,
+    "documentId": "iyul5mwb67lxspxghnc81pqt",
+    "heroEyebrow": "Investor Relations ",
+    "heroTitle": "Valuations of Market Linked Debentures  ",
+    "heroHighlightedWords": [
+     "Market Linked Debentures"
+    ],
+    "bodyParagraphs": [
+     "Marwadi Chandarana Intermediaries Brokers Private Limited has issued Secured, Rated, Listed, Redeemable, Principal Protected, Non-Convertible Market Linked Debentures (\"MLDs\"), which are structured debt instruments whose returns are linked to the performance of the Nifty Midcap 150 Index.",
+     "The Company has appointed Care Analytics and Advisory Pvt. Ltd. (\"CARE\") as the independent valuation agency for the valuation of the MLDs. The latest valuation of the MLDs, as provided by CARE, is available at the link below:"
+    ],
+    "backLinkLabel": "Back to Investors Corner ",
+    "cardHeading": "Valuation Summary ",
+    "createdAt": "2026-07-03T04:52:45.860Z",
+    "updatedAt": "2026-07-03T07:39:05.943Z",
+    "publishedAt": "2026-07-03T07:39:05.972Z"
+   },
+   "meta": {}
+  }
+ },
+ "mld-valuation-reports": {
+  "status": 200,
+  "name": "mld-valuation-report",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 35,
+     "documentId": "bppm1003gk5g5cj2zakd1gk7",
+     "title": "Market Linked Debentures – “Series A” and “Series B”  ",
+     "reportUrl": null,
+     "order": 0,
+     "createdAt": "2026-07-03T04:32:17.308Z",
+     "updatedAt": "2026-11-02T12:25:39.362Z",
+     "publishedAt": "2026-11-02T12:25:39.460Z",
+     "reportFile": {
+      "id": 96,
+      "documentId": "jc8wk5zzp0owplqhjqhhrbga",
+      "name": "Valuation Report 02 Nov 2026.pdf",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": null,
+      "height": null,
+      "formats": null,
+      "hash": "Valuation_Report_02_Nov_2026_58e32290d6",
+      "ext": ".pdf",
+      "mime": "application/pdf",
+      "size": 365.73,
+      "url": "/uploads/Valuation_Report_02_Nov_2026_58e32290d6.pdf",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-11-02T12:25:36.307Z",
+      "updatedAt": "2026-11-02T12:25:36.307Z",
+      "publishedAt": "2026-11-02T12:25:36.308Z"
+     }
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 1
+    }
+   }
+  }
+ },
+ "privacy-page": {
+  "status": 200,
+  "name": "privacy-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 4,
+    "documentId": "xjz2izx1f14ea8r1qz6vjx1j",
+    "pageTitle": "Privacy Policy",
+    "introText": "Marwadi Chandarana Group (\"MCG\", \"we\", \"our\", or \"us\") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you engage with our services across capital markets, including algorithmic & HFT trading, retail broking, merchant banking, depository, distribution, ETFs, and agri commodities.",
+    "sections": [
+     {
+      "type": "list",
+      "items": [
+       "Identity and Contact Data, such as name, email, phone, address, and demat details.",
+       "Financial and Transaction Data related to trading, broking, and depository activity.",
+       "Usage and Technical Data, including device information, IP address, logs, and cookies.",
+       "Compliance Data for KYC/AML, regulatory, and risk management purposes."
+      ],
+      "heading": "Information We Collect"
+     },
+     {
+      "type": "list",
+      "items": [
+       "To provide trading, broking, depository, distribution, and related financial services.",
+       "To comply with applicable laws, regulations, exchange/SEBI requirements, and audit obligations.",
+       "To enhance platform performance, security, analytics, and customer experience.",
+       "To communicate service updates, transactions, risk disclosures, and customer support."
+      ],
+      "heading": "How We Use Your Information"
+     },
+     {
+      "type": "paragraph",
+      "content": "We use cookies and similar technologies to improve site functionality, remember preferences, analyze usage, and enhance security. You may manage cookie preferences in your browser; disabling cookies may impact certain features.",
+      "heading": "Cookies and Tracking"
+     },
+     {
+      "type": "paragraph",
+      "content": "We may share information with regulated exchanges, depositories, payment processors, custodians, technology providers, auditors, and regulators, strictly for service delivery, compliance, and legal purposes. We do not sell your personal data.",
+      "heading": "Data Sharing and Disclosure"
+     },
+     {
+      "type": "paragraph",
+      "content": "We retain data for as long as necessary to provide services, satisfy legal, regulatory, tax, accounting, and audit requirements, and to resolve disputes.",
+      "heading": "Data Retention"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Access, update, or correct your personal data.",
+       "Request deletion where legally permissible.",
+       "Object to or restrict certain processing, subject to regulatory constraints."
+      ],
+      "heading": "Your Rights"
+     },
+     {
+      "type": "paragraph",
+      "content": "We employ administrative, technical, and physical safeguards to protect your data. No method of transmission or storage is entirely secure; we continuously improve controls to mitigate risk.",
+      "heading": "Security"
+     },
+     {
+      "type": "paragraph",
+      "content": "We may update this Privacy Policy to reflect legal, operational, or service changes. The latest version will be posted on this page.",
+      "heading": "Changes to This Policy"
+     }
+    ],
+    "contactEmail": "inquiry@marwadichandarana.com",
+    "createdAt": "2026-03-20T11:25:48.839Z",
+    "updatedAt": "2026-03-20T11:26:49.703Z",
+    "publishedAt": "2026-03-20T11:26:49.717Z"
+   },
+   "meta": {}
+  }
+ },
+ "sebi-registration-page": {
+  "status": 200,
+  "name": "sebi-registration-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 6,
+    "documentId": "s886xi3s8l9daqh3xvd7n1cp",
+    "pageTitle": "SEBI Registration Details ",
+    "description": "Regulatory registrations held by Marwadi Chandarana Group entities under the Securities and Exchange Board of India (SEBI).",
+    "createdAt": "2026-04-30T09:27:26.026Z",
+    "updatedAt": "2026-07-03T07:39:37.912Z",
+    "publishedAt": "2026-07-03T07:39:38.022Z",
+    "columns": [
+     {
+      "order": 1,
+      "id": 21,
+      "label": "Sr No."
+     },
+     {
+      "order": 2,
+      "id": 22,
+      "label": "Entity"
+     },
+     {
+      "order": 3,
+      "id": 23,
+      "label": "Name of License"
+     },
+     {
+      "order": 4,
+      "id": 24,
+      "label": "Registration Details"
+     }
+    ],
+    "entities": [
+     {
+      "id": 21,
+      "srNo": 1,
+      "entityName": "MARWADI SHARES AND FINANCE LIMITED  "
+     },
+     {
+      "id": 22,
+      "srNo": 2,
+      "entityName": "MARWADI CHANDARANA INTERMEDIARIES BROKERS"
+     },
+     {
+      "id": 23,
+      "srNo": 3,
+      "entityName": "BLOOMFIELD INTERNATIONAL SECURITIES (IFSC) LIMITED <br /> (Previously known as Marwadi International Securities (IFSC) Limited)"
+     },
+     {
+      "id": 24,
+      "srNo": 4,
+      "entityName": "1 FINANCE PRIVATE LIMITED"
+     }
+    ]
+   },
+   "meta": {}
+  }
+ },
+ "terms-page": {
+  "status": 200,
+  "name": "terms-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 2,
+    "documentId": "jmp1lloc9icxrrlp1gejgpum",
+    "pageTitle": "Terms of Use",
+    "introText": "These Terms of Use (\"Terms\") govern access to and use of platforms, websites, products, and services offered by Marwadi Chandarana Group (\"MCG\", \"we\", \"our\", or \"us\"). By accessing or using our services, you agree to be bound by these Terms and all applicable laws and regulations.",
+    "sections": [
+     {
+      "type": "list",
+      "items": [
+       "You must meet eligibility criteria under applicable laws and SEBI/exchange regulations.",
+       "You are responsible for maintaining accurate account information and safeguarding credentials.",
+       "All activity under your account is deemed authorized by you."
+      ],
+      "heading": "Eligibility and Account Responsibilities"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Do not engage in unlawful, fraudulent, manipulative, or disruptive activities.",
+       "Do not attempt unauthorized access, reverse engineering, or interference with systems.",
+       "Use our services in compliance with SEBI, exchange rules, and applicable regulations."
+      ],
+      "heading": "Acceptable Use"
+     },
+     {
+      "type": "paragraph",
+      "content": "Investment in securities and commodities markets is subject to market risk. Past performance does not indicate future results. Read all documents carefully before investing. We provide information and tools on an \"as is\" and \"as available\" basis without warranties of any kind, express or implied.",
+      "heading": "Market Risk and Disclaimers"
+     },
+     {
+      "type": "paragraph",
+      "content": "All content, trademarks, logos, and intellectual property displayed on our platforms are owned by or licensed to MCG. You may not copy, reproduce, distribute, or create derivative works without prior written consent.",
+      "heading": "Intellectual Property"
+     },
+     {
+      "type": "paragraph",
+      "content": "Our platforms may link to third-party websites or services. We are not responsible for their content, policies, or practices. Accessing third-party services is at your own risk and subject to their terms.",
+      "heading": "Third-Party Links and Services"
+     },
+     {
+      "type": "paragraph",
+      "content": "To the maximum extent permitted by law, MCG shall not be liable for direct, indirect, incidental, special, consequential, or exemplary damages arising from the use of our platforms or services.",
+      "heading": "Limitation of Liability"
+     },
+     {
+      "type": "paragraph",
+      "content": "We may suspend or terminate access to services for violations of these Terms, regulatory requirements, or for security and risk management.",
+      "heading": "Suspension and Termination"
+     },
+     {
+      "type": "paragraph",
+      "content": "We may update these Terms to reflect legal, operational, or service changes. The latest version will be posted on this page.",
+      "heading": "Changes to Terms"
+     },
+     {
+      "type": "paragraph",
+      "content": "These Terms are governed by the laws of India. Courts in Rajkot, Gujarat shall have exclusive jurisdiction, subject to applicable law.",
+      "heading": "Governing Law and Jurisdiction"
+     }
+    ],
+    "contactEmail": "inquiry@marwadichandarana.com",
+    "createdAt": "2026-03-20T12:02:46.400Z",
+    "updatedAt": "2026-03-20T12:02:46.400Z",
+    "publishedAt": "2026-03-20T12:02:46.427Z"
+   },
+   "meta": {}
+  }
+ },
+ "vision-mission-page": {
+  "status": 200,
+  "name": "vision-mission-page",
+  "kind": "singleType",
+  "body": {
+   "data": {
+    "id": 6,
+    "documentId": "ebl2803vi6opkt9g06qzmx36",
+    "heroTitle": "Vision & Mission",
+    "heroHighlightedWords": [
+     "Mission"
+    ],
+    "visionTitle": "Our Vision",
+    "visionDescription": "To be a trusted leader in finance, knowledge, and sustainable innovation, enriching lives and shaping futures. ",
+    "missionTitle": "Mission Statement Pillars",
+    "coreValuesTitle": "Our Core Values",
+    "coreValues": [
+     "Integrity",
+     "Innovation",
+     "Client Focus",
+     "Transparency",
+     "Excellence",
+     "Sustainability"
+    ],
+    "createdAt": "2026-02-12T22:04:43.852Z",
+    "updatedAt": "2026-04-01T06:38:43.971Z",
+    "publishedAt": "2026-04-01T06:38:44.131Z"
+   },
+   "meta": {}
+  }
+ },
+ "vision-mission-pillars": {
+  "status": 200,
+  "name": "vision-mission-pillar",
+  "kind": "collectionType",
+  "body": {
+   "data": [
+    {
+     "id": 2,
+     "documentId": "jthfh634xyxhro03ayhwojco",
+     "icon": "Shield",
+     "title": "Trusted Legacy",
+     "description": "We carry forward a heritage of integrity and excellence, building lasting relationships through trust, transparency, and disciplined governance.",
+     "order": 1,
+     "createdAt": "2026-02-12T22:00:03.394Z",
+     "updatedAt": "2026-02-12T22:00:03.394Z",
+     "publishedAt": "2026-02-12T22:00:05.080Z"
+    },
+    {
+     "id": 4,
+     "documentId": "nbbkqz09xgmayx4q3svq6p3y",
+     "icon": "Lightbulb",
+     "title": "Progressive Vision",
+     "description": "We embrace innovation and foresight, creating financial, educational, and technological solutions that empower people and prepare them for the future.",
+     "order": 2,
+     "createdAt": "2026-02-12T22:00:36.427Z",
+     "updatedAt": "2026-02-12T22:00:36.427Z",
+     "publishedAt": "2026-02-12T22:00:37.666Z"
+    },
+    {
+     "id": 6,
+     "documentId": "r87p51e7iah7ix375am0wavt",
+     "icon": "Leaf",
+     "title": "Sustainable Tomorrow",
+     "description": "We are committed to responsible growth by advancing renewable energy, promoting financial inclusion, and supporting education to create long-term impact.",
+     "order": 3,
+     "createdAt": "2026-02-12T22:01:11.447Z",
+     "updatedAt": "2026-02-12T22:01:11.447Z",
+     "publishedAt": "2026-02-12T22:01:13.471Z"
+    }
+   ],
+   "meta": {
+    "pagination": {
+     "page": 1,
+     "pageSize": 100,
+     "pageCount": 1,
+     "total": 3
+    }
+   }
+  }
+ }
+}

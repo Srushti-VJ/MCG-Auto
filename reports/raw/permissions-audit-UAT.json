@@ -1,0 +1,1142 @@
+[
+  {
+    "role": "Public",
+    "api": "api::about",
+    "ctrl": "about",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::about",
+    "ctrl": "about",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::about-highlight",
+    "ctrl": "about-highlight",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::about-highlight",
+    "ctrl": "about-highlight",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::about-milestone",
+    "ctrl": "about-milestone",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::about-milestone",
+    "ctrl": "about-milestone",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::about-page",
+    "ctrl": "about-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::about-page",
+    "ctrl": "about-page",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::accessibility-page",
+    "ctrl": "accessibility-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::algo-trading-benefit",
+    "ctrl": "algo-trading-benefit",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::algo-trading-benefit",
+    "ctrl": "algo-trading-benefit",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::algo-trading-feature",
+    "ctrl": "algo-trading-feature",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::algo-trading-feature",
+    "ctrl": "algo-trading-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::algo-trading-page",
+    "ctrl": "algo-trading-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::article",
+    "ctrl": "article",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::article",
+    "ctrl": "article",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::author",
+    "ctrl": "author",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::author",
+    "ctrl": "author",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::broking-feature",
+    "ctrl": "broking-feature",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::broking-feature",
+    "ctrl": "broking-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::broking-page",
+    "ctrl": "broking-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::broking-segment",
+    "ctrl": "broking-segment",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::broking-segment",
+    "ctrl": "broking-segment",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::business-vertical",
+    "ctrl": "business-vertical",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::business-vertical",
+    "ctrl": "business-vertical",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::careers-benefit",
+    "ctrl": "careers-benefit",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::careers-benefit",
+    "ctrl": "careers-benefit",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::careers-gallery-section",
+    "ctrl": "careers-gallery-section",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::careers-gallery-section",
+    "ctrl": "careers-gallery-section",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::careers-page",
+    "ctrl": "careers-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::careers-page",
+    "ctrl": "careers-page",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::category",
+    "ctrl": "category",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::category",
+    "ctrl": "category",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::contact-office",
+    "ctrl": "contact-office",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::contact-office",
+    "ctrl": "contact-office",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::contact-page",
+    "ctrl": "contact-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::contact-page",
+    "ctrl": "contact-page",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::depository-participant-feature",
+    "ctrl": "depository-participant-feature",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::depository-participant-feature",
+    "ctrl": "depository-participant-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::depository-participant-page",
+    "ctrl": "depository-participant-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::distribution-services-feature",
+    "ctrl": "distribution-services-feature",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::distribution-services-feature",
+    "ctrl": "distribution-services-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::distribution-services-page",
+    "ctrl": "distribution-services-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::etf-precious-metals-feature",
+    "ctrl": "etf-precious-metals-feature",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::etf-precious-metals-feature",
+    "ctrl": "etf-precious-metals-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::etf-precious-metals-page",
+    "ctrl": "etf-precious-metals-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::footer-content",
+    "ctrl": "footer-content",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::footer-content",
+    "ctrl": "footer-content",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::global",
+    "ctrl": "global",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::global",
+    "ctrl": "global",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::group-companies-page",
+    "ctrl": "group-companies-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::group-companies-page",
+    "ctrl": "group-companies-page",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::group-company",
+    "ctrl": "group-company",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::group-company",
+    "ctrl": "group-company",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::hft-trading-feature",
+    "ctrl": "hft-trading-feature",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::hft-trading-feature",
+    "ctrl": "hft-trading-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::hft-trading-metric",
+    "ctrl": "hft-trading-metric",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::hft-trading-metric",
+    "ctrl": "hft-trading-metric",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::hft-trading-page",
+    "ctrl": "hft-trading-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::homepage-content",
+    "ctrl": "homepage-content",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::homepage-content",
+    "ctrl": "homepage-content",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::homepage-hero",
+    "ctrl": "homepage-hero",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::homepage-hero",
+    "ctrl": "homepage-hero",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::homepage-stat",
+    "ctrl": "homepage-stat",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::homepage-stat",
+    "ctrl": "homepage-stat",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::investment-adviser-complaint",
+    "ctrl": "investment-adviser-complaint",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::investment-adviser-complaint",
+    "ctrl": "investment-adviser-complaint",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::investment-adviser-info-row",
+    "ctrl": "investment-adviser-info-row",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::investment-adviser-info-row",
+    "ctrl": "investment-adviser-info-row",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::investment-adviser-offering",
+    "ctrl": "investment-adviser-offering",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::investment-adviser-offering",
+    "ctrl": "investment-adviser-offering",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::investment-adviser-offering",
+    "ctrl": "investment-adviser-offering",
+    "action": "update"
+  },
+  {
+    "role": "Public",
+    "api": "api::investment-adviser-page",
+    "ctrl": "investment-adviser-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::investor-relations-page",
+    "ctrl": "investor-relations-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::investor-relations-page",
+    "ctrl": "investor-relations-page",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::investor-tile",
+    "ctrl": "investor-tile",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::investor-tile",
+    "ctrl": "investor-tile",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::leadership-member",
+    "ctrl": "leadership-member",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::leadership-member",
+    "ctrl": "leadership-member",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::leadership-page",
+    "ctrl": "leadership-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::leadership-page",
+    "ctrl": "leadership-page",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::merchant-banking-credential",
+    "ctrl": "merchant-banking-credential",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::merchant-banking-credential",
+    "ctrl": "merchant-banking-credential",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::merchant-banking-feature",
+    "ctrl": "merchant-banking-feature",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::merchant-banking-feature",
+    "ctrl": "merchant-banking-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::merchant-banking-page",
+    "ctrl": "merchant-banking-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::mld-valuation-page",
+    "ctrl": "mld-valuation-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::mld-valuation-page",
+    "ctrl": "mld-valuation-page",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::mld-valuation-report",
+    "ctrl": "mld-valuation-report",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::mld-valuation-report",
+    "ctrl": "mld-valuation-report",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::privacy-page",
+    "ctrl": "privacy-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::sebi-registration-page",
+    "ctrl": "sebi-registration-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::terms-page",
+    "ctrl": "terms-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::vision-mission-page",
+    "ctrl": "vision-mission-page",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::vision-mission-page",
+    "ctrl": "vision-mission-page",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "api::vision-mission-pillar",
+    "ctrl": "vision-mission-pillar",
+    "action": "find"
+  },
+  {
+    "role": "Public",
+    "api": "api::vision-mission-pillar",
+    "ctrl": "vision-mission-pillar",
+    "action": "findOne"
+  },
+  {
+    "role": "Public",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "callback"
+  },
+  {
+    "role": "Public",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "resetPassword"
+  },
+  {
+    "role": "Public",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "refresh"
+  },
+  {
+    "role": "Public",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "connect"
+  },
+  {
+    "role": "Public",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "forgotPassword"
+  },
+  {
+    "role": "Public",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "register"
+  },
+  {
+    "role": "Public",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "emailConfirmation"
+  },
+  {
+    "role": "Public",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "sendEmailConfirmation"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::about",
+    "ctrl": "about",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::about-highlight",
+    "ctrl": "about-highlight",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::about-highlight",
+    "ctrl": "about-highlight",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::about-milestone",
+    "ctrl": "about-milestone",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::about-milestone",
+    "ctrl": "about-milestone",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::about-page",
+    "ctrl": "about-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::accessibility-page",
+    "ctrl": "accessibility-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::algo-trading-benefit",
+    "ctrl": "algo-trading-benefit",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::algo-trading-benefit",
+    "ctrl": "algo-trading-benefit",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::algo-trading-feature",
+    "ctrl": "algo-trading-feature",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::algo-trading-feature",
+    "ctrl": "algo-trading-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::algo-trading-page",
+    "ctrl": "algo-trading-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::article",
+    "ctrl": "article",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::article",
+    "ctrl": "article",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::author",
+    "ctrl": "author",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::author",
+    "ctrl": "author",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::broking-feature",
+    "ctrl": "broking-feature",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::broking-feature",
+    "ctrl": "broking-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::broking-page",
+    "ctrl": "broking-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::broking-segment",
+    "ctrl": "broking-segment",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::broking-segment",
+    "ctrl": "broking-segment",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::business-vertical",
+    "ctrl": "business-vertical",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::business-vertical",
+    "ctrl": "business-vertical",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::careers-benefit",
+    "ctrl": "careers-benefit",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::careers-benefit",
+    "ctrl": "careers-benefit",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::careers-gallery-section",
+    "ctrl": "careers-gallery-section",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::careers-gallery-section",
+    "ctrl": "careers-gallery-section",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::careers-page",
+    "ctrl": "careers-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::category",
+    "ctrl": "category",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::category",
+    "ctrl": "category",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::contact-office",
+    "ctrl": "contact-office",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::contact-office",
+    "ctrl": "contact-office",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::contact-page",
+    "ctrl": "contact-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::depository-participant-feature",
+    "ctrl": "depository-participant-feature",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::depository-participant-feature",
+    "ctrl": "depository-participant-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::depository-participant-page",
+    "ctrl": "depository-participant-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::distribution-services-feature",
+    "ctrl": "distribution-services-feature",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::distribution-services-feature",
+    "ctrl": "distribution-services-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::distribution-services-page",
+    "ctrl": "distribution-services-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::etf-precious-metals-feature",
+    "ctrl": "etf-precious-metals-feature",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::etf-precious-metals-feature",
+    "ctrl": "etf-precious-metals-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::etf-precious-metals-page",
+    "ctrl": "etf-precious-metals-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::footer-content",
+    "ctrl": "footer-content",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::group-companies-page",
+    "ctrl": "group-companies-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::group-company",
+    "ctrl": "group-company",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::group-company",
+    "ctrl": "group-company",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::hft-trading-feature",
+    "ctrl": "hft-trading-feature",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::hft-trading-feature",
+    "ctrl": "hft-trading-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::hft-trading-metric",
+    "ctrl": "hft-trading-metric",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::hft-trading-metric",
+    "ctrl": "hft-trading-metric",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::hft-trading-page",
+    "ctrl": "hft-trading-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::homepage-content",
+    "ctrl": "homepage-content",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::homepage-hero",
+    "ctrl": "homepage-hero",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::homepage-stat",
+    "ctrl": "homepage-stat",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::homepage-stat",
+    "ctrl": "homepage-stat",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investment-adviser-complaint",
+    "ctrl": "investment-adviser-complaint",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investment-adviser-complaint",
+    "ctrl": "investment-adviser-complaint",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investment-adviser-info-row",
+    "ctrl": "investment-adviser-info-row",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investment-adviser-info-row",
+    "ctrl": "investment-adviser-info-row",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investment-adviser-offering",
+    "ctrl": "investment-adviser-offering",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investment-adviser-offering",
+    "ctrl": "investment-adviser-offering",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investment-adviser-page",
+    "ctrl": "investment-adviser-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investor-relations-page",
+    "ctrl": "investor-relations-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investor-tile",
+    "ctrl": "investor-tile",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::investor-tile",
+    "ctrl": "investor-tile",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::leadership-member",
+    "ctrl": "leadership-member",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::leadership-member",
+    "ctrl": "leadership-member",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::leadership-page",
+    "ctrl": "leadership-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::merchant-banking-credential",
+    "ctrl": "merchant-banking-credential",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::merchant-banking-credential",
+    "ctrl": "merchant-banking-credential",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::merchant-banking-feature",
+    "ctrl": "merchant-banking-feature",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::merchant-banking-feature",
+    "ctrl": "merchant-banking-feature",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::merchant-banking-page",
+    "ctrl": "merchant-banking-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::mld-valuation-page",
+    "ctrl": "mld-valuation-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::mld-valuation-report",
+    "ctrl": "mld-valuation-report",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::mld-valuation-report",
+    "ctrl": "mld-valuation-report",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::privacy-page",
+    "ctrl": "privacy-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::sebi-registration-page",
+    "ctrl": "sebi-registration-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::terms-page",
+    "ctrl": "terms-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::vision-mission-page",
+    "ctrl": "vision-mission-page",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::vision-mission-pillar",
+    "ctrl": "vision-mission-pillar",
+    "action": "find"
+  },
+  {
+    "role": "Authenticated",
+    "api": "api::vision-mission-pillar",
+    "ctrl": "vision-mission-pillar",
+    "action": "findOne"
+  },
+  {
+    "role": "Authenticated",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "changePassword"
+  },
+  {
+    "role": "Authenticated",
+    "api": "plugin::users-permissions",
+    "ctrl": "auth",
+    "action": "logout"
+  },
+  {
+    "role": "Authenticated",
+    "api": "plugin::users-permissions",
+    "ctrl": "user",
+    "action": "me"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "env": "PROD",
+    "api": "homepage-hero",
+    "page": "/",
+    "records": 1,
+    "valuesChecked": 2,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "homepage-content",
+    "page": "/",
+    "records": 1,
+    "valuesChecked": 4,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "homepage-stats",
+    "page": "/",
+    "records": 6,
+    "valuesChecked": 6,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "business-verticals",
+    "page": "/",
+    "records": 7,
+    "valuesChecked": 14,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "about-page",
+    "page": "/about",
+    "records": 1,
+    "valuesChecked": 3,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "about-milestones",
+    "page": "/about",
+    "records": 7,
+    "valuesChecked": 14,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "about-highlights",
+    "page": "/about",
+    "records": 3,
+    "valuesChecked": 6,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "vision-mission-page",
+    "page": "/vision-mission",
+    "records": 1,
+    "valuesChecked": 3,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "vision-mission-pillars",
+    "page": "/vision-mission",
+    "records": 3,
+    "valuesChecked": 6,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "leadership-members",
+    "page": "/leadership",
+    "records": 24,
+    "valuesChecked": 41,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "group-companies",
+    "page": "/group-companies",
+    "records": 10,
+    "valuesChecked": 10,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "investor-tiles",
+    "page": "/investor-relations",
+    "records": 1,
+    "valuesChecked": 1,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "mld-valuation-reports",
+    "page": "/investor-relations/mld-valuation",
+    "records": 1,
+    "valuesChecked": 1,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "careers-page",
+    "page": "/careers",
+    "records": 1,
+    "valuesChecked": 3,
+    "missing": [
+      "openingsEmail=\"careers@marwadichandarana.com\""
+    ]
+  },
+  {
+    "env": "PROD",
+    "api": "careers-benefits",
+    "page": "/careers",
+    "records": 4,
+    "valuesChecked": 8,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "contact-page",
+    "page": "/contact",
+    "records": 1,
+    "valuesChecked": 1,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "contact-offices",
+    "page": "/contact",
+    "records": 4,
+    "valuesChecked": 12,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "investment-adviser-offerings",
+    "page": "/investment-adviser",
+    "records": 4,
+    "valuesChecked": 8,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "investment-adviser-info-rows",
+    "page": "/investment-adviser",
+    "records": 6,
+    "valuesChecked": 12,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "broking-features",
+    "page": "/verticals/broking",
+    "records": 5,
+    "valuesChecked": 10,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "broking-segments",
+    "page": "/verticals/broking",
+    "records": 3,
+    "valuesChecked": 3,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "algo-trading-features",
+    "page": "/verticals/algo-trading",
+    "records": 4,
+    "valuesChecked": 8,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "hft-trading-features",
+    "page": "/verticals/hft-trading",
+    "records": 4,
+    "valuesChecked": 8,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "hft-trading-metrics",
+    "page": "/verticals/hft-trading",
+    "records": 2,
+    "valuesChecked": 4,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "merchant-banking-features",
+    "page": "/verticals/merchant-banking",
+    "records": 4,
+    "valuesChecked": 8,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "distribution-services-features",
+    "page": "/verticals/distribution-services",
+    "records": 4,
+    "valuesChecked": 8,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "etf-precious-metals-features",
+    "page": "/verticals/etf-precious-metals",
+    "records": 4,
+    "valuesChecked": 8,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "depository-participant-features",
+    "page": "/verticals/depository-participant",
+    "records": 4,
+    "valuesChecked": 8,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "footer-content",
+    "page": "/",
+    "records": 1,
+    "valuesChecked": 3,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "privacy-page",
+    "page": "/privacy",
+    "records": 1,
+    "valuesChecked": 1,
+    "missing": []
+  },
+  {
+    "env": "PROD",
+    "api": "terms-page",
+    "page": "/terms",
+    "records": 1,
+    "valuesChecked": 1,
+    "missing": []
+  }
+]

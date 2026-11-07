@@ -1,0 +1,21 @@
+{
+  "currentEnvironment": "production",
+  "autoReload": false,
+  "strapiVersion": "5.37.1",
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.37.1",
+    "@strapi/plugin-users-permissions": "5.37.1",
+    "@strapi/strapi": "5.37.1",
+    "fs-extra": "^10.0.0",
+    "mime-types": "^2.1.27",
+    "pg": "8.8.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "projectId": "b49fc62d-d040-4339-ab93-095304d8fd00",
+  "nodeVersion": "v22.23.4",
+  "communityEdition": true,
+  "useYarn": false
+}
