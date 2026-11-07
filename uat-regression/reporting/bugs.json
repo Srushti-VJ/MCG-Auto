@@ -3,13 +3,13 @@
     "id": "MCG-QA-001",
     "title": "Strapi: anonymous users can UPDATE 'Investment Adviser Offerings' via public REST API",
     "module": "Strapi – Security / RBAC",
-    "severity": "Critical", "priority": "P1", "env": "UAT CMS (PROD not yet verified)",
-    "steps": "1. Settings → Users & Permissions → Roles → Public → Investment-adviser-offering: 'update' is enabled.\n2. Without any token: PUT https://cms-uat.marwadichandaranagroup.com/api/investment-adviser-offerings/<fake-id> with {\"data\":{\"title\":\"x\"}}.\n3. Compare with any other type, e.g. PUT /api/contact-offices/<fake-id>.",
+    "severity": "Critical", "priority": "P1", "env": "UAT CMS (PROD verified SECURE – 403)",
+    "steps": "1. Settings → Users & Permissions → Roles → Public → Investment-adviser-offering: 'update' is enabled.\n2. Without any token: PUT https://cms-uat.marwadichandaranagroup.com/api/investment-adviser-offerings/<fake-id> with {\"data\":{\"title\":\"x\"}}.\n3. Compare with any other type, e.g. PUT /api/contact-offices/<fake-id>, and with PROD.",
     "expected": "403 Forbidden for every anonymous write (Public role read-only).",
-    "actual": "investment-adviser-offerings → 404 Not Found (permission check PASSED, only the record was missing); contact-offices → 403. With a real documentId an anonymous user can change the offerings text shown on /investment-adviser (SEBI-regulated page). Only test IDs were used – no data was modified.",
-    "evidence": "raw/permissions-audit-UAT.json; Test Execution Log: SEC-RBAC-public, SEC-WRITE-UAT",
+    "actual": "UAT: investment-adviser-offerings → 404 Not Found (permission check PASSED, only the record was missing); contact-offices → 403. With a real documentId an anonymous user could change the offerings text shown on /investment-adviser (SEBI-regulated page). PROD: same request → 403 (BLOCKED) → PROD is NOT affected; the misconfiguration is UAT-only. Only non-existent test IDs were used – no data was modified anywhere.",
+    "evidence": "raw/permissions-audit-UAT.json; Test Execution Log: SEC-RBAC-public, SEC-WRITE-UAT; re-verified live on UAT (404) and PROD (403).",
     "tc": "SEC-RBAC-public, SEC-WRITE-UAT",
-    "recommendation": "Untick 'update' for Public on investment-adviser-offering in UAT AND PROD immediately; audit PROD role config; review CMS audit trail for unexpected edits to offerings.",
+    "recommendation": "Untick 'update' for Public on investment-adviser-offering in UAT to match PROD. Investigate why UAT and PROD role config differ so the UAT setting cannot be promoted to PROD in a future release. No live exposure on PROD.",
     "status": "Open"
   },
   {
