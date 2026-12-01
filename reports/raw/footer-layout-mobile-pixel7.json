@@ -1,0 +1,39 @@
+{
+  "container": {
+    "x": 16,
+    "y": 4473,
+    "w": 380,
+    "h": 844,
+    "r": 396
+  },
+  "cols": [
+    {
+      "t": "Quick LinksAbout UsV",
+      "x": 16,
+      "y": 4749,
+      "w": 380,
+      "h": 340,
+      "r": 396
+    },
+    {
+      "t": "Quick Links",
+      "x": 16,
+      "y": 4749,
+      "w": 380,
+      "h": 340,
+      "r": 396
+    },
+    {
+      "t": "Contact Us",
+      "x": 16,
+      "y": 5121,
+      "w": 380,
+      "h": 196,
+      "r": 396
+    }
+  ],
+  "contentRight": 396,
+  "unusedRightPx": 0,
+  "qlIndent": 0,
+  "hScroll": false
+}

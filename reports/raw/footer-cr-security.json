@@ -1,0 +1,150 @@
+{
+ "publicFooter": {
+  "status": 200,
+  "leaksEmail": false,
+  "hasCreatedBy": false,
+  "acao": ""
+ },
+ "draftParam": {
+  "status": 200,
+  "publishedAtNull": true
+ },
+ "cors": {
+  "acao": null,
+  "acac": null
+ },
+ "upRoles": [
+  {
+   "id": 2,
+   "name": "Public",
+   "type": "public",
+   "users": 0
+  },
+  {
+   "id": 1,
+   "name": "Authenticated",
+   "type": "authenticated",
+   "users": 1
+  }
+ ],
+ "role_public": {
+  "footer": [
+   "api::footer-content.footer-content.find",
+   "api::footer-content.footer-content.findOne"
+  ],
+  "writes": [
+   "api::investment-adviser-offering.investment-adviser-offering.update"
+  ],
+  "userPlugin": [
+   "plugin::users-permissions.auth.callback",
+   "plugin::users-permissions.auth.resetPassword",
+   "plugin::users-permissions.auth.refresh",
+   "plugin::users-permissions.auth.connect",
+   "plugin::users-permissions.auth.forgotPassword",
+   "plugin::users-permissions.auth.register",
+   "plugin::users-permissions.auth.emailConfirmation",
+   "plugin::users-permissions.auth.sendEmailConfirmation"
+  ]
+ },
+ "role_authenticated": {
+  "footer": [
+   "api::footer-content.footer-content.find"
+  ],
+  "writes": [],
+  "userPlugin": [
+   "plugin::users-permissions.auth.changePassword",
+   "plugin::users-permissions.auth.logout",
+   "plugin::users-permissions.user.me"
+  ]
+ },
+ "adminUsers": [
+  {
+   "domain": "atriina.com",
+   "active": true,
+   "roles": "Super Admin"
+  },
+  {
+   "domain": "marwadichandarana.com",
+   "active": true,
+   "roles": "Editor/Super Admin"
+  }
+ ],
+ "upAdvanced": {
+  "allow_register": true,
+  "email_confirmation": false,
+  "default_role": "authenticated"
+ },
+ "apiTokens": [
+  {
+   "name": "Full Access",
+   "type": "full-access",
+   "expiresAt": null,
+   "lastUsed": null
+  },
+  {
+   "name": "Read Only",
+   "type": "read-only",
+   "expiresAt": null,
+   "lastUsed": null
+  }
+ ],
+ "hdr_uat": {
+  "s": 200,
+  "hsts": "max-age=63072000; includeSubDomains; preload, max-age=31536000",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://cms-uat.marwadichandaranagroup.com https://*.su",
+  "xfo": "SAMEORIGIN",
+  "xcto": "nosniff",
+  "refp": "strict-origin-when-cross-origin",
+  "perm": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()",
+  "server": "nginx/1.29.4",
+  "powered": null
+ },
+ "hdr_prod": {
+  "s": 200,
+  "hsts": "max-age=63072000; includeSubDomains; preload, max-age=31536000",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://cms.marwadichandaranagroup.com https://*.supaba",
+  "xfo": "SAMEORIGIN",
+  "xcto": "nosniff",
+  "refp": "strict-origin-when-cross-origin",
+  "perm": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()",
+  "server": "nginx/1.29.4",
+  "powered": null
+ },
+ "hdr_cms": {
+  "s": 200,
+  "hsts": "max-age=63072000; includeSubDomains; preload, max-age=31536000",
+  "csp": "default-src 'self';script-src 'self' 'unsafe-inline' 'unsafe-eval';style-src 'self' 'unsafe-inline';img-src 'self' data: blob: https://cms.marwadichandaranagroup.com;font-src 'self' data:;connect-src ",
+  "xfo": "SAMEORIGIN",
+  "xcto": "nosniff",
+  "refp": "strict-origin-when-cross-origin",
+  "server": "nginx/1.29.4",
+  "powered": "Strapi <strapi.io>"
+ },
+ "hdr_cmsapi": {
+  "s": 200,
+  "hsts": "max-age=63072000; includeSubDomains; preload, max-age=31536000",
+  "csp": "default-src 'self';script-src 'self' 'unsafe-inline' 'unsafe-eval';style-src 'self' 'unsafe-inline';img-src 'self' data: blob: https://cms.marwadichandaranagroup.com;font-src 'self' data:;connect-src ",
+  "xfo": "SAMEORIGIN",
+  "xcto": "nosniff",
+  "refp": "strict-origin-when-cross-origin",
+  "server": "nginx/1.29.4",
+  "powered": "Strapi <strapi.io>"
+ },
+ "prodExposure": {
+  "/.env": 404,
+  "/.git/config": 404,
+  "/package.json": 404,
+  "/_next/static/../../.env": 404,
+  "/api/footer-content": 404
+ },
+ "uatExposure": {
+  "/.env": 404,
+  "/.git/config": 404,
+  "/package.json": 404,
+  "/.next/server/app-paths-manifest.json": 404
+ },
+ "footnoteRenderedAsHtml": true,
+ "dangerouslySetInnerHTML": "dangerouslySetInnerHTML\\\":{\\\"__html\\\":\\\"\\u003csup\\u003e#\\u003c/sup",
+ "reactVersion": "19.3.0",
+ "mbRel": "no rel attr"
+}

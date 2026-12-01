@@ -2,7 +2,7 @@
 const { defineConfig, devices } = require('@playwright/test');
 const { ENV } = require('./data/routes');
 
-const browserMatrix = /01-smoke\.spec\.js/; // PM item 6: smoke runs on every browser/device
+const browserMatrix = /(01-smoke|07-footer-cr)\.spec\.js/; // PM item 6: smoke runs on every browser/device
 module.exports = defineConfig({
   testDir: './tests',
   timeout: 120_000,
